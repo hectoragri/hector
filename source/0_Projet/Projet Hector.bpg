@@ -1,0 +1,42 @@
+#------------------------------------------------------------------------------
+VERSION = BWS.01
+#------------------------------------------------------------------------------
+!ifndef ROOT
+ROOT = $(MAKEDIR)\..
+!endif
+#------------------------------------------------------------------------------
+MAKE = $(ROOT)\bin\make.exe -$(MAKEFLAGS) -f$**
+DCC = $(ROOT)\bin\dcc32.exe $**
+BRCC = $(ROOT)\bin\brcc32.exe $**
+#------------------------------------------------------------------------------
+PROJECTS = Hector.exe cplHector.cpl AjoutTable.exe Validation.exe IndemITB.exe \
+  WebVarietes.exe OS3.exe dendro.exe
+#------------------------------------------------------------------------------
+default: $(PROJECTS)
+#------------------------------------------------------------------------------
+
+Hector.exe: Hector.dpr
+  $(DCC)
+
+cplHector.cpl: ..\Cpl\cplHector.dpr
+  $(DCC)
+
+AjoutTable.exe: ..\AjoutTable\AjoutTable.dpr
+  $(DCC)
+
+Validation.exe: ..\Validation\Validation.dpr
+  $(DCC)
+
+IndemITB.exe: ..\Utilitaire_Indemnites\IndemITB.dpr
+  $(DCC)
+
+WebVarietes.exe: ..\ITBNet\WebVarietes.dpr
+  $(DCC)
+
+OS3.exe: ..\..\Referentiel\OpenStat\os3\OS3.dpr
+  $(DCC)
+
+dendro.exe: ..\..\Referentiel\sdl\examples-D7\dendro\dendro.dpr
+  $(DCC)
+
+

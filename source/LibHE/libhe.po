@@ -1,0 +1,873 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LibHE\n"
+"POT-Creation-Date: 2003-11-02 11:31\n"
+"PO-Revision-Date: 2003-11-02 21:19+0100\n"
+"Last-Translator: ITB <itb@itbfr.org>\n"
+"Language-Team: ITB <escriou@itbfr.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. MasterLink..Caption
+#: CtnMasterLink.dfm:6
+msgid "MasterLink"
+msgstr "MasterLink"
+
+#. MasterLink..Font.Name
+#. EdExtraText..Font.Name
+#. ListePanelsProperty..Font.Name
+#. InformationCalendrier..Font.Name
+#. PrintRangeForm..Font.Name
+#: CtnMasterLink.dfm:11
+#: ExtrTxt.dfm:9
+#: PanelsProperty.dfm:12
+#: PlannerInfo.dfm:13
+#: PRange.dfm:9
+msgid "MS Sans Serif"
+msgstr "MS Sans Serif"
+
+#. MasterLink..SpeedButton1..Caption
+#: CtnMasterLink.dfm:23
+msgid ">>>"
+msgstr ""
+
+#. EdExtraText..Caption
+#: ExtrTxt.dfm:6
+msgid "Header/Footer"
+msgstr ""
+
+#. EdExtraText..ExtraEditor..Header.DecimalTabChar
+#: ExtrTxt.dfm:31
+msgid "."
+msgstr ""
+
+#. EdExtraText..ExtraEditor..TextSaveFormat
+#. EdExtraText..ExtraEditor..TextLoadFormat
+#: ExtrTxt.dfm:62
+#: ExtrTxt.dfm:63
+msgid "AUTO"
+msgstr "AUTO"
+
+#. EdExtraText..ExtraEditor..Font.Name
+#. EdExtraText..WPRuler1..Font.Name
+#. EdExtraText..WPVertRuler1..Font.Name
+#: ExtrTxt.dfm:145
+#: ExtrTxt.dfm:263
+#: ExtrTxt.dfm:282
+msgid "Arial"
+msgstr "Arial"
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:173
+msgid "WPI_FontSelection=FontSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:174
+msgid "WPI_FontSizeSelection=FontSizeSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:175
+msgid "WPI_FontColorSelection=FontColorSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:176
+msgid "WPI_FontBKColorSelection=FontBKColorSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:177
+msgid "WPI_ParColorSelection=ParColorSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:178
+msgid "WPI_ParStyleSelection=ParStyleSelection"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:179
+msgid "WPI_Normal=Normal"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:180
+msgid "WPI_Bold=Bold"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:181
+msgid "WPI_Italic=Italic"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:182
+msgid "WPI_Under=Under"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:183
+msgid "WPI_Hyperlink=Hyperlink"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:184
+msgid "WPI_StrikeOut=StrikeOut"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:185
+msgid "WPI_Sub=Sub"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:186
+msgid "WPI_Super=Super"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:187
+msgid "WPI_Hidden=Hidden"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:188
+msgid "WPI_RTFCode=RTFCode"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:189
+msgid "WPI_Left=Left"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:190
+msgid "WPI_Right=Right"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:191
+msgid "WPI_Justified=Justified"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:192
+msgid "WPI_Center=Center"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:193
+msgid "WPI_Copy=Copy"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:194
+msgid "WPI_Cut=Cut"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:195
+msgid "WPI_Paste=Paste"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:196
+msgid "WPI_SelAll=SelAll"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:197
+msgid "WPI_HideSel=HideSel"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:198
+msgid "WPI_Find=Find"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:199
+msgid "WPI_Replace=Replace"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:200
+msgid "WPI_Spell=Spell"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:201
+msgid "WPI_Exit=Exit"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:202
+msgid "WPI_New=New"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:203
+msgid "WPI_Open=Open"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:204
+msgid "WPI_Save=Save"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:205
+msgid "WPI_Close=Close"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:206
+msgid "WPI_Print=Print"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:207
+msgid "WPI_PrintSetup=PrintSetup"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:208
+msgid "WPI_Next=Next"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:209
+msgid "WPI_Prev=Prev"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:210
+msgid "WPI_Add=Add"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:211
+msgid "WPI_Del=Del"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:212
+msgid "WPI_Edit=Edit"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:213
+msgid "WPI_Cancel=Cancel"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:214
+msgid "WPI_ToStart=ToStart"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:215
+msgid "WPI_ToEnd=ToEnd"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:216
+msgid "WPI_Post=Post"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:217
+msgid "WPI_PriorPage=PriorPage"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:218
+msgid "WPI_NextPage=NextPage"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:219
+msgid "WPI_ZoomIn=ZoomIn"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:220
+msgid "WPI_ZoomOut=ZoomOut"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:221
+msgid "WPI_FitWidth=FitWidth"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:222
+msgid "WPI_FitHeight=FitHeight"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:223
+msgid "WPI_Bullets=Bullets"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:224
+msgid "WPI_Numbers=Numbers"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:225
+msgid "WPI_CreateTable=CreateTable"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:226
+msgid "WPI_SelRow=SelRow"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:227
+msgid "WPI_SelCol=SelCol"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:228
+msgid "WPI_DelRow=DelRow"
+msgstr ""
+
+#. EdExtraText..WPToolBar1....Hints.Strings
+#: ExtrTxt.dfm:229
+msgid "WPI_InsRow=InsRow"
+msgstr ""
+
+#. EdExtraText..WPToolBar1..WPToolButton1..Caption
+#: ExtrTxt.dfm:236
+msgid "#"
+msgstr ""
+
+#. EdExtraText..PopupMenu1..Pagenumber1..Caption
+#: ExtrTxt.dfm:291
+msgid "Page"
+msgstr "Page"
+
+#. EdExtraText..PopupMenu1..NextPage1..Caption
+#: ExtrTxt.dfm:296
+msgid "Next Page"
+msgstr ""
+
+#. EdExtraText..PopupMenu1..PriorPage1..Caption
+#: ExtrTxt.dfm:301
+msgid "Prior Page"
+msgstr ""
+
+#. EdExtraText..PopupMenu1..PageCount1..Caption
+#: ExtrTxt.dfm:306
+msgid "Page Count"
+msgstr ""
+
+#. EdExtraText..PopupMenu1..Date1..Caption
+#: ExtrTxt.dfm:311
+msgid "Date"
+msgstr "Date"
+
+#. EdExtraText..PopupMenu1..Time1..Caption
+#: ExtrTxt.dfm:316
+msgid "Time"
+msgstr ""
+
+#. ListePanelsProperty..Caption
+#: PanelsProperty.dfm:5
+msgid "Liste des panels de la fiche"
+msgstr ""
+
+#. ListePanelsProperty..Button1..Caption
+#. PrintRangeForm..Button1..Caption
+#: PanelsProperty.dfm:24
+#: PRange.dfm:34
+msgid "OK"
+msgstr "OK"
+
+#. ListePanelsProperty..Button2..Caption
+#: PanelsProperty.dfm:35
+msgid "Annuler"
+msgstr "Annuler"
+
+#. ListePanelsProperty..Button3..Caption
+#: PanelsProperty.dfm:44
+msgid "&Aide"
+msgstr ""
+
+#. InformationCalendrier..Caption
+#: PlannerInfo.dfm:6
+msgid "Information calendrier"
+msgstr ""
+
+#. InformationCalendrier..Label1..Caption
+#: PlannerInfo.dfm:51
+msgid "Label1"
+msgstr ""
+
+#. PrintRangeForm..Caption
+#: PRange.dfm:6
+msgid "Print Selection"
+msgstr ""
+
+#. PrintRangeForm..Label1..Caption
+#: PRange.dfm:19
+msgid "Pages: (like '1,3,5,8-13')"
+msgstr ""
+
+#. PrintRangeForm..Edit1..Text
+#: PRange.dfm:27
+msgid "1-99"
+msgstr ""
+
+#. PrintRangeForm..Button2..Caption
+#: PRange.dfm:43
+msgid "Cancel"
+msgstr ""
+
+#. SFieldNotFound = '%s : Champ ''%s'' non trouvé';
+#. Programmer's name for it: sNombreImageDossier
+#: ctnconsts.pas:16
+msgid "%d image(s)"
+msgstr ""
+
+#. Programmer's name for it: SLoadObject
+#: ctnconsts.pas:17
+msgid "Cherche et charge les objets"
+msgstr ""
+
+#. Programmer's name for it: SLoadCurrentObject
+#: ctnconsts.pas:18
+msgid "Charge l'objet courant"
+msgstr ""
+
+#. Programmer's name for it: SStoreObject
+#. Programmer's name for it: SStoreCurrent
+#: ctnconsts.pas:19
+#: ctnconsts.pas:20
+msgid "Sauve les objets"
+msgstr ""
+
+#. Programmer's name for it: SSuppressObject
+#: ctnconsts.pas:21
+msgid "Détruit les objets"
+msgstr ""
+
+#. Programmer's name for it: SProprietePhoto
+#: ctnconsts.pas:22
+msgid "Vous n'êtes pas le propriétaire de cette photo !"
+msgstr ""
+
+#. Programmer's name for it: SModificationEnCours
+#: ctnconsts.pas:23
+msgid "Modification en cours"
+msgstr ""
+
+#. Programmer's name for it: SEffacerPhoto
+#: ctnconsts.pas:24
+msgid "Voulez-vous effacer cette image de votre album ?"
+msgstr ""
+
+#. Programmer's name for it: SDetruirePhoto
+#: ctnconsts.pas:25
+msgid "Confirmez-vous la destruction de ces images ?"
+msgstr ""
+
+#. Programmer's name for it: sDetruireDossier
+#: ctnconsts.pas:26
+msgid "Confirmez-vous la destruction de ce dossier : %s ?"
+msgstr ""
+
+#. Programmer's name for it: SChampSupplementaire
+#: ctnconsts.pas:27
+msgid "Voulez-vous détruire ce champ : %s ?"
+msgstr ""
+
+#. Programmer's name for it: SDemandeAutorisation
+#: ctnconsts.pas:28
+msgid ""
+"Une demande d'autorisation a été envoyée\n"
+"vous recevrez la clé par mail"
+msgstr ""
+
+#. Programmer's name for it: SClePhoto
+#: ctnconsts.pas:29
+msgid "Clé de la photo : "
+msgstr ""
+
+#. Programmer's name for it: sDestructionDe
+#: ctnconsts.pas:30
+msgid "Destruction de "
+msgstr ""
+
+#. Programmer's name for it: sDossier
+#: ctnconsts.pas:31
+msgid "Dossier "
+msgstr "folder"
+
+#. Programmer's name for it: sErreurBaseFermee
+#: ctnconsts.pas:32
+msgid "Erreur base fermée"
+msgstr ""
+
+#. Programmer's name for it: sConnectionDatabaseImpossible
+#: ctnconsts.pas:33
+msgid "Connection à la base de donnée impossible !"
+msgstr ""
+
+#. Programmer's name for it: salbum
+#: ctnconsts.pas:34
+msgid "Album"
+msgstr "Album"
+
+#. Programmer's name for it: sCledossier
+#: ctnconsts.pas:35
+msgid "Clé : "
+msgstr ""
+
+#. Programmer's name for it: sOuvertureDatabase
+#: ctnconsts.pas:36
+msgid "Ouverture de la base de données..."
+msgstr ""
+
+#. Programmer's name for it: sMajBaseLocale
+#: ctnconsts.pas:37
+msgid "Mise à jour des bases locales..."
+msgstr ""
+
+#. Programmer's name for it: sInitialisation
+#: ctnconsts.pas:38
+msgid "Initialisation..."
+msgstr ""
+
+#. Programmer's name for it: sChargementDictionnaires
+#: ctnconsts.pas:39
+msgid "Chargement des dictionnaires..."
+msgstr ""
+
+#. Programmer's name for it: sChargementDossiers
+#: ctnconsts.pas:40
+msgid "Chargement des dossiers..."
+msgstr ""
+
+#. Programmer's name for it: sDemarrageApplication
+#: ctnconsts.pas:41
+msgid "Démarrage application"
+msgstr ""
+
+#. Programmer's name for it: sIdentificationStation
+#: ctnconsts.pas:42
+msgid "Identification de la station..."
+msgstr ""
+
+#. Programmer's name for it: sAuthentificationUtilisateur
+#: ctnconsts.pas:43
+msgid "Authentification de l'utilisateur..."
+msgstr ""
+
+#. Programmer's name for it: sUtilisateurAuthentifie
+#: ctnconsts.pas:44
+msgid "Utilisateur authentifié."
+msgstr ""
+
+#. Programmer's name for it: sInitialisationTerminee
+#: ctnconsts.pas:45
+msgid "Initialisation terminée."
+msgstr ""
+
+#. Programmer's name for it: sFermetureApplication
+#: ctnconsts.pas:46
+msgid "Fermeture application"
+msgstr ""
+
+#. Programmer's name for it: sAttentionValidation
+#: ctnconsts.pas:47
+msgid "Attention : Valider la saisie en cours avant de fermer l'application."
+msgstr ""
+
+#. Programmer's name for it: sDestructionImpossible
+#: ctnconsts.pas:48
+msgid "Impossible de détruire ce dossier : il n'est pas vide"
+msgstr ""
+
+#. Programmer's name for it: sPhotoUtilisee
+#: ctnconsts.pas:49
+msgid "Imposible de détruire cette photo : utilisée dans un album"
+msgstr ""
+
+#. Programmer's name for it: sConnectionServeur
+#: ctnconsts.pas:50
+msgid "Connection au serveur ..."
+msgstr ""
+
+#. Programmer's name for it: sConnectionReussie
+#: ctnconsts.pas:51
+msgid "Connection réussie !"
+msgstr ""
+
+#. Programmer's name for it: sConnectionEchouee
+#: ctnconsts.pas:52
+msgid "Connection échouée !"
+msgstr ""
+
+#. Programmer's name for it: sDeplacerImage
+#: ctnconsts.pas:53
+msgid "Voulez-vous déplacer l'image ?"
+msgstr ""
+
+#. Programmer's name for it: sEnregistrement
+#: ctnconsts.pas:54
+msgid "Enregistrement..."
+msgstr ""
+
+#. Programmer's name for it: sChargement
+#: ctnconsts.pas:55
+msgid "Chargement..."
+msgstr ""
+
+#. Programmer's name for it: sDestruction
+#: ctnconsts.pas:56
+msgid "Destruction..."
+msgstr ""
+
+#. Programmer's name for it: sLiberation
+#: ctnconsts.pas:57
+msgid "Libèration ..."
+msgstr ""
+
+#. Programmer's name for it: sPreparation
+#: ctnconsts.pas:58
+msgid "Préparation ..."
+msgstr ""
+
+#. Programmer's name for it: sModified
+#: ctnconsts.pas:59
+msgid " Modifié"
+msgstr ""
+
+#. Programmer's name for it: sTravailEnCours
+#: ctnconsts.pas:60
+msgid "Travail en cours ..."
+msgstr ""
+
+#. Programmer's name for it: sPhoto
+#: ctnconsts.pas:61
+msgid "Photo"
+msgstr "Picture"
+
+#. Programmer's name for it: sTempsRestant
+#: ctnconsts.pas:62
+msgid " Temps restant : "
+msgstr ""
+
+#. Programmer's name for it: sIdentifiant
+#: ctnconsts.pas:63
+msgid "Identifiant : "
+msgstr ""
+
+#. Programmer's name for it: sNouvelItem
+#: ctnconsts.pas:64
+msgid "Nouvel item"
+msgstr "New item"
+
+#. Programmer's name for it: sNouveauDictionnaire
+#: ctnconsts.pas:65
+msgid "Nouveau dictionnaire"
+msgstr "New dictionary"
+
+#. Programmer's name for it: sConfirmeDetruitItem
+#: ctnconsts.pas:66
+msgid "Confirmation de la destruction de l'item : %s"
+msgstr ""
+
+#. Programmer's name for it: sConfirmeDetruitDictionnaire
+#: ctnconsts.pas:67
+msgid "Confirmation de la destruction du dictionnaire : %s"
+msgstr ""
+
+#. gestion des fichiers
+#. Programmer's name for it: sSuppressionFichier
+#: ctnconsts.pas:69
+msgid "Suppression de fichier"
+msgstr ""
+
+#. Programmer's name for it: sCreationFichier
+#: ctnconsts.pas:70
+msgid "Création de fichier"
+msgstr ""
+
+#. Programmer's name for it: sOuvrirFichier
+#: ctnconsts.pas:71
+msgid "Ouvrir le fichier"
+msgstr "Open the file"
+
+#. Programmer's name for it: sErreurAuthentification
+#: ctnconsts.pas:72
+msgid "Erreur d'authentification"
+msgstr ""
+
+#. Programmer's name for it: sErreurException
+#: ctnconsts.pas:73
+msgid "Exception :"
+msgstr ""
+
+#. Programmer's name for it: sGestionAuteur
+#: ctnconsts.pas:74
+msgid "Gestion des groupes d'auteurs"
+msgstr ""
+
+#. Programmer's name for it: sNomChamp
+#: ctnconsts.pas:75
+msgid "Nom du champ"
+msgstr ""
+
+#. Programmer's name for it: sLibelleChamp
+#: ctnconsts.pas:76
+msgid "Libellé du champ"
+msgstr ""
+
+#. Programmer's name for it: sTypeChamp
+#: ctnconsts.pas:77
+msgid "Type du champ"
+msgstr ""
+
+#. Programmer's name for it: sTailleChamp
+#: ctnconsts.pas:78
+msgid "Taille du champ"
+msgstr ""
+
+#. Programmer's name for it: sChampObligatoire
+#: ctnconsts.pas:79
+msgid "Champ obligatoire"
+msgstr ""
+
+#. Programmer's name for it: sChampVisible
+#: ctnconsts.pas:80
+msgid "Champ visible"
+msgstr ""
+
+#. Programmer's name for it: sDictionnaire
+#: ctnconsts.pas:81
+msgid "Dictionaire"
+msgstr "Dictionary"
+
+#. Programmer's name for it: sChampIndexed
+#: ctnconsts.pas:82
+msgid "Champ indexé"
+msgstr ""
+
+#. Programmer's name for it: sChampReadOnly
+#: ctnconsts.pas:83
+msgid "Champ en lecture seule"
+msgstr ""
+
+#. Programmer's name for it: sVerificationMiseAJour
+#: ctnconsts.pas:84
+msgid "Vérification mise à jour"
+msgstr ""
+
+#. Programmer's name for it: sTelechargementMiseAJour
+#: ctnconsts.pas:85
+msgid "Téléchargement de la mise à jour"
+msgstr ""
+
+#. Programmer's name for it: sVersionMiseAJour
+#: ctnconsts.pas:86
+msgid "Vous utilisez la version %s, mais la version %s est disponible."
+msgstr ""
+
+#. Programmer's name for it: sVoulezVousTelecharger
+#: ctnconsts.pas:87
+msgid "Voulez-vous télécharger la mise à jour maintenant ?"
+msgstr ""
+
+#. Programmer's name for it: sNonDefinie
+#: ctnconsts.pas:88
+msgid "Non définie"
+msgstr "Not define"
+
+#. Programmer's name for it: sNonDefini
+#: ctnconsts.pas:89
+msgid "Non défini"
+msgstr "Not define"
+
+#. Programmer's name for it: sPasConnectionInternet
+#: ctnconsts.pas:90
+msgid "L'accès à Internet n'est pas disponible. Si votre connexion est interrompue retablissez la avant de continuer."
+msgstr ""
+
+#. Programmer's name for it: sCoordonneesNonDefini
+#: ctnconsts.pas:91
+msgid "Vos coordonnées ne sont pas définies. Vous ne pouvez pas communiquer avec l'ITB tant que vos coordonnées ne sont pas complètées. Merci de votre compréhension."
+msgstr ""
+
+#. Programmer's name for it: sErreurChargementGraphique
+#: ctnconsts.pas:92
+msgid "Erreur de chargement du graphique"
+msgstr ""
+
+#. Programmer's name for it: sApplicationITBServices
+#: ctnconsts.pas:93
+msgid "Application ITB Services"
+msgstr ""
+
+#. Programmer's name for it: sEchecEnvoiMail
+#: ctnconsts.pas:94
+msgid "Impossible d'envoyer le mail à l'adresse : %s"
+msgstr ""
+
+#. Programmer's name for it: sEmailNonValide
+#: ctnconsts.pas:95
+msgid "l'adresse  email %s n'est pas valide."
+msgstr ""
+
+#. Programmer's name for it: sDefinitionEchelle
+#: ctnconsts.pas:96
+msgid "Définition de l'échelle par définition d'un carré"
+msgstr ""
+
+#. Programmer's name for it: sLongueurMesure
+#: ctnconsts.pas:97
+msgid "Longueur mesurée du côté du carré en mm "
+msgstr ""
+
+#. Programmer's name for it: sEchelleDefinie
+#: ctnconsts.pas:98
+msgid "Echelle définie"
+msgstr ""
+
+#. Programmer's name for it: sReduireCouleurs
+#: ctnconsts.pas:99
+msgid "Réduire les couleurs"
+msgstr ""
+
+#. Programmer's name for it: sNombreCouleurs
+#: ctnconsts.pas:100
+msgid "Nombre de couleurs souhaitées :"
+msgstr ""
+
+#. Programmer's name for it: sUtilisateurExistant
+#: ctnconsts.pas:101
+msgid "Ce nom d'utilisateur existe déjà !"
+msgstr ""
+
+#. Programmer's name for it: sNouveau
+#: ctnconsts.pas:102
+msgid "Nouveau"
+msgstr "New"
+
+#. Programmer's name for it: sCouleursImage
+#: ctnconsts.pas:103
+msgid "L'image active est composée de %s couleurs."
+msgstr ""
+

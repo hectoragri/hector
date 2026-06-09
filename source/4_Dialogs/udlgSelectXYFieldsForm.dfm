@@ -1,0 +1,88 @@
+object SelectXYFields: TSelectXYFields
+  Left = 283
+  Top = 269
+  BorderStyle = bsToolWindow
+  Caption = 'Select X/Y Fields'
+  ClientHeight = 251
+  ClientWidth = 432
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 18
+    Top = 11
+    Width = 54
+    Height = 13
+    Caption = 'X Axis Field'
+  end
+  object Label2: TLabel
+    Left = 226
+    Top = 12
+    Width = 54
+    Height = 13
+    Caption = 'Y Axis Field'
+  end
+  object BitBtnApply: TBitBtn
+    Left = 335
+    Top = 211
+    Width = 75
+    Height = 25
+    Caption = '&Apply'
+    Enabled = False
+    ModalResult = 1
+    TabOrder = 0
+    Glyph.Data = {
+      F6000000424DF600000000000000760000002800000010000000100000000100
+      04000000000080000000C40E0000C40E00001000000000000000000000000000
+      8000008000000080800080000000800080008080000080808000C0C0C0000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00666666666666
+      6666666666666666666666666606666666666666600066666666666600006666
+      6666666000000666666666000000066666666000000000666666660000600066
+      6666666006660006666666666666600666666666666666006666666666666660
+      0666666666666666006666666666666666066666666666666666}
+  end
+  object BitBtnCancel: TBitBtn
+    Left = 245
+    Top = 211
+    Width = 75
+    Height = 25
+    Caption = '&Cancel'
+    ModalResult = 2
+    TabOrder = 1
+    Glyph.Data = {
+      F6000000424DF600000000000000760000002800000010000000100000000100
+      04000000000080000000C40E0000C40E00001000000000000000000000000000
+      8000008000000080800080000000800080008080000080808000C0C0C0000000
+      FF0000FF000000FFFF00FF000000FF00FF00FFFF0000FFFFFF00888888888888
+      8888880888888888808880008888888888888000088888880888880008888880
+      8888888000888800888888880008800888888888800000888888888888000888
+      8888888880000088888888880008800888888800008888008888800008888880
+      0888800088888888808888888888888888888888888888888888}
+  end
+  object ListBoxX: TListBox
+    Left = 15
+    Top = 31
+    Width = 193
+    Height = 160
+    IntegralHeight = True
+    ItemHeight = 13
+    TabOrder = 2
+    OnClick = ListBoxYClick
+  end
+  object ListBoxY: TListBox
+    Left = 223
+    Top = 31
+    Width = 193
+    Height = 160
+    IntegralHeight = True
+    ItemHeight = 13
+    TabOrder = 3
+    OnClick = ListBoxYClick
+  end
+end

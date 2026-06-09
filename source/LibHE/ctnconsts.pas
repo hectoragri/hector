@@ -1,0 +1,740 @@
+{ 21/04/2018 16:31:09 (GMT+2:00) > [sysdba] checked in   }
+unit CtnConsts;
+
+interface
+
+{$ifndef Android}
+uses
+  Messages;
+{$endif}
+
+resourcestring
+//  SFieldNotFound = '%s : Champ ''%s'' non trouvé';
+  sNombreImageDossier= '%d image(s)';
+  SLoadObject = 'Cherche et charge les objets';
+  SLoadCurrentObject= 'Charge l''objet courant';
+  SStoreObject = 'Sauve les objets';
+//  sStoreCurrent= 'Sauve les objets';
+  SSuppressObject= 'Détruit les objets';
+  SProprietePhoto='Vous n''êtes pas le propriétaire de cette photo !';
+  SModificationEnCours ='Modification en cours';
+  SEffacerPhoto ='Voulez-vous effacer cette image de votre album ?';
+  sSupprimerUtilisateur ='Voulez-vous supprimer l''utilisateur %s ?';
+  sSupprimerUtilisateurGroupe ='Voulez-vous supprimer l''utilisateur %s de ce groupe ?';
+  sSupprimerDossier = 'Voulez-vous supprimer le dossier %s ?';
+  sSupprimerDocument = 'Voulez-vous supprimer le document %s ?';
+  SDetruirePhoto = 'Confirmez-vous la destruction de ces images ?';
+  sDetruireDossier='Confirmez-vous la destruction de ce dossier : %s ?';
+  SChampSupplementaire = 'Voulez-vous détruire ce champ : %s ?';
+  SDemandeAutorisation = 'Une demande d''autorisation a été envoyée'+#10+'vous recevrez la clé par mail';
+  SClePhoto = 'Clé de la photo : ';
+  sDestructionDe = 'Destruction de ';
+  sDossier = 'Dossier ';
+  sErreurBaseFermee='Erreur base fermée';
+  sConnectionDatabaseImpossible = 'Connection à la base de donnée impossible !';
+  sConnectionDatabaseNonParametre = 'Connection à la base de donnée non paramètrée !';
+  salbum = 'Album';
+  sCledossier= 'Clé : ';
+  sOuvertureDatabase = 'Ouverture de la base de données...';
+  sMajBaseLocale = 'Mise à jour des bases locales...';
+  sInitialisation = 'Initialisation...';
+  sChargementDictionnaires = 'Chargement des dictionnaires...';
+  sChargementDictionnaire = 'Chargement du dictionnaire %s ...';
+  sDictionnaireChargementOk ='Dictionnaire %s chargé.';
+  sChargementDossiers = 'Chargement des dossiers...';
+  sDemarrageApplication = 'Démarrage application';
+  sIdentificationStation = 'Identification de la station...';
+  sAuthentificationUtilisateur = 'Authentification de l''utilisateur...';
+  sUtilisateurAuthentifie = 'Utilisateur authentifié.';
+  sInitialisationTerminee='Initialisation terminée.';
+  sFermetureApplication ='Fermeture application';
+  sAttentionValidation = 'Attention : Valider la saisie en cours avant de fermer l''application.';
+  sDestructionImpossible = 'Impossible de détruire ce dossier : il n''est pas vide';
+  sPhotoUtilisee = 'Imposible de détruire cette photo : utilisée dans un album';
+  sConnectionServeur = 'Connection au serveur ...';
+  sConnectionReussie = 'Connection réussie !';
+  sConnectionEchouee = 'Connection échouée !';
+  sDeplacerImage ='Voulez-vous déplacer l''image ?';
+  sEnregistrement = 'Enregistrement...';
+  sChargement = 'Chargement...';
+  sDestruction  = 'Destruction...';
+  sLiberation = 'Libèration ...';
+  sPreparation = 'Préparation ...';
+  sModified = ' Modifié';
+  sTravailEnCours = 'Travail en cours ...';
+  sPhoto = 'Photo';
+  sTempsRestant = ' Temps restant : ';
+  sIdentifiant = 'Identifiant : ';
+  sNouvelItem = 'Nouvel item';
+  sNouveauDictionnaire = 'Nouveau dictionnaire';  
+  sConfirmeDetruitItem ='Confirmation de la destruction de l''item : %s';
+  sConfirmeDetruitDictionnaire ='Confirmation de la destruction du dictionnaire : %s';
+  sConfirmeDemandechemin = 'Demander le nom du fichier pour toutes les images';
+  sMotdePasseIncorrect = 'Les mots de passes sont différents !';
+  // gestion des fichiers
+  sSuppressionFichier = 'Suppression de fichier';
+  sCreationFichier = 'Création de fichier';
+  sOuvrirFichier = 'Ouvrir le fichier';
+  sErreurAuthentification = 'Erreur d''authentification';
+  sErreurException = 'Exception :';
+  sGestionAuteur = 'Gestion des groupes d''auteurs';
+  sAuteur = ' Auteur : ';
+  sNomChamp = 'Nom du champ';
+  sLibelleChamp='Libellé du champ';
+  sTypeChamp='Type du champ';
+  sTailleChamp='Taille du champ';
+  sChampObligatoire='Champ obligatoire';
+  sChampVisible='Champ visible';
+  sDictionnaire='Dictionaire';
+  sChampIndexed='Champ indexé';
+  sChampReadOnly='Champ en lecture seule';
+  sVerificationMiseAJour='Vérification mise à jour';
+  sTelechargementMiseAJour = 'Téléchargement de la mise à jour';
+  sVersionMiseAJour = 'Vous utilisez la version %s, mais la version %s est disponible.';
+  sVoulezVousTelecharger= 'Voulez-vous télécharger la mise à jour maintenant ?';
+  sNonDefinie ='Non définie';
+  sNonDefini ='Non défini';
+  sPasConnectionInternet = 'L''accès à Internet n''est pas disponible. Si votre connexion est interrompue retablissez la avant de continuer.';
+  sCoordonneesNonDefini = 'Vos coordonnées ne sont pas définies. Vous ne pouvez pas communiquer avec l''ITB tant que vos coordonnées ne sont pas complètées. Merci de votre compréhension.';
+  sErreurChargementGraphique = 'Erreur de chargement du graphique';
+//  sApplicationITBServices = 'Irribet';
+  sApplicationITBServices = 'ITB services';
+  sApplicationPrevibet = 'Previbet';
+
+  sEchecEnvoiMail = 'Impossible d''envoyer le mail à l''adresse : %s';
+  sEmailNonValide = 'l''adresse  email %s n''est pas valide.';
+  sDefinitionEchelle = 'Définition de l''échelle par définition d''un carré';
+  sLongueurMesure = 'Longueur mesurée du côté du carré en mm ';
+  sEchelleDefinie = 'Echelle définie';
+	sReduireCouleurs = 'Réduire les couleurs';
+  sNombreCouleurs = 'Nombre de couleurs souhaitées :';
+  sUtilisateurExistant = 'Ce nom d''utilisateur existe déjà !';
+  sNouveau = 'Nouveau';
+  sCouleursImage = 'L''image active est composée de %s couleurs.';
+  sErreurInstallation = 'Le logiciel n''est pas installé correctement.'+#13#10+' Veuillez procéder à une nouvelle installation.';
+  sAvertissement=' avertissement (s).';
+  sErreur=' erreur (s).';
+  sTravailTermine='Travail terminé.';
+  sChargementLienPhoto='Chargement du lien phot@thèque...';
+  sErreurWebUpdate='Impossible de vérifier les mises à jour.';
+  sWebUpdatePasdeMiseAJour='Pas de mise à jour disponible pour cette version.';
+
+  sRechercheOn ='Filtrage de la base de donnée activé';
+  sRechercheOff ='Filtrage de la base de donnée desactivé';
+
+var
+{$ifndef Android}
+   stctnEncryptKey : ansiString;
+{$else}
+   stctnEncryptKey : String;
+{$endif}
+
+const
+{$ifndef Android}
+   WM_EnterControl = Wm_User+521;
+{$else}
+   WM_EnterControl = 521;
+{$endif}
+   crCursorSoap = 1;
+   stBasePhotoDefaut = 'localhost:photo';
+   cUsername='APPLICATION2';
+   cPassword = 'ibitb_7508';
+   stSYSDBA='SYSDBA';
+   cPasswordAdmin='masterkey'; //masterkey
+
+
+var
+  CompressSoap : boolean;
+  EncryptSoap : boolean;
+  langappli : integer;
+{$ifndef Android}
+  stAliasHector_base : ansiString;
+  stAliasHector_Local : ansiString;
+  stAliasMeteo_base : ansiString;
+  stAliasBpe_base : ansiString;
+  stAliasInternet_base : ansiString;
+  stAliasPhoto_base : ansiString;
+  stAliasPhoto_Local : ansiString;
+  stAliasPhoto_Demo :ansiString;
+//  stAliasBilanHydrique : ansiString;
+  stAliasITBServices : ansiString;
+  SoapHostServices : ansiString;
+  DefaultUrlWebUpdate : ansiString;
+  DefaultUrlServiceMeteo : ansiString;
+  PageWebUpdate : ansiString;
+  UrlWebRegister : ansiString;
+  PageRegister : ansiString;
+  stKeyAliasDatabase  : ansiString='';
+  stKeyReplication  : ansiString='';
+  stKeyIndexation  : ansiString='';
+  stKeyColchique  : ansiString='';
+  stKeySoftware : ansiString='';
+  stKeySoapServer: ansiString='';
+  stKeyRestServer: ansiString='';
+  stKeySoapAuthentification: ansiString='';
+  stKeyHectorLib: ansiString='';
+  stKeyTreemenuPages: ansiString='';
+  stKeyTreemenu: ansiString='';
+{$else}
+  stAliasHector_base : String;
+  stAliasHector_Local : String;
+  stAliasMeteo_base : String;
+  stAliasBpe_base : String;
+  stAliasInternet_base : String;
+  stAliasPhoto_base : String;
+  stAliasPhoto_Local : String;
+  stAliasPhoto_Demo :String;
+//  stAliasBilanHydrique : String;
+  stAliasITBServices : String;
+  SoapHostServices : String;
+  DefaultUrlWebUpdate : String;
+  DefaultUrlServiceMeteo : String;
+  PageWebUpdate : String;
+  UrlWebRegister : String;
+  PageRegister : String;
+  stKeyAliasDatabase  : String='';
+  stKeyReplication  : String='';
+  stKeyIndexation  : String='';
+  stKeyColchique  : String='';
+  stKeySoftware : String='';
+  stKeySoapServer: String='';
+  stKeyRestServer: String='';
+  stKeySoapAuthentification: String='';
+  stKeyHectorLib: String='';
+  stKeyTreemenuPages: String='';
+  stKeyTreemenu: String='';
+{$endif}
+
+const
+  stLMKeyAliasDatabase = '\software\IBDatabase\';
+  stLMKeySoftware ='\software\w-theque\';
+  stLMKeyHectorLib = '\software\HectorLib\';
+
+const
+   TVStrBase = 'Bases';
+   TVStrBaseStation = 'Stations Météo';
+   TVStrEssai = 'Essai';
+   TVStrBaseEXP = 'Exploitations';
+   TVStrBasePARcelle = 'Parcelles';
+   TVStrBaseTOC = 'Protocoles';
+   TVStrBaseTOB = 'Variétés';
+   TVStrBaseTPR = 'Phytosanitaires';
+   TVStrBaseMAT = 'Matières actives';
+   TVStrBaseMEL = 'Mélanges';
+   TVStrBaseREG = 'Regroupements';
+   TVStrBaseTEO = 'Météo';
+   TVStrAnalyseTEO = 'Rapport Météo';
+   TVStrSyntheseREG = 'Synthèses de regroupements';
+   TVStrBaseAdresses = 'Adresses';
+   TVStrEssaiInfos = 'Informations';
+   TVStrEssaiListeInfos = 'Informations';
+   TVStrEssaiProtocole = 'Protocole';
+   TVStrBaseTOCProtocole = 'Protocole de base';
+   TVStrEssaiDonnees = 'Données';
+   TVStrEssaiRapport = 'Rapport essai';
+   TVStrEssaiListeRapport = 'Liste rapport essai';
+   TVStrRegroupementListeRapport = 'Liste rapport regroupement';
+   TVStrRegroupementRapport = 'Rapport regroupement';
+   TVStrEssaiEspacementSemis = 'Répartition Semis';
+   TVStrEssaiDonneesSaisie = 'Saisie';
+   TVStrEssaiDonneesANOVA = 'Analyse statistique';
+   TVStrEssaiDonneesCovariables = 'Analyse avec covariables';
+   TVStrEssaiDonneesSpatiales = 'Représentation spatiale';
+   TVStrEssaiDonneesDrone = 'Images aérienes';
+   TVStrEssaiDonneesExporte = 'Exportation R';
+   TVStrEssaiDonneesExporteDiane = 'Exportation Diane';
+   TVStrEssaiDonneesPublication = 'Publication des résultats';
+   TVStrEssaiGrilleVisite = 'Grille de visite';
+   TVStrEssaiCloture = 'Cloture';
+   TVStrEssaiAnnulationCloture = 'Annulation cloture';
+   TVStrEssaiCalculsDescription = 'Description Calculs';
+   TVStrInfosParcelles = 'Informations parcelle';
+   TVStrInfosExploitation = 'Informations exploitation';
+   TVStrInfosProtocole = 'Informations protocole';
+   TVStrParcellesExperimentateur = 'Parcelles exploitation';
+   TVStrBaseTOBLots = 'Lots';
+   TVStrBaseTOBPublication = 'Publication de résultats';
+   TVStrBaseENG = 'Engrais';
+   TVStrBaseDesherbage = 'Désherbage';
+   TVStrBaseDesherbageTribu = 'Tribu';   //EF
+   TVStrBaseNouveautes = 'Nouveautés';
+   TVStrBaseProprietes = 'Propriétés';
+   TVStrBaseUtilisateurs = 'Gestion des utilisateurs';
+   TVStrBaseFiltres = 'Gestion des filtres';//Ajt 01.03.2012
+   TVStrChangePassword = 'Changer le mot de passe';
+   TVStrBaseDictionnaires = 'Gestion des dictionnaires';
+   TVStrBaseCommunes = 'Liste des communes';
+   TVStrBaseOutils = 'Outils Machines';
+   TVStrBaseDepartements = 'Données de références géographiques';
+   TVStrLicence = 'Licence d''utilisation';
+   TVStrQuitter = 'Quitter';
+
+
+const
+  stSoapApplication = '/service_ctn/webCtnSoapServer.dll';
+  stAliasDemo = 'serverpath=services.itbfr.net,servertype=soap,httpport=80,proxyauthentication=false,proxyport=0';
+  stHeObject = 'HeObject';
+
+(*
+  stKeyAliasDatabase = '\Software\IBDatabase\';
+  stKeyReplication = '\Software\IBDatabase\replication\';
+  stKeyIndexation = '\Software\IBDatabase\indexation\';
+  stKeyColchique = '\Software\IBDatabase\colchique\';
+  stKeySoftware='\Software\w-theque\';
+  stKeySoapServer = '\Software\WebCtnSoapServer\';
+  stKeySoapAuthentification = '\Software\WebCtnSoapServer\authentification\';
+  stKeyHectorLib = '\Software\HectorLib\';
+  stKeyTreemenuPages = '\Software\HectorLib\TreeMenu\Pages\';
+  stKeyTreemenu = '\Software\HectorLib\TreeMenu\';
+*)
+(*
+{$else}
+  stKeyAliasDatabase = '\Software\wow6432node\IBDatabase\';
+  stKeyReplication = '\Software\wow6432node\IBDatabase\replication\';
+  stKeyIndexation = '\Software\wow6432node\IBDatabase\indexation\';
+  stKeyColchique = '\Software\wow6432node\IBDatabase\colchique\';
+  stKeySoftware='\Software\wow6432node\w-theque\';
+  stKeySoapServer = '\Software\wow6432node\WebCtnSoapServer\';
+  stKeySoapAuthentification = '\Software\wow6432node\WebCtnSoapServer\authentification\';
+  stKeyHectorLib = '\Software\wow6432node\HectorLib\';
+  stKeyTreemenuPages = '\Software\wow6432node\HectorLib\TreeMenu\Pages\';
+  stKeyTreemenu = '\Software\wow6432node\HectorLib\TreeMenu\';
+{$endif}
+*)
+  stKeyPlages = '\plages\';
+  stSubKeyReplication = '\replication\';
+  stSubKeyColchique = '\colchique\';
+  stKeyW3SVCVirtualRoots = '\system\currentcontrolset\services\w3svc\parameters\virtual roots\';
+  stKeyW3SVCParameters = '\system\currentcontrolset\services\w3svc\parameters\';
+  stNumConnectionMin='NumConnectionMin';
+  stReleaseTimeout ='ReleaseTimeout';
+  stdisconnectFreeConnection='DisconnectFreeConnection';
+  stSource = 'source';
+  stCible = 'cible';
+  stPlageMin = 'plagemin';
+  stPlageMax = 'plagemax';
+  stDemo = 'demo';
+  stAppliPhoto = 'PHOTO';
+  stAppliInternet = 'INTERNET';
+  stAppliHector = 'HECTOR';
+  stAppliStockBpe = 'STOCK';
+  stAppliITBServices = 'ITBNET';
+  stAppliMeteoTools = 'METEOTOOLS';
+  stAppliPrevibet = 'PREVIBET';
+  stAppliQuestor = 'QUESTOR';
+  stAppliVigistor = 'VIGISTOR';
+  stAppliMobistor = 'MOBISTOR';
+  stAllUserInstall = 'alluserinstall';
+  stServerType = 'servertype';
+  stServerPath = 'serverpath';
+  stTeeChartPath = 'teechartpath';
+  stSoap = 'soap';
+  stFirebird = 'firebird';
+  stHeureDebut = 'heuredebut';
+  stHeureFin = 'heurefin';
+  stTimeout = 'timeout';
+  stHttpPort = 'httpport';
+  stProxyAuthentication = 'proxyauthentication';
+  stProxyServer = 'proxyserver';
+  stProxyPort = 'proxyport';
+  stUseProxy = 'useproxy';
+  stProxyUsername = 'proxyusername';
+  stProxyPassword = 'proxypassword';
+  stLoginPromptProxy = 'loginpromptproxy';
+  stUserAgent = 'useragent';
+  stLoginPrompt = 'loginprompt';
+  stActiveDatabaseSync = 'activedatabasesync';
+  stActiveIpDatabaseSync = 'activeipdatabasesync';
+  stActiveFTPReplication ='activeftpreplication';
+  stActiveScriptUpdate ='activescriptupdate';
+  stStopPacketGeneration ='stoppacketgeneration';
+  stNameSyncAlias = 'namesyncalias';
+  stIpSyncAdress = 'ipsyncadress';
+  stIpSyncTimer = 'ipsynctimer';
+  stSynchroTimer = 'synchrotimer';
+  stProchaineSynchro = 'prochaineynchro';
+  stSynchroEnCours='transfertencours';
+  stScriptUpdateTimer = 'scriptupdatetimer';
+  stScriptUpdateLastUpdate = 'scriptupdatelastupdate';
+  stlastGuardianRestart ='lastGuardianRestart';
+  stGuardianRestartTimeout = 'GuardianRestartTimeout';
+  stGuardianTimeOut = 'GuardianTimeOut';
+  stIpSyncFtpServer = 'ipsyncftpserver';
+  stlocallastseqno='locallastseqno';
+  stRemotelastseqno='remotelastseqno';
+  stApplicationID = 'applicationid';
+  stAppli = 'appli';
+  stUtilisateur = 'utilisateur';
+  stIdUtilisateur = 'idutilisateur';
+  stIdUser = 'iduser';
+  stEmail = 'email';
+  stUId = 'uid';
+  stTypeSearch = 'typesearch';
+  stSearchText = 'searchtext';
+  stdateDebut = 'datedebut';
+  stdateFin = 'datefin';
+  stAnneeDebut = 'anneedebut';
+  stAnneeFin = 'anneefin';
+  stDebut = 'debut';
+  stFin = 'fin';
+  stBase = 'base';
+  stSeuilMini = 'seuilmini';
+  stSeuilMaxi = 'seuilmaxi';
+  stFormule = 'formule';
+  stVariable = 'variable';
+  stNombreReponses = 'nombrereponses';
+  stTotalReponses = 'totalreponses';
+  stPremiereReponse = 'premierereponse';
+  stDossierdepart = 'dossierdepart';
+  stDossierlocal = 'dossierlocal';
+  stDossierSource = 'dossiersource';
+  stDossierCible = 'dossiercible';
+  stAlbumCible = 'albumcible';
+  stDossierwebtheque = 'dossierwebtheque';
+  stAlbumPrive = 'albumprive';
+  stDossier = 'dossier';
+  stCleDossier = 'cledossier';
+  stAlbumencours = 'albumencours';
+  stAlbumEnCoursLocal = 'albumencourslocal';
+  stAliasLocal ='aliaslocal';
+  stAliasDistant ='aliasdistant';
+  stAliasWebtheque ='aliaswebtheque';
+  stAliasPhototheque ='aliasphototheque';
+  stAliasStockBpe ='aliasstockbpe';
+  stGauche = 'gauche';
+  stDroit = 'droit';
+  stHaut = 'haut';
+  stHauteur = 'hauteur';
+  stLargeur = 'largeur';
+  stDpi = 'dpi';
+  stColors = 'Colors';
+  stColorGrid = 'ColorGrid';
+  stColorInfoList = 'ColorInfoList';
+  stPosition = 'position';
+  stMainLeft = 'MainLeft';
+  stMainTop = 'Maintop';
+  stMainWidth = 'mainwidth';
+  stMainHeight = 'mainheight';
+  stHorizProp = 'HorizProp';
+  stVertProp = 'VertProp';
+  stMaximized = 'Maximized';
+  stMinimized = 'Minimized';
+  stRestorePos = 'RestorePos';
+  stArrangement = 'Arrangement';
+  stProprietes = 'proprietes';
+  stIdentobj = 'identobj';
+  stIdRecord = 'idrecord';
+  stIdGroupe = 'idgroupe';
+  stIdInformation = 'idinformation';
+  stIdUnite = 'idunite';
+  stIdProduit = 'idproduit';
+  stDose = 'dose';
+  stIdRecordName = 'idrecordname';
+  stIdOrdre = 'idordre';
+  stHecPho_metadata = 'HECPHO_METADATA';
+  stHecPho50_ = 'HECPHO50';
+  stHecPhoAlbum = 'HECPHOALBUM';
+  stHecPhoOrg = 'HECPHOORG';
+  stHecPhoUsage = 'HECPHOUSAGE';
+  stHecPro50 = 'HECPRO50';
+  stMelangesPhyto = 'MELANGES_PHYTO';
+  stImage = 'image';
+
+  stResult ='result';
+  stResultSet = 'resultset';
+  stError ='error';
+  stCommentaire = 'commentaire';
+  stReset = 'reset';
+  stSelectResult ='selectresult';
+  stReplicationUpdate ='replicationupdate';
+  stReplicationDelete ='replicationdelete';
+  stCreateuniquekey = 'createuniquekey';
+  stDecimalSeparator = 'decimalseparator';
+  stDateFormat = 'dateformat';
+  stStoreresult = 'storeresult';
+  stLoadresult = 'loadresult';
+  stLocateresult = 'locateresult';
+  stSuppressResult = 'suppressresult';
+  stTablename = 'tablename';
+  stfieldname = 'fieldname';
+  stAliasdatabase = 'aliasdatabase';
+  stCatalogue = 'catalogue';
+  stRequete = 'requete';
+  stKeySize ='keysize';
+  stSQLExistRecord= 'sqlexistrecord';
+  stWhereClause='whereclause';
+  stSelectClause='selectclause';
+  stSQlClause='sqlclause';
+  stSQLParams ='sqlparams';
+  stSqlSelect= 'sqlselect';
+  stParams = 'params';
+  stParam = 'param';
+  stName = 'name';
+  stModified = 'modified';
+  stDatatype = 'datatype';
+  stdbfi = 'dbfi';
+  stType = 'type';
+  stContent = 'content';
+  stCopy = 'copy';
+  stCut = 'cut';
+  stDictionary= 'dictionary';
+  stIdDictionary= 'iddictionary';
+  stSqlInsert= 'sqlinsert';
+  stSqlUpdate= 'sqlupdate';
+  stSqldelete= 'sqldelete';
+  stSqlExecStoredProc= 'sqlexecstoredproc';
+  stStoredProcname = 'storedprocname';
+  stDataOnly = 'dataonly';
+  stColnames = 'colnames';
+  stSecuritykey = 'securitykey';
+  stCompressed = 'compressed';
+  stMimeencode = 'mimeencode';
+  stEncrypt = 'encrypt';
+  stSchema= 'schema';
+  stKeylink='keylink';
+  stExcludeFields='excludefields';
+  stIncludeFields='includefields';
+  stData='data';
+  stParambilanhydrique='parambilanhydrique';
+  stBilanhydriqueTag='bilanhydrique';
+  stBilanCroissanceTag='previbet2';
+  stParamPrevibet='paramprevibet';
+  stEssai='essai';
+
+  stLoadFile='loadfile';
+  stFormat = 'format';
+  stFilename = 'filename';
+  stLocatectnobject = 'locatectnobject';
+  stLoadctnobject = 'loadctnobject';
+  stStoreCtnobject = 'storectnobject';
+  stSuppressCtnobject = 'suppressctnobject';
+  stkeyFields = 'keyFields';
+  stNom = 'nom';
+  stIdphoto = 'idphoto';
+  stClephoto = 'clephoto';
+  stClephotoEx = 'clephotoex';
+  stAlbum = 'album';
+  stSommaire = 'Sommaire';
+  stClephotoPho = 'clephotopho';
+  stClephotoExPho = 'clephotoexpho';
+  stIdObj = 'idobj';
+  stIdObjLoc = 'idobjloc';
+  stIdObjStade = 'IdObjStade'; //21.02.12 ajt
+  stCle = 'cle';
+  stcleproprietaire = 'cleproprietaire';
+  stAccesAuteurseul = 'accesauteurseul';
+  stindexertitle = 'indexertitle';
+  stindexerDossier = 'indexerdossier';
+  stIndexerTagPublic = 'indexerTagPublic';
+  stIndexerAuteur = 'indexerAuteur';
+  stIndexerTagKeywords = 'indexerTagKeywords';
+  stpublication = 'publication';
+  stidauteur = 'idauteur';
+  sttypedossier = 'typedossier';
+  stautorisation = 'autorisation';
+  stDateCreation = 'datecreation';
+  stDateModification = 'datemodification';
+  stDateRealisation = 'daterealisation';
+  stDescription = 'description';
+  stCotation = 'cotation';
+  stclepassword = 'clepassword';
+  stParentidkey='parentidkey';
+  stTypeNode='typenode';
+  stNodeDesc='nodedesc';
+  stidkey = 'idkey';
+  stidtemplate = 'idtemplate';
+  stLoadItems = 'loaditems';
+  stNumItems = 'numitems';
+  stmimeEncodeItems = 'mimeencodeitems';
+  stTrue = 'true';
+  stFalse = 'false';
+  stVisible = 'visible';
+  stMaxConnection = 'maxconnection';
+  stNombreConnection = 'nombreconnection';
+  stExcept = 'Except:';
+  stPrivate = 'private';
+  stPublic = 'public';
+  stKeywords = 'keywords';
+  stAuthor = 'author';
+  stFolder = 'folder';
+  stTeechart = 'teechart';
+  stBitmap = 'bitmap';
+  stPng = 'png';
+  stJpeg = 'jpeg';
+  stVml = 'vml';
+  stTypeDoc = 'typedoc';
+  stImage_jpeg='image/jpeg';
+  stimage_gif='image/gif';
+  stimage_png='image/png';
+  stDocument_word='application/msword';
+  stDocument_rtf='application/rtf';
+  stDocument_Excel='application/vnd.ms-excel';
+  stDocument_Pdf='application/pdf';
+  stDocument_Ppt='application/vnd.ms-powerpoint';
+  stDocument_Pps='application/vnd.ms-powerpoint';
+  stDocument_zip='application/x-zip-compressed';
+  stDocument_exe='application/octet-stream';
+  stDocument_octet_stream='application/octet-stream';
+  sttext_html = 'text/html';
+  stCrLeft = 'crleft';
+  stcrRight = 'crright';
+  stcrTop = 'crtop';
+  stcrBottom = 'crbottom';
+  stWidth = 'width';
+  stHeight ='height';
+  stleft = 'left';
+  stRight = 'right';
+  stCenter = 'center';
+  stVersion = 'version';
+  stjour = 'jour';
+  stMois = 'mois';
+  stAnnee = 'annee';
+  stItem = 'item';
+  stItems = 'items';
+  stconnected = 'connected';
+  stJpgQuality = 'JpgQuality';
+  stSignature = 'signature';
+  stVignette = 'vignette';
+  stTailleImage = 'tailleimage';
+  stTailleVignette = 'taillevignette';
+  stTailleVignetteImport = 'taillevignetteimport';
+  stCompJpegVignette = 'CompJpegVignette';
+  stCompressionJpeg = 'CompressionJpeg';
+  stLargeurMaxi = 'largeurmaxi';
+  stHauteurMaxi = 'hauteurmaxi';
+  stRognage = 'rognage';
+  stResampling = 'resampling';
+  stFondVignette = 'fondvignette';
+  stCritereTri = 'criteretri';
+  stOrdreAscendant = 'ordreascendant';
+  stWebCtnObject = 'hectorlib.webctnobject';
+  stwebbilanhydrique ='hectorlib.webbilanhydrique';
+  stwebGraph ='hectorlib.webgraph';
+  stWebDictionary ='hectorlib.webdictionary';
+  stIB_Query = 'hectorlib.IB_Query';
+  stWebMeteoTools = 'hectorlib.WebMeteoTools';
+  stIB_Dataset = 'hectorlib.IB_Dataset';
+  stWebIndexServer = 'hectorlib.WebIndexServer';
+  stPassword = 'PASSWORD';
+  stUsername = 'USERNAME';
+  stUser_name = 'USER_NAME';
+  stLc_ctype='lc_ctype=ISO8859_1';
+  stRoleName='sql_role_name';
+//  stLc_ctype='lc_ctype=NONE';
+  stApplication='APPLICATION';
+  stSelectionCount = 'selectioncount';
+  stLocal_addr='LOCAL_ADDR';
+  stCheminImageFond='cheminimagefond';
+  // Itb service - irrigation
+  // xml tags
+  stPlageDate ='plagedate';
+  stPlageDateFin ='plagedatefin';
+  stPlageDateDebut ='plagedatedebut';
+  stPluvioDatas = 'pluviodatas';
+  stPluvioData = 'pluviodata';
+  stEvapoDatas = 'evapodatas';
+  stEvapoData = 'evapodata';
+  stValeur = 'valeur';
+  stWebUpdate = 'webupdate';
+  stCheckInternet = 'checkinternet';
+  stUrlWebUpdate = 'urlwebupdate';
+  stUrlServiceMeteo = 'meteo.itbfr.net';
+
+  stItbServices = 'ITBServices';
+  stIrrigation = 'Irrigation';
+  stIrribet = 'Mes services';
+
+  stMailAdresseItbServices = 'itbservices@itbfr.org';
+  stMailSubjectItbServices = 'Itb Services';
+  stSmtpHost = 'smtp.itbfr.org';
+  stSmtp2Host = 'smtp.orange.fr';
+  stCoderegion = 'coderegion';
+  stStation = 'station';
+  stNomStation = 'nomstation';
+  stCodeInsee = 'codeinsee';
+  stCommune = 'commune';
+  stCodePostal = 'codepostal';
+  stLambert2X = 'lambert2x';
+  stLambert2Y = 'lambert2y';
+  stLatitude = 'latitude';
+  stLongitude = 'longitude';
+  stZoom = 'zoom';
+  stSeuil = 'seuil';
+  stNomVariable = 'nomvariable';
+  stDomainDialogs='dialogs';
+  stDomainLibCtn='ctnobjects';
+  stDomainDefault='default';
+  stModele='modele';
+  stKcModele='kcmodele';
+  stPrevibet ='previbet';
+  stItb='itb';
+
+implementation
+
+{$ifndef Android}
+uses jclsysinfo;
+{$endif}
+Initialization
+
+
+{$ifndef win64}
+{$ifndef Android}
+  if iswindows64 then
+     begin
+          stKeyAliasDatabase := '\Software\Wow6432Node\IBDatabase\';
+          stKeyReplication := '\Software\Wow6432Node\IBDatabase\replication\';
+          stKeyIndexation := '\Software\Wow6432Node\IBDatabase\indexation\';
+          stKeyColchique := '\Software\Wow6432Node\IBDatabase\colchique\';
+          stKeySoftware := '\Software\Wow6432Node\w-theque\';
+          stKeySoapServer := '\Software\Wow6432Node\WebCtnSoapServer\';
+          stKeyRestServer := '\Software\Wow6432Node\MobistorServer\';
+          stKeySoapAuthentification := '\Software\Wow6432Node\WebCtnSoapServer\authentification\';
+          stKeyHectorLib := '\Software\Wow6432Node\HectorLib\';
+          stKeyTreemenuPages := '\Software\Wow6432Node\HectorLib\TreeMenu\Pages\';
+          stKeyTreemenu := '\Software\Wow6432Node\HectorLib\TreeMenu\';
+     end
+   else
+{$endif}
+{$endif}
+     begin
+          stKeyAliasDatabase := '\software\IBDatabase\';
+          stKeyReplication := '\software\IBDatabase\replication\';
+          stKeyIndexation := '\software\IBDatabase\indexation\';
+          stKeyColchique := '\Software\IBDatabase\colchique\';
+          stKeySoftware :='\Software\w-theque\';
+          stKeySoapServer := '\Software\WebCtnSoapServer\';
+          stKeyRestServer := '\Software\MobistorServer\';
+          stKeySoapAuthentification := '\Software\WebCtnSoapServer\authentification\';
+          stKeyHectorLib := '\Software\HectorLib\';
+          stKeyTreemenuPages := '\Software\HectorLib\TreeMenu\Pages\';
+          stKeyTreemenu := '\Software\HectorLib\TreeMenu\';
+      end;
+
+
+  stctnEncryptKey :=  'S''il te plait, dessine moi un mouton';
+  stAliasHector_base := 'Hector_base';
+  stAliasHector_Local := 'Hector_local';
+  stAliasMeteo_base := 'Meteo_base';
+  stAliasBpe_base := 'Bpe_base';
+  stAliasInternet_base := 'Internet_base';
+  stAliasPhoto_base := 'Photo_base';
+  stAliasPhoto_Local := 'Photo_local';
+  stAliasPhoto_Demo := 'Demo';
+//  stAliasBilanHydrique := 'BilanHydrique';
+  stAliasITbServices := 'ITBServices';
+//  SoapHostServices := 'itbservices.dyndns.org';
+//  SoapHostServices := 'itbsoap.dyndns.org';
+  SoapHostServices := 'services.itbfr.org';
+//  SoapHostServices := 'localhost';
+//  SoapHostServices := 'carmen';
+  CompressSoap := true;
+  EncryptSoap := true;
+  DefaultUrlWebUpdate := 'http://services.itbfr.org/webupdate';
+  DefaultUrlServiceMeteo := 'http://meteo.itbfr.net';
+  PageWebUpdate := '/webupdates.asp';
+//  UrlWebRegister := 'http://itbsoap.dyndns.org/webregister';
+  UrlWebRegister := 'http://services.itbfr.org/webregister';
+  PageRegister := '/webregister.asp';
+
+  langappli := 1036;
+end.

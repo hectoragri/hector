@@ -1,0 +1,3175 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LibCtn\n"
+"POT-Creation-Date: 2003-11-02 11:34\n"
+"PO-Revision-Date: 2003-11-02 21:43+0100\n"
+"Last-Translator: ITB <itb@itbfr.org>\n"
+"Language-Team: ITB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. MasterLink..Caption
+#: CtnMasterLink.dfm:6
+msgid "MasterLink"
+msgstr ""
+
+#. MasterLink..Font.Name
+#. FormHYD..Font.Name
+#. FormHYD..Panel1..Label1..Font.Name
+#. FormHYD..Panel1..DBText1..Font.Name
+#. FormHYD..Gr1..TitleFont.Name
+#. FormHYD..Gr2..Font.Name
+#. FormHYD..Gr2..TitleFont.Name
+#. FormHYD..Panel2..Label2..Font.Name
+#: CtnMasterLink.dfm:11
+#: UFormHYD.dfm:11
+#: UFormHYD.dfm:46
+#: UFormHYD.dfm:62
+#: UFormHYD.dfm:113
+#: UFormHYD.dfm:130
+#: UFormHYD.dfm:138
+#: UFormHYD.dfm:169
+msgid "MS Sans Serif"
+msgstr "MS Sans Serif"
+
+#. MasterLink..SpeedButton1..Caption
+#: CtnMasterLink.dfm:23
+msgid ">>>"
+msgstr ""
+
+#. MADClotureEssai..QTYS....DeleteSQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADClotureEssai..UTYS....DeleteSQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:27
+#: MADCtnHecSyn50Lib.dfm:203
+#: BDEMad/MADCtnHecSyn50Lib.dfm:203
+#: FIBMad/MADCtnHecSyn50Lib.dfm:203
+msgid "delete from hectys50"
+msgstr ""
+
+#. MADClotureEssai..QTYS....DeleteSQL.Strings
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADClotureEssai..QSYN....DeleteSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....DeleteSQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:28
+#: FIBMADCtnHecSyn50Lib.dfm:113
+#: FIBMADCtnHecSyn50Lib.dfm:125
+#: FIBMADCtnHecSyn50Lib.dfm:155
+#: FIBMADCtnHecSyn50Lib.dfm:167
+#: FIBMADCtnHecSyn50Lib.dfm:196
+#: MADCtnHecSyn50Lib.dfm:163
+#: MADCtnHecSyn50Lib.dfm:204
+#: MADCtnHecSyn50Lib.dfm:223
+#: MADCtnHecSyn50Lib.dfm:240
+#: MADCtnHecSyn50Lib.dfm:258
+#: MADCtnHecSyn50Lib.dfm:275
+#: BDEMad/MADCtnHecSyn50Lib.dfm:163
+#: BDEMad/MADCtnHecSyn50Lib.dfm:204
+#: BDEMad/MADCtnHecSyn50Lib.dfm:223
+#: BDEMad/MADCtnHecSyn50Lib.dfm:240
+#: BDEMad/MADCtnHecSyn50Lib.dfm:258
+#: BDEMad/MADCtnHecSyn50Lib.dfm:275
+#: FIBMad/MADCtnHecSyn50Lib.dfm:163
+#: FIBMad/MADCtnHecSyn50Lib.dfm:204
+#: FIBMad/MADCtnHecSyn50Lib.dfm:223
+#: FIBMad/MADCtnHecSyn50Lib.dfm:240
+#: FIBMad/MADCtnHecSyn50Lib.dfm:258
+#: FIBMad/MADCtnHecSyn50Lib.dfm:275
+msgid "where"
+msgstr ""
+
+#. MADClotureEssai..QTYS....DeleteSQL.Strings
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADClotureEssai..QSYN....DeleteSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....DeleteSQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:29
+#: FIBMADCtnHecSyn50Lib.dfm:114
+#: FIBMADCtnHecSyn50Lib.dfm:126
+#: FIBMADCtnHecSyn50Lib.dfm:156
+#: FIBMADCtnHecSyn50Lib.dfm:168
+#: FIBMADCtnHecSyn50Lib.dfm:197
+#: MADCtnHecSyn50Lib.dfm:164
+#: MADCtnHecSyn50Lib.dfm:205
+#: MADCtnHecSyn50Lib.dfm:224
+#: MADCtnHecSyn50Lib.dfm:241
+#: MADCtnHecSyn50Lib.dfm:259
+#: MADCtnHecSyn50Lib.dfm:276
+#: BDEMad/MADCtnHecSyn50Lib.dfm:164
+#: BDEMad/MADCtnHecSyn50Lib.dfm:205
+#: BDEMad/MADCtnHecSyn50Lib.dfm:224
+#: BDEMad/MADCtnHecSyn50Lib.dfm:241
+#: BDEMad/MADCtnHecSyn50Lib.dfm:259
+#: BDEMad/MADCtnHecSyn50Lib.dfm:276
+#: FIBMad/MADCtnHecSyn50Lib.dfm:164
+#: FIBMad/MADCtnHecSyn50Lib.dfm:205
+#: FIBMad/MADCtnHecSyn50Lib.dfm:224
+#: FIBMad/MADCtnHecSyn50Lib.dfm:241
+#: FIBMad/MADCtnHecSyn50Lib.dfm:259
+#: FIBMad/MADCtnHecSyn50Lib.dfm:276
+msgid "  IDENTOBJ = :OLD_IDENTOBJ and"
+msgstr ""
+
+#. MADClotureEssai..QTYS....DeleteSQL.Strings
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....DeleteSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:30
+#: FIBMADCtnHecSyn50Lib.dfm:115
+#: MADCtnHecSyn50Lib.dfm:165
+#: MADCtnHecSyn50Lib.dfm:206
+#: BDEMad/MADCtnHecSyn50Lib.dfm:165
+#: BDEMad/MADCtnHecSyn50Lib.dfm:206
+#: FIBMad/MADCtnHecSyn50Lib.dfm:165
+#: FIBMad/MADCtnHecSyn50Lib.dfm:206
+msgid "  IDRECORD = :OLD_IDRECORD and"
+msgstr ""
+
+#. MADClotureEssai..QTYS....DeleteSQL.Strings
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....DeleteSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:31
+#: FIBMADCtnHecSyn50Lib.dfm:116
+#: MADCtnHecSyn50Lib.dfm:166
+#: MADCtnHecSyn50Lib.dfm:207
+#: BDEMad/MADCtnHecSyn50Lib.dfm:166
+#: BDEMad/MADCtnHecSyn50Lib.dfm:207
+#: FIBMad/MADCtnHecSyn50Lib.dfm:166
+#: FIBMad/MADCtnHecSyn50Lib.dfm:207
+msgid "  IDTYPEDONNEE = :OLD_IDTYPEDONNEE"
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:33
+#: MADCtnHecSyn50Lib.dfm:168
+#: BDEMad/MADCtnHecSyn50Lib.dfm:168
+#: FIBMad/MADCtnHecSyn50Lib.dfm:168
+msgid "insert into hectys50"
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:36
+#: MADCtnHecSyn50Lib.dfm:171
+#: BDEMad/MADCtnHecSyn50Lib.dfm:171
+#: FIBMad/MADCtnHecSyn50Lib.dfm:171
+msgid "  (IDENTOBJ, IDRECORD, IDTYPEDONNEE, CLEFICHIER, DATEREALISATION, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:37
+#: MADCtnHecSyn50Lib.dfm:172
+#: BDEMad/MADCtnHecSyn50Lib.dfm:172
+#: FIBMad/MADCtnHecSyn50Lib.dfm:172
+msgid "ORDRE, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:38
+#: MADCtnHecSyn50Lib.dfm:173
+#: BDEMad/MADCtnHecSyn50Lib.dfm:173
+#: FIBMad/MADCtnHecSyn50Lib.dfm:173
+msgid "   REPUTILE, NOM, ENTETE_LIGNE1, ENTETE_LIGNE2, ENTETE_LIGNE3, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:39
+#: MADCtnHecSyn50Lib.dfm:174
+#: BDEMad/MADCtnHecSyn50Lib.dfm:174
+#: FIBMad/MADCtnHecSyn50Lib.dfm:174
+msgid "ENTETE_LIGNE4, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:40
+#: MADCtnHecSyn50Lib.dfm:175
+#: BDEMad/MADCtnHecSyn50Lib.dfm:175
+#: FIBMad/MADCtnHecSyn50Lib.dfm:175
+msgid "   UNITE, STAT, DONMANQ, VALDM, LGPARC, NBRG, ECARTRG, ESPSEM, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:41
+#: MADCtnHecSyn50Lib.dfm:176
+#: BDEMad/MADCtnHecSyn50Lib.dfm:176
+#: FIBMad/MADCtnHecSyn50Lib.dfm:176
+msgid "COEFCALC, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:42
+#: MADCtnHecSyn50Lib.dfm:177
+#: BDEMad/MADCtnHecSyn50Lib.dfm:177
+#: FIBMad/MADCtnHecSyn50Lib.dfm:177
+msgid "   ACTIF, SOMME, CALCUL, ORDRETRI, ADDITION, NOTGENERE, TRANSF, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:43
+#: MADCtnHecSyn50Lib.dfm:178
+#: BDEMad/MADCtnHecSyn50Lib.dfm:178
+#: FIBMad/MADCtnHecSyn50Lib.dfm:178
+msgid "TYPETRANSF, "
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:46
+#: MADCtnHecSyn50Lib.dfm:181
+#: BDEMad/MADCtnHecSyn50Lib.dfm:181
+#: FIBMad/MADCtnHecSyn50Lib.dfm:181
+msgid "   DECSAISIE, VALMAX, INDICCREE, DECIMALE, IDUNITESAISIE, IDUNITECALCUL, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:47
+msgid "   IDTYPEMESURE, IDTYPECALCULMESURE,IDAUTEUR)"
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADClotureEssai..QSYN....InsertSQL.Strings
+#. MADClotureEssai..QMOY....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADClotureEssai..USYN....InsertSQL.Strings
+#. MADClotureEssai..UMOY....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:48
+#: FIBMADCtnHecSyn50Lib.dfm:135
+#: FIBMADCtnHecSyn50Lib.dfm:177
+#: MADCtnHecSyn50Lib.dfm:183
+#: MADCtnHecSyn50Lib.dfm:233
+#: MADCtnHecSyn50Lib.dfm:268
+#: BDEMad/MADCtnHecSyn50Lib.dfm:183
+#: BDEMad/MADCtnHecSyn50Lib.dfm:233
+#: BDEMad/MADCtnHecSyn50Lib.dfm:268
+#: FIBMad/MADCtnHecSyn50Lib.dfm:183
+#: FIBMad/MADCtnHecSyn50Lib.dfm:233
+#: FIBMad/MADCtnHecSyn50Lib.dfm:268
+msgid "values"
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:51
+#: MADCtnHecSyn50Lib.dfm:186
+#: BDEMad/MADCtnHecSyn50Lib.dfm:186
+#: FIBMad/MADCtnHecSyn50Lib.dfm:186
+msgid "  (:IDENTOBJ, :IDRECORD, :IDTYPEDONNEE, :CLEFICHIER, :DATEREALISATION, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:52
+#: MADCtnHecSyn50Lib.dfm:187
+#: BDEMad/MADCtnHecSyn50Lib.dfm:187
+#: FIBMad/MADCtnHecSyn50Lib.dfm:187
+msgid "   :ORDRE, :REPUTILE, :NOM, :ENTETE_LIGNE1, :ENTETE_LIGNE2, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:53
+#: MADCtnHecSyn50Lib.dfm:188
+#: BDEMad/MADCtnHecSyn50Lib.dfm:188
+#: FIBMad/MADCtnHecSyn50Lib.dfm:188
+msgid ":ENTETE_LIGNE3, "
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:56
+#: MADCtnHecSyn50Lib.dfm:191
+#: BDEMad/MADCtnHecSyn50Lib.dfm:191
+#: FIBMad/MADCtnHecSyn50Lib.dfm:191
+msgid "   :ENTETE_LIGNE4, :UNITE, :STAT, :DONMANQ, :VALDM, :LGPARC, :NBRG, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:57
+#: MADCtnHecSyn50Lib.dfm:192
+#: BDEMad/MADCtnHecSyn50Lib.dfm:192
+#: FIBMad/MADCtnHecSyn50Lib.dfm:192
+msgid ":ECARTRG, "
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:60
+#: MADCtnHecSyn50Lib.dfm:195
+#: BDEMad/MADCtnHecSyn50Lib.dfm:195
+#: FIBMad/MADCtnHecSyn50Lib.dfm:195
+msgid "   :ESPSEM, :COEFCALC, :ACTIF, :SOMME, :CALCUL, :ORDRETRI, :ADDITION, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:61
+#: MADCtnHecSyn50Lib.dfm:196
+#: BDEMad/MADCtnHecSyn50Lib.dfm:196
+#: FIBMad/MADCtnHecSyn50Lib.dfm:196
+msgid ":NOTGENERE, "
+msgstr ""
+
+#. MADClotureEssai..QTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#. MADClotureEssai..UTYS......InsertSQL.Strings
+#. MADCloture..UTYS......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:64
+#: MADCtnHecSyn50Lib.dfm:199
+#: BDEMad/MADCtnHecSyn50Lib.dfm:199
+#: FIBMad/MADCtnHecSyn50Lib.dfm:199
+msgid "   :TRANSF, :TYPETRANSF, :DECSAISIE, :VALMAX, :INDICCREE, :DECIMALE, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:65
+#: MADCtnHecSyn50Lib.dfm:200
+#: BDEMad/MADCtnHecSyn50Lib.dfm:200
+#: FIBMad/MADCtnHecSyn50Lib.dfm:200
+msgid ":IDUNITESAISIE, "
+msgstr ""
+
+#. MADClotureEssai..QTYS....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:66
+msgid "   :IDUNITECALCUL, :IDTYPEMESURE, :IDTYPECALCULMESURE,:IDAUTEUR)"
+msgstr ""
+
+#. MADClotureEssai..QTYS....SelectSQL.Strings
+#. MADCloture..QTYS....SQL.Strings
+#. MADClotureEssai..QTYS....SQL.Strings
+#. MADCloture..QTYS....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:69
+#: MADCtnHecSyn50Lib.dfm:12
+#: BDEMad/MADCtnHecSyn50Lib.dfm:12
+#: FIBMad/MADCtnHecSyn50Lib.dfm:12
+msgid "select * from hectys50 where identobj=:identobj"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:73
+#: MADCtnHecSyn50Lib.dfm:124
+#: BDEMad/MADCtnHecSyn50Lib.dfm:124
+#: FIBMad/MADCtnHecSyn50Lib.dfm:124
+msgid "update hectys50"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:74
+#: FIBMADCtnHecSyn50Lib.dfm:146
+#: FIBMADCtnHecSyn50Lib.dfm:188
+#: MADCtnHecSyn50Lib.dfm:125
+#: MADCtnHecSyn50Lib.dfm:214
+#: MADCtnHecSyn50Lib.dfm:250
+#: BDEMad/MADCtnHecSyn50Lib.dfm:125
+#: BDEMad/MADCtnHecSyn50Lib.dfm:214
+#: BDEMad/MADCtnHecSyn50Lib.dfm:250
+#: FIBMad/MADCtnHecSyn50Lib.dfm:125
+#: FIBMad/MADCtnHecSyn50Lib.dfm:214
+#: FIBMad/MADCtnHecSyn50Lib.dfm:250
+msgid "set"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:75
+#: FIBMADCtnHecSyn50Lib.dfm:147
+#: FIBMADCtnHecSyn50Lib.dfm:189
+#: MADCtnHecSyn50Lib.dfm:126
+#: MADCtnHecSyn50Lib.dfm:215
+#: MADCtnHecSyn50Lib.dfm:251
+#: BDEMad/MADCtnHecSyn50Lib.dfm:126
+#: BDEMad/MADCtnHecSyn50Lib.dfm:215
+#: BDEMad/MADCtnHecSyn50Lib.dfm:251
+#: FIBMad/MADCtnHecSyn50Lib.dfm:126
+#: FIBMad/MADCtnHecSyn50Lib.dfm:215
+#: FIBMad/MADCtnHecSyn50Lib.dfm:251
+msgid "  IDENTOBJ = :IDENTOBJ,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:76
+#: FIBMADCtnHecSyn50Lib.dfm:150
+#: FIBMADCtnHecSyn50Lib.dfm:193
+#: MADCtnHecSyn50Lib.dfm:127
+#: MADCtnHecSyn50Lib.dfm:218
+#: MADCtnHecSyn50Lib.dfm:255
+#: BDEMad/MADCtnHecSyn50Lib.dfm:127
+#: BDEMad/MADCtnHecSyn50Lib.dfm:218
+#: BDEMad/MADCtnHecSyn50Lib.dfm:255
+#: FIBMad/MADCtnHecSyn50Lib.dfm:127
+#: FIBMad/MADCtnHecSyn50Lib.dfm:218
+#: FIBMad/MADCtnHecSyn50Lib.dfm:255
+msgid "  IDRECORD = :IDRECORD,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:77
+#: MADCtnHecSyn50Lib.dfm:128
+#: BDEMad/MADCtnHecSyn50Lib.dfm:128
+#: FIBMad/MADCtnHecSyn50Lib.dfm:128
+msgid "  IDTYPEDONNEE = :IDTYPEDONNEE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:78
+#: MADCtnHecSyn50Lib.dfm:129
+#: BDEMad/MADCtnHecSyn50Lib.dfm:129
+#: FIBMad/MADCtnHecSyn50Lib.dfm:129
+msgid "  CLEFICHIER = :CLEFICHIER,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:79
+#: MADCtnHecSyn50Lib.dfm:130
+#: BDEMad/MADCtnHecSyn50Lib.dfm:130
+#: FIBMad/MADCtnHecSyn50Lib.dfm:130
+msgid "  DATEREALISATION = :DATEREALISATION,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:80
+#: MADCtnHecSyn50Lib.dfm:131
+#: BDEMad/MADCtnHecSyn50Lib.dfm:131
+#: FIBMad/MADCtnHecSyn50Lib.dfm:131
+msgid "  ORDRE = :ORDRE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:81
+#: MADCtnHecSyn50Lib.dfm:132
+#: BDEMad/MADCtnHecSyn50Lib.dfm:132
+#: FIBMad/MADCtnHecSyn50Lib.dfm:132
+msgid "  REPUTILE = :REPUTILE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:82
+#: MADCtnHecSyn50Lib.dfm:133
+#: BDEMad/MADCtnHecSyn50Lib.dfm:133
+#: FIBMad/MADCtnHecSyn50Lib.dfm:133
+msgid "  NOM = :NOM,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:83
+#: MADCtnHecSyn50Lib.dfm:134
+#: BDEMad/MADCtnHecSyn50Lib.dfm:134
+#: FIBMad/MADCtnHecSyn50Lib.dfm:134
+msgid "  ENTETE_LIGNE1 = :ENTETE_LIGNE1,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:84
+#: MADCtnHecSyn50Lib.dfm:135
+#: BDEMad/MADCtnHecSyn50Lib.dfm:135
+#: FIBMad/MADCtnHecSyn50Lib.dfm:135
+msgid "  ENTETE_LIGNE2 = :ENTETE_LIGNE2,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:85
+#: MADCtnHecSyn50Lib.dfm:136
+#: BDEMad/MADCtnHecSyn50Lib.dfm:136
+#: FIBMad/MADCtnHecSyn50Lib.dfm:136
+msgid "  ENTETE_LIGNE3 = :ENTETE_LIGNE3,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:86
+#: MADCtnHecSyn50Lib.dfm:137
+#: BDEMad/MADCtnHecSyn50Lib.dfm:137
+#: FIBMad/MADCtnHecSyn50Lib.dfm:137
+msgid "  ENTETE_LIGNE4 = :ENTETE_LIGNE4,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:87
+#: MADCtnHecSyn50Lib.dfm:138
+#: BDEMad/MADCtnHecSyn50Lib.dfm:138
+#: FIBMad/MADCtnHecSyn50Lib.dfm:138
+msgid "  UNITE = :UNITE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:88
+#: MADCtnHecSyn50Lib.dfm:139
+#: BDEMad/MADCtnHecSyn50Lib.dfm:139
+#: FIBMad/MADCtnHecSyn50Lib.dfm:139
+msgid "  STAT = :STAT,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:89
+#: MADCtnHecSyn50Lib.dfm:140
+#: BDEMad/MADCtnHecSyn50Lib.dfm:140
+#: FIBMad/MADCtnHecSyn50Lib.dfm:140
+msgid "  DONMANQ = :DONMANQ,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:90
+#: MADCtnHecSyn50Lib.dfm:141
+#: BDEMad/MADCtnHecSyn50Lib.dfm:141
+#: FIBMad/MADCtnHecSyn50Lib.dfm:141
+msgid "  VALDM = :VALDM,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:91
+#: MADCtnHecSyn50Lib.dfm:142
+#: BDEMad/MADCtnHecSyn50Lib.dfm:142
+#: FIBMad/MADCtnHecSyn50Lib.dfm:142
+msgid "  LGPARC = :LGPARC,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:92
+#: MADCtnHecSyn50Lib.dfm:143
+#: BDEMad/MADCtnHecSyn50Lib.dfm:143
+#: FIBMad/MADCtnHecSyn50Lib.dfm:143
+msgid "  NBRG = :NBRG,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:93
+#: MADCtnHecSyn50Lib.dfm:144
+#: BDEMad/MADCtnHecSyn50Lib.dfm:144
+#: FIBMad/MADCtnHecSyn50Lib.dfm:144
+msgid "  ECARTRG = :ECARTRG,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:94
+#: MADCtnHecSyn50Lib.dfm:145
+#: BDEMad/MADCtnHecSyn50Lib.dfm:145
+#: FIBMad/MADCtnHecSyn50Lib.dfm:145
+msgid "  ESPSEM = :ESPSEM,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:95
+#: MADCtnHecSyn50Lib.dfm:146
+#: BDEMad/MADCtnHecSyn50Lib.dfm:146
+#: FIBMad/MADCtnHecSyn50Lib.dfm:146
+msgid "  COEFCALC = :COEFCALC,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:96
+#: MADCtnHecSyn50Lib.dfm:147
+#: BDEMad/MADCtnHecSyn50Lib.dfm:147
+#: FIBMad/MADCtnHecSyn50Lib.dfm:147
+msgid "  ACTIF = :ACTIF,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:97
+#: MADCtnHecSyn50Lib.dfm:148
+#: BDEMad/MADCtnHecSyn50Lib.dfm:148
+#: FIBMad/MADCtnHecSyn50Lib.dfm:148
+msgid "  SOMME = :SOMME,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:98
+#: MADCtnHecSyn50Lib.dfm:149
+#: BDEMad/MADCtnHecSyn50Lib.dfm:149
+#: FIBMad/MADCtnHecSyn50Lib.dfm:149
+msgid "  CALCUL = :CALCUL,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:99
+#: MADCtnHecSyn50Lib.dfm:150
+#: BDEMad/MADCtnHecSyn50Lib.dfm:150
+#: FIBMad/MADCtnHecSyn50Lib.dfm:150
+msgid "  ORDRETRI = :ORDRETRI,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:100
+#: MADCtnHecSyn50Lib.dfm:151
+#: BDEMad/MADCtnHecSyn50Lib.dfm:151
+#: FIBMad/MADCtnHecSyn50Lib.dfm:151
+msgid "  ADDITION = :ADDITION,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:101
+#: MADCtnHecSyn50Lib.dfm:152
+#: BDEMad/MADCtnHecSyn50Lib.dfm:152
+#: FIBMad/MADCtnHecSyn50Lib.dfm:152
+msgid "  NOTGENERE = :NOTGENERE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:102
+#: MADCtnHecSyn50Lib.dfm:153
+#: BDEMad/MADCtnHecSyn50Lib.dfm:153
+#: FIBMad/MADCtnHecSyn50Lib.dfm:153
+msgid "  TRANSF = :TRANSF,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:103
+#: MADCtnHecSyn50Lib.dfm:154
+#: BDEMad/MADCtnHecSyn50Lib.dfm:154
+#: FIBMad/MADCtnHecSyn50Lib.dfm:154
+msgid "  TYPETRANSF = :TYPETRANSF,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:104
+#: MADCtnHecSyn50Lib.dfm:155
+#: BDEMad/MADCtnHecSyn50Lib.dfm:155
+#: FIBMad/MADCtnHecSyn50Lib.dfm:155
+msgid "  DECSAISIE = :DECSAISIE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:105
+#: MADCtnHecSyn50Lib.dfm:156
+#: BDEMad/MADCtnHecSyn50Lib.dfm:156
+#: FIBMad/MADCtnHecSyn50Lib.dfm:156
+msgid "  VALMAX = :VALMAX,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:106
+#: MADCtnHecSyn50Lib.dfm:157
+#: BDEMad/MADCtnHecSyn50Lib.dfm:157
+#: FIBMad/MADCtnHecSyn50Lib.dfm:157
+msgid "  INDICCREE = :INDICCREE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:107
+#: MADCtnHecSyn50Lib.dfm:158
+#: BDEMad/MADCtnHecSyn50Lib.dfm:158
+#: FIBMad/MADCtnHecSyn50Lib.dfm:158
+msgid "  DECIMALE = :DECIMALE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:108
+#: MADCtnHecSyn50Lib.dfm:159
+#: BDEMad/MADCtnHecSyn50Lib.dfm:159
+#: FIBMad/MADCtnHecSyn50Lib.dfm:159
+msgid "  IDUNITESAISIE = :IDUNITESAISIE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:109
+#: MADCtnHecSyn50Lib.dfm:160
+#: BDEMad/MADCtnHecSyn50Lib.dfm:160
+#: FIBMad/MADCtnHecSyn50Lib.dfm:160
+msgid "  IDUNITECALCUL = :IDUNITECALCUL,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:110
+#: MADCtnHecSyn50Lib.dfm:161
+#: BDEMad/MADCtnHecSyn50Lib.dfm:161
+#: FIBMad/MADCtnHecSyn50Lib.dfm:161
+msgid "  IDTYPEMESURE = :IDTYPEMESURE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:111
+msgid "  IDTYPECALCULMESURE = :IDTYPECALCULMESURE,"
+msgstr ""
+
+#. MADClotureEssai..QTYS....UpdateSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:112
+msgid "  IDAUTEUR = :IDAUTEUR"
+msgstr ""
+
+#. MADClotureEssai..QSYN....DeleteSQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADClotureEssai..USYN....DeleteSQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:124
+#: MADCtnHecSyn50Lib.dfm:239
+#: BDEMad/MADCtnHecSyn50Lib.dfm:239
+#: FIBMad/MADCtnHecSyn50Lib.dfm:239
+msgid "delete from hecsyn50"
+msgstr ""
+
+#. MADClotureEssai..QSYN....DeleteSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:127
+#: FIBMADCtnHecSyn50Lib.dfm:157
+#: FIBMADCtnHecSyn50Lib.dfm:169
+#: FIBMADCtnHecSyn50Lib.dfm:198
+#: MADCtnHecSyn50Lib.dfm:225
+#: MADCtnHecSyn50Lib.dfm:242
+#: MADCtnHecSyn50Lib.dfm:260
+#: MADCtnHecSyn50Lib.dfm:277
+#: BDEMad/MADCtnHecSyn50Lib.dfm:225
+#: BDEMad/MADCtnHecSyn50Lib.dfm:242
+#: BDEMad/MADCtnHecSyn50Lib.dfm:260
+#: BDEMad/MADCtnHecSyn50Lib.dfm:277
+#: FIBMad/MADCtnHecSyn50Lib.dfm:225
+#: FIBMad/MADCtnHecSyn50Lib.dfm:242
+#: FIBMad/MADCtnHecSyn50Lib.dfm:260
+#: FIBMad/MADCtnHecSyn50Lib.dfm:277
+msgid "  IDOBJLISTE = :OLD_IDOBJLISTE and"
+msgstr ""
+
+#. MADClotureEssai..QSYN....DeleteSQL.Strings
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....DeleteSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..USYN....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:128
+#: FIBMADCtnHecSyn50Lib.dfm:158
+#: MADCtnHecSyn50Lib.dfm:226
+#: MADCtnHecSyn50Lib.dfm:243
+#: BDEMad/MADCtnHecSyn50Lib.dfm:226
+#: BDEMad/MADCtnHecSyn50Lib.dfm:243
+#: FIBMad/MADCtnHecSyn50Lib.dfm:226
+#: FIBMad/MADCtnHecSyn50Lib.dfm:243
+msgid "  IDOBJFACTEUR = :OLD_IDOBJFACTEUR"
+msgstr ""
+
+#. MADClotureEssai..QSYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#. MADClotureEssai..USYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:130
+#: MADCtnHecSyn50Lib.dfm:228
+#: BDEMad/MADCtnHecSyn50Lib.dfm:228
+#: FIBMad/MADCtnHecSyn50Lib.dfm:228
+msgid "insert into hecsyn50"
+msgstr ""
+
+#. MADClotureEssai..QSYN......InsertSQL.Strings
+#. MADCloture..USYN......InsertSQL.Strings
+#. MADClotureEssai..USYN......InsertSQL.Strings
+#. MADCloture..USYN......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:133
+#: MADCtnHecSyn50Lib.dfm:231
+#: BDEMad/MADCtnHecSyn50Lib.dfm:231
+#: FIBMad/MADCtnHecSyn50Lib.dfm:231
+msgid "  (IDENTOBJ, IDOBJLISTE, IDOBJFACTEUR, IDRECORD, MOYTEMOIN, ECARTTYPE, "
+msgstr ""
+
+#. MADClotureEssai..QSYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#. MADClotureEssai..USYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:134
+#: MADCtnHecSyn50Lib.dfm:232
+#: BDEMad/MADCtnHecSyn50Lib.dfm:232
+#: FIBMad/MADCtnHecSyn50Lib.dfm:232
+msgid "   MOYGENERALE, RISQUE)"
+msgstr ""
+
+#. MADClotureEssai..QSYN......InsertSQL.Strings
+#. MADCloture..USYN......InsertSQL.Strings
+#. MADClotureEssai..USYN......InsertSQL.Strings
+#. MADCloture..USYN......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:138
+#: MADCtnHecSyn50Lib.dfm:236
+#: BDEMad/MADCtnHecSyn50Lib.dfm:236
+#: FIBMad/MADCtnHecSyn50Lib.dfm:236
+msgid "  (:IDENTOBJ, :IDOBJLISTE, :IDOBJFACTEUR, :IDRECORD, :MOYTEMOIN, :ECARTTYPE, "
+msgstr ""
+
+#. MADClotureEssai..QSYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#. MADClotureEssai..USYN....InsertSQL.Strings
+#. MADCloture..USYN....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:139
+#: MADCtnHecSyn50Lib.dfm:237
+#: BDEMad/MADCtnHecSyn50Lib.dfm:237
+#: FIBMad/MADCtnHecSyn50Lib.dfm:237
+msgid "   :MOYGENERALE, :RISQUE)"
+msgstr ""
+
+#. MADClotureEssai..QSYN....SelectSQL.Strings
+#. MADCloture..QSYN....SQL.Strings
+#. MADClotureEssai..QSYN....SQL.Strings
+#. MADCloture..QSYN....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:141
+#: MADCtnHecSyn50Lib.dfm:28
+#: BDEMad/MADCtnHecSyn50Lib.dfm:28
+#: FIBMad/MADCtnHecSyn50Lib.dfm:28
+msgid "select * from hecsyn50 where identobj=:identobj"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:145
+#: MADCtnHecSyn50Lib.dfm:213
+#: BDEMad/MADCtnHecSyn50Lib.dfm:213
+#: FIBMad/MADCtnHecSyn50Lib.dfm:213
+msgid "update hecsyn50"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:148
+#: FIBMADCtnHecSyn50Lib.dfm:190
+#: MADCtnHecSyn50Lib.dfm:216
+#: MADCtnHecSyn50Lib.dfm:252
+#: BDEMad/MADCtnHecSyn50Lib.dfm:216
+#: BDEMad/MADCtnHecSyn50Lib.dfm:252
+#: FIBMad/MADCtnHecSyn50Lib.dfm:216
+#: FIBMad/MADCtnHecSyn50Lib.dfm:252
+msgid "  IDOBJLISTE = :IDOBJLISTE,"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:149
+#: FIBMADCtnHecSyn50Lib.dfm:191
+#: MADCtnHecSyn50Lib.dfm:217
+#: MADCtnHecSyn50Lib.dfm:253
+#: BDEMad/MADCtnHecSyn50Lib.dfm:217
+#: BDEMad/MADCtnHecSyn50Lib.dfm:253
+#: FIBMad/MADCtnHecSyn50Lib.dfm:217
+#: FIBMad/MADCtnHecSyn50Lib.dfm:253
+msgid "  IDOBJFACTEUR = :IDOBJFACTEUR,"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:151
+#: MADCtnHecSyn50Lib.dfm:219
+#: BDEMad/MADCtnHecSyn50Lib.dfm:219
+#: FIBMad/MADCtnHecSyn50Lib.dfm:219
+msgid "  MOYTEMOIN = :MOYTEMOIN,"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:152
+#: MADCtnHecSyn50Lib.dfm:220
+#: BDEMad/MADCtnHecSyn50Lib.dfm:220
+#: FIBMad/MADCtnHecSyn50Lib.dfm:220
+msgid "  ECARTTYPE = :ECARTTYPE,"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:153
+#: MADCtnHecSyn50Lib.dfm:221
+#: BDEMad/MADCtnHecSyn50Lib.dfm:221
+#: FIBMad/MADCtnHecSyn50Lib.dfm:221
+msgid "  MOYGENERALE = :MOYGENERALE,"
+msgstr ""
+
+#. MADClotureEssai..QSYN....UpdateSQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#. MADClotureEssai..USYN....ModifySQL.Strings
+#. MADCloture..USYN....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:154
+#: MADCtnHecSyn50Lib.dfm:222
+#: BDEMad/MADCtnHecSyn50Lib.dfm:222
+#: FIBMad/MADCtnHecSyn50Lib.dfm:222
+msgid "  RISQUE = :RISQUE"
+msgstr ""
+
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:166
+#: MADCtnHecSyn50Lib.dfm:274
+#: BDEMad/MADCtnHecSyn50Lib.dfm:274
+#: FIBMad/MADCtnHecSyn50Lib.dfm:274
+msgid "delete from hecmoy50"
+msgstr ""
+
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:170
+#: FIBMADCtnHecSyn50Lib.dfm:199
+#: MADCtnHecSyn50Lib.dfm:261
+#: MADCtnHecSyn50Lib.dfm:278
+#: BDEMad/MADCtnHecSyn50Lib.dfm:261
+#: BDEMad/MADCtnHecSyn50Lib.dfm:278
+#: FIBMad/MADCtnHecSyn50Lib.dfm:261
+#: FIBMad/MADCtnHecSyn50Lib.dfm:278
+msgid "  IDOBJFACTEUR = :OLD_IDOBJFACTEUR and"
+msgstr ""
+
+#. MADClotureEssai..QMOY....DeleteSQL.Strings
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....DeleteSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....DeleteSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:171
+#: FIBMADCtnHecSyn50Lib.dfm:200
+#: MADCtnHecSyn50Lib.dfm:262
+#: MADCtnHecSyn50Lib.dfm:279
+#: BDEMad/MADCtnHecSyn50Lib.dfm:262
+#: BDEMad/MADCtnHecSyn50Lib.dfm:279
+#: FIBMad/MADCtnHecSyn50Lib.dfm:262
+#: FIBMad/MADCtnHecSyn50Lib.dfm:279
+msgid "  IDOBJNIVEAU = :OLD_IDOBJNIVEAU"
+msgstr ""
+
+#. MADClotureEssai..QMOY....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#. MADClotureEssai..UMOY....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:173
+#: MADCtnHecSyn50Lib.dfm:264
+#: BDEMad/MADCtnHecSyn50Lib.dfm:264
+#: FIBMad/MADCtnHecSyn50Lib.dfm:264
+msgid "insert into hecmoy50"
+msgstr ""
+
+#. MADClotureEssai..QMOY......InsertSQL.Strings
+#. MADCloture..UMOY......InsertSQL.Strings
+#. MADClotureEssai..UMOY......InsertSQL.Strings
+#. MADCloture..UMOY......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:176
+#: MADCtnHecSyn50Lib.dfm:267
+#: BDEMad/MADCtnHecSyn50Lib.dfm:267
+#: FIBMad/MADCtnHecSyn50Lib.dfm:267
+msgid "  (IDENTOBJ, IDOBJLISTE, IDOBJFACTEUR, IDOBJNIVEAU, IDRECORD, VALEUR, VALEURTEMOIN)"
+msgstr ""
+
+#. MADClotureEssai..QMOY......InsertSQL.Strings
+#. MADCloture..UMOY......InsertSQL.Strings
+#. MADClotureEssai..UMOY......InsertSQL.Strings
+#. MADCloture..UMOY......InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:180
+#: MADCtnHecSyn50Lib.dfm:271
+#: BDEMad/MADCtnHecSyn50Lib.dfm:271
+#: FIBMad/MADCtnHecSyn50Lib.dfm:271
+msgid "  (:IDENTOBJ, :IDOBJLISTE, :IDOBJFACTEUR, :IDOBJNIVEAU, :IDRECORD, :VALEUR, "
+msgstr ""
+
+#. MADClotureEssai..QMOY....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#. MADClotureEssai..UMOY....InsertSQL.Strings
+#. MADCloture..UMOY....InsertSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:181
+#: MADCtnHecSyn50Lib.dfm:272
+#: BDEMad/MADCtnHecSyn50Lib.dfm:272
+#: FIBMad/MADCtnHecSyn50Lib.dfm:272
+msgid "   :VALEURTEMOIN)"
+msgstr ""
+
+#. MADClotureEssai..QMOY....SelectSQL.Strings
+#. MADCloture..QMOY....SQL.Strings
+#. MADClotureEssai..QMOY....SQL.Strings
+#. MADCloture..QMOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:183
+#: MADCtnHecSyn50Lib.dfm:80
+#: BDEMad/MADCtnHecSyn50Lib.dfm:80
+#: FIBMad/MADCtnHecSyn50Lib.dfm:80
+msgid "select * from hecmoy50 where identobj=:identobj"
+msgstr ""
+
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:187
+#: MADCtnHecSyn50Lib.dfm:249
+#: BDEMad/MADCtnHecSyn50Lib.dfm:249
+#: FIBMad/MADCtnHecSyn50Lib.dfm:249
+msgid "update hecmoy50"
+msgstr ""
+
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:192
+#: MADCtnHecSyn50Lib.dfm:254
+#: BDEMad/MADCtnHecSyn50Lib.dfm:254
+#: FIBMad/MADCtnHecSyn50Lib.dfm:254
+msgid "  IDOBJNIVEAU = :IDOBJNIVEAU,"
+msgstr ""
+
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:194
+#: MADCtnHecSyn50Lib.dfm:256
+#: BDEMad/MADCtnHecSyn50Lib.dfm:256
+#: FIBMad/MADCtnHecSyn50Lib.dfm:256
+msgid "  VALEUR = :VALEUR,"
+msgstr ""
+
+#. MADClotureEssai..QMOY....UpdateSQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#. MADClotureEssai..UMOY....ModifySQL.Strings
+#. MADCloture..UMOY....ModifySQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:195
+#: MADCtnHecSyn50Lib.dfm:257
+#: BDEMad/MADCtnHecSyn50Lib.dfm:257
+#: FIBMad/MADCtnHecSyn50Lib.dfm:257
+msgid "  VALEURTEMOIN = :VALEURTEMOIN"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:208
+#: MADCtnHecSyn50Lib.dfm:301
+#: BDEMad/MADCtnHecSyn50Lib.dfm:302
+#: FIBMad/MADCtnHecSyn50Lib.dfm:302
+msgid "SELECT Hecniv50.IDENTOBJ, Hecbib50.ANNEE, "
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV......SelectSQL.Strings
+#. MADCloture..QBIB_NIV......SQL.Strings
+#. MADClotureEssai..QBIB_NIV......SQL.Strings
+#. MADCloture..QBIB_NIV......SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:211
+#: MADCtnHecSyn50Lib.dfm:304
+#: BDEMad/MADCtnHecSyn50Lib.dfm:305
+#: FIBMad/MADCtnHecSyn50Lib.dfm:305
+msgid "Hecbib50.CODEPROTOCOLE,hecbib50.codeIMPLANTATION, Hecbib50.CODEREGION, "
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:212
+#: MADCtnHecSyn50Lib.dfm:305
+#: BDEMad/MADCtnHecSyn50Lib.dfm:306
+#: FIBMad/MADCtnHecSyn50Lib.dfm:306
+msgid "Hecbib50.LIEUESSAI, Hecbib50.DATESEMIS, Hecbib50.DATERECOLTE,"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:213
+#: MADCtnHecSyn50Lib.dfm:306
+#: BDEMad/MADCtnHecSyn50Lib.dfm:307
+#: FIBMad/MADCtnHecSyn50Lib.dfm:307
+msgid " Hecniv50.IDOBJFACTEUR, Hecniv50.IDOBJNIVEAU"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:214
+#: FIBMADCtnHecSyn50Lib.dfm:356
+#: MADCtnHecSyn50Lib.dfm:307
+#: MADCtnHecSyn50Lib.dfm:492
+#: BDEMad/MADCtnHecSyn50Lib.dfm:308
+#: BDEMad/MADCtnHecSyn50Lib.dfm:494
+#: FIBMad/MADCtnHecSyn50Lib.dfm:308
+#: FIBMad/MADCtnHecSyn50Lib.dfm:494
+msgid "FROM HECNIV50 niv"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:215
+#: FIBMADCtnHecSyn50Lib.dfm:367
+#: MADCtnHecSyn50Lib.dfm:308
+#: MADCtnHecSyn50Lib.dfm:503
+#: BDEMad/MADCtnHecSyn50Lib.dfm:309
+#: BDEMad/MADCtnHecSyn50Lib.dfm:505
+#: FIBMad/MADCtnHecSyn50Lib.dfm:309
+#: FIBMad/MADCtnHecSyn50Lib.dfm:505
+msgid "   INNER JOIN HECBIB50 bib"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:216
+#: MADCtnHecSyn50Lib.dfm:309
+#: BDEMad/MADCtnHecSyn50Lib.dfm:310
+#: FIBMad/MADCtnHecSyn50Lib.dfm:310
+msgid "   ON  (niv.IDENTOBJ = bib.IDENTOBJ)  "
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:217
+#: FIBMADCtnHecSyn50Lib.dfm:291
+#: MADCtnHecSyn50Lib.dfm:310
+#: MADCtnHecSyn50Lib.dfm:398
+#: BDEMad/MADCtnHecSyn50Lib.dfm:311
+#: BDEMad/MADCtnHecSyn50Lib.dfm:399
+#: FIBMad/MADCtnHecSyn50Lib.dfm:311
+#: FIBMad/MADCtnHecSyn50Lib.dfm:399
+msgid "where "
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:218
+#: MADCtnHecSyn50Lib.dfm:311
+#: BDEMad/MADCtnHecSyn50Lib.dfm:312
+#: FIBMad/MADCtnHecSyn50Lib.dfm:312
+msgid "codenfacteur=:identobj and"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:219
+#: MADCtnHecSyn50Lib.dfm:312
+#: BDEMad/MADCtnHecSyn50Lib.dfm:313
+#: FIBMad/MADCtnHecSyn50Lib.dfm:313
+msgid "bib.cloture = \"T\""
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV......SelectSQL.Strings
+#. MADCloture..QBIB_NIV......SQL.Strings
+#. MADClotureEssai..QBIB_NIV......SQL.Strings
+#. MADCloture..QBIB_NIV......SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:222
+#: MADCtnHecSyn50Lib.dfm:315
+#: BDEMad/MADCtnHecSyn50Lib.dfm:316
+#: FIBMad/MADCtnHecSyn50Lib.dfm:316
+msgid "order by bib.ANNEE desc, bib.codeprotocole  asc ,bib.coderegion asc,"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV....SelectSQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#. MADClotureEssai..QBIB_NIV....SQL.Strings
+#. MADCloture..QBIB_NIV....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:223
+#: MADCtnHecSyn50Lib.dfm:316
+#: BDEMad/MADCtnHecSyn50Lib.dfm:317
+#: FIBMad/MADCtnHecSyn50Lib.dfm:317
+msgid "bib.codeimplantation asc"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDENTOBJ..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDENTOBJ..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDENTOBJ..FieldName
+#. MADCloture..QSYN..QSYNIDENTOBJ..FieldName
+#. MADCloture..QMOY..QMOYIDENTOBJ..FieldName
+#. MADCloture..QBIB_NIV......Name
+#. MADCloture..QBIB_NIV..QBIB_NIVIDENTOBJ..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDENTOBJ..FieldName
+#. MADCloture..QNIV_MOY......Name
+#. MADCloture..QNIV_MOY..QNIV_MOYIDENTOBJ..FieldName
+#. MADClotureEssai..QSYN..QSYNIDENTOBJ..FieldName
+#. MADClotureEssai..QMOY..QMOYIDENTOBJ..FieldName
+#. MADClotureEssai..QBIB_NIV......Name
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDENTOBJ..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY......Name
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDENTOBJ..FieldName
+#. MADClotureEssai..QNIV_MOY......Name
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDENTOBJ..FieldName
+#. MADCloture..QSYN..QSYNIDENTOBJ..FieldName
+#. MADCloture..QMOY..QMOYIDENTOBJ..FieldName
+#. MADCloture..QBIB_NIV......Name
+#. MADCloture..QBIB_NIV..QBIB_NIVIDENTOBJ..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDENTOBJ..FieldName
+#. MADCloture..QNIV_MOY......Name
+#. MADCloture..QNIV_MOY..QNIV_MOYIDENTOBJ..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:230
+#: FIBMADCtnHecSyn50Lib.dfm:329
+#: FIBMADCtnHecSyn50Lib.dfm:379
+#: MADCtnHecSyn50Lib.dfm:39
+#: MADCtnHecSyn50Lib.dfm:91
+#: MADCtnHecSyn50Lib.dfm:322
+#: MADCtnHecSyn50Lib.dfm:344
+#: MADCtnHecSyn50Lib.dfm:411
+#: MADCtnHecSyn50Lib.dfm:454
+#: MADCtnHecSyn50Lib.dfm:516
+#: MADCtnHecSyn50Lib.dfm:526
+#: BDEMad/MADCtnHecSyn50Lib.dfm:39
+#: BDEMad/MADCtnHecSyn50Lib.dfm:91
+#: BDEMad/MADCtnHecSyn50Lib.dfm:323
+#: BDEMad/MADCtnHecSyn50Lib.dfm:345
+#: BDEMad/MADCtnHecSyn50Lib.dfm:412
+#: BDEMad/MADCtnHecSyn50Lib.dfm:455
+#: BDEMad/MADCtnHecSyn50Lib.dfm:518
+#: BDEMad/MADCtnHecSyn50Lib.dfm:528
+#: FIBMad/MADCtnHecSyn50Lib.dfm:39
+#: FIBMad/MADCtnHecSyn50Lib.dfm:91
+#: FIBMad/MADCtnHecSyn50Lib.dfm:323
+#: FIBMad/MADCtnHecSyn50Lib.dfm:345
+#: FIBMad/MADCtnHecSyn50Lib.dfm:412
+#: FIBMad/MADCtnHecSyn50Lib.dfm:455
+#: FIBMad/MADCtnHecSyn50Lib.dfm:518
+#: FIBMad/MADCtnHecSyn50Lib.dfm:528
+msgid "IDENTOBJ"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVANNEE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYANNEE..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVANNEE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYANNEE..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVANNEE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYANNEE..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVANNEE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYANNEE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:234
+#: FIBMADCtnHecSyn50Lib.dfm:423
+#: MADCtnHecSyn50Lib.dfm:326
+#: MADCtnHecSyn50Lib.dfm:585
+#: BDEMad/MADCtnHecSyn50Lib.dfm:327
+#: BDEMad/MADCtnHecSyn50Lib.dfm:587
+#: FIBMad/MADCtnHecSyn50Lib.dfm:327
+#: FIBMad/MADCtnHecSyn50Lib.dfm:587
+msgid "ANNEE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEPROTOCOLE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:238
+msgid "CODEPROTOCOLE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:242
+#: MADCtnHecSyn50Lib.dfm:350
+#: BDEMad/MADCtnHecSyn50Lib.dfm:351
+#: FIBMad/MADCtnHecSyn50Lib.dfm:351
+msgid "CODEIMPLANTATION"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEREGION..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEREGION..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEREGION..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEREGION..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:246
+#: MADCtnHecSyn50Lib.dfm:356
+#: BDEMad/MADCtnHecSyn50Lib.dfm:357
+#: FIBMad/MADCtnHecSyn50Lib.dfm:357
+msgid "CODEREGION"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVLIEUESSAI..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYLIEUESSAI..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVLIEUESSAI..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYLIEUESSAI..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVLIEUESSAI..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYLIEUESSAI..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVLIEUESSAI..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYLIEUESSAI..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:250
+#: FIBMADCtnHecSyn50Lib.dfm:436
+#: MADCtnHecSyn50Lib.dfm:331
+#: MADCtnHecSyn50Lib.dfm:598
+#: BDEMad/MADCtnHecSyn50Lib.dfm:332
+#: BDEMad/MADCtnHecSyn50Lib.dfm:600
+#: FIBMad/MADCtnHecSyn50Lib.dfm:332
+#: FIBMad/MADCtnHecSyn50Lib.dfm:600
+msgid "LIEUESSAI"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATESEMIS..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATESEMIS..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVDATESEMIS..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATESEMIS..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATESEMIS..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATESEMIS..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVDATESEMIS..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATESEMIS..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:254
+#: FIBMADCtnHecSyn50Lib.dfm:430
+#: MADCtnHecSyn50Lib.dfm:336
+#: MADCtnHecSyn50Lib.dfm:590
+#: BDEMad/MADCtnHecSyn50Lib.dfm:337
+#: BDEMad/MADCtnHecSyn50Lib.dfm:592
+#: FIBMad/MADCtnHecSyn50Lib.dfm:337
+#: FIBMad/MADCtnHecSyn50Lib.dfm:592
+msgid "DATESEMIS"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATERECOLTE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATERECOLTE..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVDATERECOLTE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATERECOLTE..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATERECOLTE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATERECOLTE..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVDATERECOLTE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATERECOLTE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:257
+#: FIBMADCtnHecSyn50Lib.dfm:433
+#: MADCtnHecSyn50Lib.dfm:340
+#: MADCtnHecSyn50Lib.dfm:594
+#: BDEMad/MADCtnHecSyn50Lib.dfm:341
+#: BDEMad/MADCtnHecSyn50Lib.dfm:596
+#: FIBMad/MADCtnHecSyn50Lib.dfm:341
+#: FIBMad/MADCtnHecSyn50Lib.dfm:596
+msgid "DATERECOLTE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..FieldName
+#. MADCloture..QSYN..QSYNIDOBJFACTEUR..FieldName
+#. MADCloture..QMOY..QMOYIDOBJFACTEUR..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJFACTEUR..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QSYN..QSYNIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QMOY..QMOYIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY......Name
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJFACTEUR..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..FieldName
+#. MADCloture..QSYN..QSYNIDOBJFACTEUR..FieldName
+#. MADCloture..QMOY..QMOYIDOBJFACTEUR..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJFACTEUR..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:260
+#: FIBMADCtnHecSyn50Lib.dfm:326
+#: FIBMADCtnHecSyn50Lib.dfm:383
+#: MADCtnHecSyn50Lib.dfm:48
+#: MADCtnHecSyn50Lib.dfm:100
+#: MADCtnHecSyn50Lib.dfm:362
+#: MADCtnHecSyn50Lib.dfm:416
+#: MADCtnHecSyn50Lib.dfm:451
+#: MADCtnHecSyn50Lib.dfm:532
+#: BDEMad/MADCtnHecSyn50Lib.dfm:48
+#: BDEMad/MADCtnHecSyn50Lib.dfm:100
+#: BDEMad/MADCtnHecSyn50Lib.dfm:363
+#: BDEMad/MADCtnHecSyn50Lib.dfm:417
+#: BDEMad/MADCtnHecSyn50Lib.dfm:452
+#: BDEMad/MADCtnHecSyn50Lib.dfm:534
+#: FIBMad/MADCtnHecSyn50Lib.dfm:48
+#: FIBMad/MADCtnHecSyn50Lib.dfm:100
+#: FIBMad/MADCtnHecSyn50Lib.dfm:363
+#: FIBMad/MADCtnHecSyn50Lib.dfm:417
+#: FIBMad/MADCtnHecSyn50Lib.dfm:452
+#: FIBMad/MADCtnHecSyn50Lib.dfm:534
+msgid "IDOBJFACTEUR"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..FieldName
+#. MADCloture..QMOY..QMOYIDOBJNIVEAU..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..FieldName
+#. MADClotureEssai..QMOY..QMOYIDOBJNIVEAU..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY......Name
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..FieldName
+#. MADCloture..QMOY..QMOYIDOBJNIVEAU..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..FieldName
+#. MADCloture..QBIB_SYN_MOY......Name
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:263
+#: FIBMADCtnHecSyn50Lib.dfm:386
+#: MADCtnHecSyn50Lib.dfm:104
+#: MADCtnHecSyn50Lib.dfm:367
+#: MADCtnHecSyn50Lib.dfm:421
+#: MADCtnHecSyn50Lib.dfm:537
+#: BDEMad/MADCtnHecSyn50Lib.dfm:104
+#: BDEMad/MADCtnHecSyn50Lib.dfm:368
+#: BDEMad/MADCtnHecSyn50Lib.dfm:422
+#: BDEMad/MADCtnHecSyn50Lib.dfm:539
+#: FIBMad/MADCtnHecSyn50Lib.dfm:104
+#: FIBMad/MADCtnHecSyn50Lib.dfm:368
+#: FIBMad/MADCtnHecSyn50Lib.dfm:422
+#: FIBMad/MADCtnHecSyn50Lib.dfm:539
+msgid "IDOBJNIVEAU"
+msgstr ""
+
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVAfficheEssai..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheEssai..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVAfficheEssai..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheEssai..FieldName
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVAfficheEssai..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheEssai..FieldName
+#. MADCloture..QBIB_NIV..QBIB_NIVAfficheEssai..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheEssai..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:267
+#: FIBMADCtnHecSyn50Lib.dfm:406
+#: MADCtnHecSyn50Lib.dfm:373
+#: MADCtnHecSyn50Lib.dfm:564
+#: BDEMad/MADCtnHecSyn50Lib.dfm:374
+#: BDEMad/MADCtnHecSyn50Lib.dfm:566
+#: FIBMad/MADCtnHecSyn50Lib.dfm:374
+#: FIBMad/MADCtnHecSyn50Lib.dfm:566
+msgid "AfficheEssai"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:276
+#: MADCtnHecSyn50Lib.dfm:383
+#: BDEMad/MADCtnHecSyn50Lib.dfm:384
+#: FIBMad/MADCtnHecSyn50Lib.dfm:384
+msgid "SELECT tys.DATEREALISATION, tys.NOM,"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:277
+#: MADCtnHecSyn50Lib.dfm:384
+#: BDEMad/MADCtnHecSyn50Lib.dfm:385
+#: FIBMad/MADCtnHecSyn50Lib.dfm:385
+msgid "tys.UNITE, syn.MOYTEMOIN,"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:278
+#: MADCtnHecSyn50Lib.dfm:385
+#: BDEMad/MADCtnHecSyn50Lib.dfm:386
+#: FIBMad/MADCtnHecSyn50Lib.dfm:386
+msgid "moy.VALEUR, moy.VALEURTEMOIN"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:279
+#: MADCtnHecSyn50Lib.dfm:386
+#: BDEMad/MADCtnHecSyn50Lib.dfm:387
+#: FIBMad/MADCtnHecSyn50Lib.dfm:387
+msgid ",moy.IDOBJLISTE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:280
+#: MADCtnHecSyn50Lib.dfm:387
+#: BDEMad/MADCtnHecSyn50Lib.dfm:388
+#: FIBMad/MADCtnHecSyn50Lib.dfm:388
+msgid ",moy.IDOBJFACTEUR"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:281
+#: MADCtnHecSyn50Lib.dfm:388
+#: BDEMad/MADCtnHecSyn50Lib.dfm:389
+#: FIBMad/MADCtnHecSyn50Lib.dfm:389
+msgid ",moy.IDentobj"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:282
+#: MADCtnHecSyn50Lib.dfm:389
+#: BDEMad/MADCtnHecSyn50Lib.dfm:390
+#: FIBMad/MADCtnHecSyn50Lib.dfm:390
+msgid ",tys.decimale"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:283
+#: MADCtnHecSyn50Lib.dfm:390
+#: BDEMad/MADCtnHecSyn50Lib.dfm:391
+#: FIBMad/MADCtnHecSyn50Lib.dfm:391
+msgid "FROM HECTYS50 tys"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:284
+#: FIBMADCtnHecSyn50Lib.dfm:359
+#: MADCtnHecSyn50Lib.dfm:391
+#: MADCtnHecSyn50Lib.dfm:495
+#: BDEMad/MADCtnHecSyn50Lib.dfm:392
+#: BDEMad/MADCtnHecSyn50Lib.dfm:497
+#: FIBMad/MADCtnHecSyn50Lib.dfm:392
+#: FIBMad/MADCtnHecSyn50Lib.dfm:497
+msgid "   INNER JOIN HECSYN50 syn"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:285
+#: MADCtnHecSyn50Lib.dfm:392
+#: BDEMad/MADCtnHecSyn50Lib.dfm:393
+#: FIBMad/MADCtnHecSyn50Lib.dfm:393
+msgid "   ON  (tys.IDENTOBJ = syn.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:286
+#: MADCtnHecSyn50Lib.dfm:393
+#: BDEMad/MADCtnHecSyn50Lib.dfm:394
+#: FIBMad/MADCtnHecSyn50Lib.dfm:394
+msgid "   AND  (tys.CLEFICHIER = syn.IDOBJLISTE)"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:287
+#: FIBMADCtnHecSyn50Lib.dfm:362
+#: MADCtnHecSyn50Lib.dfm:394
+#: MADCtnHecSyn50Lib.dfm:498
+#: BDEMad/MADCtnHecSyn50Lib.dfm:395
+#: BDEMad/MADCtnHecSyn50Lib.dfm:500
+#: FIBMad/MADCtnHecSyn50Lib.dfm:395
+#: FIBMad/MADCtnHecSyn50Lib.dfm:500
+msgid "   INNER JOIN HECMOY50 moy"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:288
+#: MADCtnHecSyn50Lib.dfm:395
+#: BDEMad/MADCtnHecSyn50Lib.dfm:396
+#: FIBMad/MADCtnHecSyn50Lib.dfm:396
+msgid "   ON  (syn.IDENTOBJ = moy.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:289
+#: MADCtnHecSyn50Lib.dfm:396
+#: BDEMad/MADCtnHecSyn50Lib.dfm:397
+#: FIBMad/MADCtnHecSyn50Lib.dfm:397
+msgid "   AND  (syn.IDOBJLISTE = moy.IDOBJLISTE)  "
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:290
+#: MADCtnHecSyn50Lib.dfm:397
+#: BDEMad/MADCtnHecSyn50Lib.dfm:398
+#: FIBMad/MADCtnHecSyn50Lib.dfm:398
+msgid "   AND  (syn.IDOBJFACTEUR = moy.IDOBJFACTEUR)  "
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:292
+#: MADCtnHecSyn50Lib.dfm:399
+#: BDEMad/MADCtnHecSyn50Lib.dfm:400
+#: FIBMad/MADCtnHecSyn50Lib.dfm:400
+msgid "moy.identobj=:identobj "
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:293
+#: MADCtnHecSyn50Lib.dfm:400
+#: BDEMad/MADCtnHecSyn50Lib.dfm:401
+#: FIBMad/MADCtnHecSyn50Lib.dfm:401
+msgid "and moy.idobjliste=tys.clefichier "
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:294
+#: MADCtnHecSyn50Lib.dfm:401
+#: BDEMad/MADCtnHecSyn50Lib.dfm:402
+#: FIBMad/MADCtnHecSyn50Lib.dfm:402
+msgid "and moy.idobjfacteur=:idobjfacteur"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY....SelectSQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:295
+#: MADCtnHecSyn50Lib.dfm:402
+#: BDEMad/MADCtnHecSyn50Lib.dfm:403
+#: FIBMad/MADCtnHecSyn50Lib.dfm:403
+msgid "and moy.idobjniveau=:idobjniveau "
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYDATEREALISATION..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATEREALISATION..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYDATEREALISATION..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATEREALISATION..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYDATEREALISATION..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATEREALISATION..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYDATEREALISATION..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDATEREALISATION..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:303
+#: FIBMADCtnHecSyn50Lib.dfm:389
+#: MADCtnHecSyn50Lib.dfm:425
+#: MADCtnHecSyn50Lib.dfm:542
+#: BDEMad/MADCtnHecSyn50Lib.dfm:426
+#: BDEMad/MADCtnHecSyn50Lib.dfm:544
+#: FIBMad/MADCtnHecSyn50Lib.dfm:426
+#: FIBMad/MADCtnHecSyn50Lib.dfm:544
+msgid "DATEREALISATION"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYNOM..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYNOM..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYNOM..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYNOM..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYNOM..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYNOM..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYNOM..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYNOM..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:306
+#: FIBMADCtnHecSyn50Lib.dfm:392
+#: MADCtnHecSyn50Lib.dfm:428
+#: MADCtnHecSyn50Lib.dfm:546
+#: BDEMad/MADCtnHecSyn50Lib.dfm:429
+#: BDEMad/MADCtnHecSyn50Lib.dfm:548
+#: FIBMad/MADCtnHecSyn50Lib.dfm:429
+#: FIBMad/MADCtnHecSyn50Lib.dfm:548
+msgid "NOM"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYUNITE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYUNITE..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYUNITE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYUNITE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:310
+#: MADCtnHecSyn50Lib.dfm:432
+#: BDEMad/MADCtnHecSyn50Lib.dfm:433
+#: FIBMad/MADCtnHecSyn50Lib.dfm:433
+msgid "UNITE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYMOYTEMOIN..FieldName
+#. MADCloture..QSYN..QSYNMOYTEMOIN..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYMOYTEMOIN..FieldName
+#. MADClotureEssai..QSYN..QSYNMOYTEMOIN..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYMOYTEMOIN..FieldName
+#. MADCloture..QSYN..QSYNMOYTEMOIN..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYMOYTEMOIN..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:314
+#: MADCtnHecSyn50Lib.dfm:56
+#: MADCtnHecSyn50Lib.dfm:436
+#: BDEMad/MADCtnHecSyn50Lib.dfm:56
+#: BDEMad/MADCtnHecSyn50Lib.dfm:437
+#: FIBMad/MADCtnHecSyn50Lib.dfm:56
+#: FIBMad/MADCtnHecSyn50Lib.dfm:437
+msgid "MOYTEMOIN"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYVALEUR..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEUR..FieldName
+#. MADCloture..QMOY..QMOYVALEUR..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYVALEUR..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEUR..FieldName
+#. MADClotureEssai..QMOY..QMOYVALEUR..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYVALEUR..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEUR..FieldName
+#. MADCloture..QMOY..QMOYVALEUR..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYVALEUR..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEUR..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:317
+#: FIBMADCtnHecSyn50Lib.dfm:399
+#: MADCtnHecSyn50Lib.dfm:112
+#: MADCtnHecSyn50Lib.dfm:440
+#: MADCtnHecSyn50Lib.dfm:555
+#: BDEMad/MADCtnHecSyn50Lib.dfm:112
+#: BDEMad/MADCtnHecSyn50Lib.dfm:441
+#: BDEMad/MADCtnHecSyn50Lib.dfm:557
+#: FIBMad/MADCtnHecSyn50Lib.dfm:112
+#: FIBMad/MADCtnHecSyn50Lib.dfm:441
+#: FIBMad/MADCtnHecSyn50Lib.dfm:557
+msgid "VALEUR"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYVALEURTEMOIN..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEURTEMOIN..FieldName
+#. MADCloture..QMOY..QMOYVALEURTEMOIN..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYVALEURTEMOIN..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEURTEMOIN..FieldName
+#. MADClotureEssai..QMOY..QMOYVALEURTEMOIN..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYVALEURTEMOIN..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEURTEMOIN..FieldName
+#. MADCloture..QMOY..QMOYVALEURTEMOIN..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYVALEURTEMOIN..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEURTEMOIN..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:320
+#: FIBMADCtnHecSyn50Lib.dfm:402
+#: MADCtnHecSyn50Lib.dfm:117
+#: MADCtnHecSyn50Lib.dfm:444
+#: MADCtnHecSyn50Lib.dfm:559
+#: BDEMad/MADCtnHecSyn50Lib.dfm:117
+#: BDEMad/MADCtnHecSyn50Lib.dfm:445
+#: BDEMad/MADCtnHecSyn50Lib.dfm:561
+#: FIBMad/MADCtnHecSyn50Lib.dfm:117
+#: FIBMad/MADCtnHecSyn50Lib.dfm:445
+#: FIBMad/MADCtnHecSyn50Lib.dfm:561
+msgid "VALEURTEMOIN"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJLISTE..FieldName
+#. MADCloture..QSYN..QSYNIDOBJLISTE..FieldName
+#. MADCloture..QMOY..QMOYIDOBJLISTE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJLISTE..FieldName
+#. MADClotureEssai..QSYN..QSYNIDOBJLISTE..FieldName
+#. MADClotureEssai..QMOY..QMOYIDOBJLISTE..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJLISTE..FieldName
+#. MADCloture..QSYN..QSYNIDOBJLISTE..FieldName
+#. MADCloture..QMOY..QMOYIDOBJLISTE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYIDOBJLISTE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:323
+#: MADCtnHecSyn50Lib.dfm:44
+#: MADCtnHecSyn50Lib.dfm:96
+#: MADCtnHecSyn50Lib.dfm:448
+#: BDEMad/MADCtnHecSyn50Lib.dfm:44
+#: BDEMad/MADCtnHecSyn50Lib.dfm:96
+#: BDEMad/MADCtnHecSyn50Lib.dfm:449
+#: FIBMad/MADCtnHecSyn50Lib.dfm:44
+#: FIBMad/MADCtnHecSyn50Lib.dfm:96
+#: FIBMad/MADCtnHecSyn50Lib.dfm:449
+msgid "IDOBJLISTE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYDECIMALE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDECIMALE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYDECIMALE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDECIMALE..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYDECIMALE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDECIMALE..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYDECIMALE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYDECIMALE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:333
+#: FIBMADCtnHecSyn50Lib.dfm:427
+#: MADCtnHecSyn50Lib.dfm:458
+#: MADCtnHecSyn50Lib.dfm:581
+#: BDEMad/MADCtnHecSyn50Lib.dfm:459
+#: BDEMad/MADCtnHecSyn50Lib.dfm:583
+#: FIBMad/MADCtnHecSyn50Lib.dfm:459
+#: FIBMad/MADCtnHecSyn50Lib.dfm:583
+msgid "DECIMALE"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeurTem..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheValeurTem..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeurTem..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheValeurTem..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeurTem..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheValeurTem..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeurTem..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheValeurTem..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:337
+#: FIBMADCtnHecSyn50Lib.dfm:412
+#: MADCtnHecSyn50Lib.dfm:463
+#: MADCtnHecSyn50Lib.dfm:570
+#: BDEMad/MADCtnHecSyn50Lib.dfm:464
+#: BDEMad/MADCtnHecSyn50Lib.dfm:572
+#: FIBMad/MADCtnHecSyn50Lib.dfm:464
+#: FIBMad/MADCtnHecSyn50Lib.dfm:572
+msgid "AfficheValeurTem"
+msgstr ""
+
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeur..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheValeur..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeur..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheValeur..FieldName
+#. MADClotureEssai..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeur..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYAfficheValeur..FieldName
+#. MADCloture..QBIB_SYN_MOY..QBIB_SYN_MOYAfficheValeur..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYAfficheValeur..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:343
+#: FIBMADCtnHecSyn50Lib.dfm:418
+#: MADCtnHecSyn50Lib.dfm:469
+#: MADCtnHecSyn50Lib.dfm:576
+#: BDEMad/MADCtnHecSyn50Lib.dfm:470
+#: BDEMad/MADCtnHecSyn50Lib.dfm:578
+#: FIBMad/MADCtnHecSyn50Lib.dfm:470
+#: FIBMad/MADCtnHecSyn50Lib.dfm:578
+msgid "AfficheValeur"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:352
+#: MADCtnHecSyn50Lib.dfm:488
+#: BDEMad/MADCtnHecSyn50Lib.dfm:490
+#: FIBMad/MADCtnHecSyn50Lib.dfm:490
+msgid "SELECT DISTINCT niv.IDENTOBJ, niv.IDOBJFACTEUR, niv.IDOBJNIVEAU,"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:353
+#: MADCtnHecSyn50Lib.dfm:489
+#: BDEMad/MADCtnHecSyn50Lib.dfm:491
+#: FIBMad/MADCtnHecSyn50Lib.dfm:491
+msgid " tys.DATEREALISATION, tys.NOM, tys.DECIMALE,"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:354
+#: MADCtnHecSyn50Lib.dfm:490
+#: BDEMad/MADCtnHecSyn50Lib.dfm:492
+#: FIBMad/MADCtnHecSyn50Lib.dfm:492
+msgid "syn.RISQUE, moy.VALEUR, moy.VALEURTEMOIN,"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:355
+#: MADCtnHecSyn50Lib.dfm:491
+#: BDEMad/MADCtnHecSyn50Lib.dfm:493
+#: FIBMad/MADCtnHecSyn50Lib.dfm:493
+msgid "bib.ANNEE,bib.DATESEMIS,bib.DATERECOLTE,bib.LIEUESSAI"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:357
+#: MADCtnHecSyn50Lib.dfm:493
+#: BDEMad/MADCtnHecSyn50Lib.dfm:495
+#: FIBMad/MADCtnHecSyn50Lib.dfm:495
+msgid "   INNER JOIN HECTYS50 tys"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:358
+#: MADCtnHecSyn50Lib.dfm:494
+#: BDEMad/MADCtnHecSyn50Lib.dfm:496
+#: FIBMad/MADCtnHecSyn50Lib.dfm:496
+msgid "   ON  (tys.IDENTOBJ = niv.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:360
+#: MADCtnHecSyn50Lib.dfm:496
+#: BDEMad/MADCtnHecSyn50Lib.dfm:498
+#: FIBMad/MADCtnHecSyn50Lib.dfm:498
+msgid "   ON  (syn.IDENTOBJ = niv.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:361
+#: MADCtnHecSyn50Lib.dfm:497
+#: BDEMad/MADCtnHecSyn50Lib.dfm:499
+#: FIBMad/MADCtnHecSyn50Lib.dfm:499
+msgid "   AND (syn.IDOBJLISTE = tys.CLEFICHIER)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:363
+#: MADCtnHecSyn50Lib.dfm:499
+#: BDEMad/MADCtnHecSyn50Lib.dfm:501
+#: FIBMad/MADCtnHecSyn50Lib.dfm:501
+msgid "   ON  (moy.IDENTOBJ = niv.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:364
+#: MADCtnHecSyn50Lib.dfm:500
+#: BDEMad/MADCtnHecSyn50Lib.dfm:502
+#: FIBMad/MADCtnHecSyn50Lib.dfm:502
+msgid "   AND (moy.IDOBJLISTE = syn.IDOBJLISTE)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:365
+#: MADCtnHecSyn50Lib.dfm:501
+#: BDEMad/MADCtnHecSyn50Lib.dfm:503
+#: FIBMad/MADCtnHecSyn50Lib.dfm:503
+msgid "   AND (moy.IDOBJFACTEUR = syn.IDOBJFACTEUR)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:366
+#: MADCtnHecSyn50Lib.dfm:502
+#: BDEMad/MADCtnHecSyn50Lib.dfm:504
+#: FIBMad/MADCtnHecSyn50Lib.dfm:504
+msgid "   AND (moy.IDOBJNIVEAU = niv.IDOBJNIVEAU)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:368
+#: MADCtnHecSyn50Lib.dfm:504
+#: BDEMad/MADCtnHecSyn50Lib.dfm:506
+#: FIBMad/MADCtnHecSyn50Lib.dfm:506
+msgid "   ON  (bib.IDENTOBJ = niv.IDENTOBJ)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:369
+#: MADCtnHecSyn50Lib.dfm:505
+#: BDEMad/MADCtnHecSyn50Lib.dfm:507
+#: FIBMad/MADCtnHecSyn50Lib.dfm:507
+msgid "WHERE"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:370
+#: MADCtnHecSyn50Lib.dfm:506
+#: BDEMad/MADCtnHecSyn50Lib.dfm:508
+#: FIBMad/MADCtnHecSyn50Lib.dfm:508
+msgid "(niv.CODENFACTEUR =:identobj)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:371
+msgid " AND (tys.IDTYPEDONNEE =:idtypedonnee)"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY....SelectSQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:372
+#: MADCtnHecSyn50Lib.dfm:508
+#: BDEMad/MADCtnHecSyn50Lib.dfm:510
+#: FIBMad/MADCtnHecSyn50Lib.dfm:510
+msgid "ORDER BY bib.ANNEE DESC,niv.IDENTOBJ"
+msgstr ""
+
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYRISQUE..FieldName
+#. MADCloture..QSYN..QSYNRISQUE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYRISQUE..FieldName
+#. MADClotureEssai..QSYN..QSYNRISQUE..FieldName
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYRISQUE..FieldName
+#. MADCloture..QSYN..QSYNRISQUE..FieldName
+#. MADCloture..QNIV_MOY..QNIV_MOYRISQUE..FieldName
+#: FIBMADCtnHecSyn50Lib.dfm:396
+#: MADCtnHecSyn50Lib.dfm:71
+#: MADCtnHecSyn50Lib.dfm:551
+#: BDEMad/MADCtnHecSyn50Lib.dfm:71
+#: BDEMad/MADCtnHecSyn50Lib.dfm:553
+#: FIBMad/MADCtnHecSyn50Lib.dfm:71
+#: FIBMad/MADCtnHecSyn50Lib.dfm:553
+msgid "RISQUE"
+msgstr ""
+
+#. MADClotureEssai..FIBDatabase1..DBName
+#: FIBMADCtnHecSyn50Lib.dfm:441
+msgid "bolero:f:\\data\\hector\\tmp\\hector.gdb"
+msgstr ""
+
+#. MADClotureEssai..FIBDatabase1....DBParams.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:443
+msgid "USER_NAME=ESCRIOU"
+msgstr ""
+
+#. MADClotureEssai..FIBDatabase1....DBParams.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:444
+msgid "PASSWORD=ibitb"
+msgstr ""
+
+#. MADClotureEssai..FIBDatabase1....DBParams.Strings
+#: FIBMADCtnHecSyn50Lib.dfm:445
+msgid "lc_ctype=ISO8859_1"
+msgstr ""
+
+#. MADCloture..QTYS..DatabaseName
+#. MADCloture..QSYN..DatabaseName
+#. MADCloture..QMOY..DatabaseName
+#. MADCloture..Query1..DatabaseName
+#. MADCloture..QBIB_NIV..DatabaseName
+#. MADCloture..QBIB_SYN_MOY..DatabaseName
+#. MADCloture..QNIV_MOY..DatabaseName
+#. MADClotureEssai..QTYS..DatabaseName
+#. MADClotureEssai..QSYN..DatabaseName
+#. MADClotureEssai..QMOY..DatabaseName
+#. MADClotureEssai..Query1..DatabaseName
+#. MADClotureEssai..QBIB_NIV..DatabaseName
+#. MADClotureEssai..QBIB_SYN_MOY..DatabaseName
+#. MADClotureEssai..QNIV_MOY..DatabaseName
+#. MADCloture..QTYS..DatabaseName
+#. MADCloture..QSYN..DatabaseName
+#. MADCloture..QMOY..DatabaseName
+#. MADCloture..Query1..DatabaseName
+#. MADCloture..QBIB_NIV..DatabaseName
+#. MADCloture..QBIB_SYN_MOY..DatabaseName
+#. MADCloture..QNIV_MOY..DatabaseName
+#: MADCtnHecSyn50Lib.dfm:10
+#: MADCtnHecSyn50Lib.dfm:26
+#: MADCtnHecSyn50Lib.dfm:78
+#: MADCtnHecSyn50Lib.dfm:284
+#: MADCtnHecSyn50Lib.dfm:299
+#: MADCtnHecSyn50Lib.dfm:380
+#: MADCtnHecSyn50Lib.dfm:486
+#: BDEMad/MADCtnHecSyn50Lib.dfm:10
+#: BDEMad/MADCtnHecSyn50Lib.dfm:26
+#: BDEMad/MADCtnHecSyn50Lib.dfm:78
+#: BDEMad/MADCtnHecSyn50Lib.dfm:284
+#: BDEMad/MADCtnHecSyn50Lib.dfm:299
+#: BDEMad/MADCtnHecSyn50Lib.dfm:381
+#: BDEMad/MADCtnHecSyn50Lib.dfm:487
+#: FIBMad/MADCtnHecSyn50Lib.dfm:10
+#: FIBMad/MADCtnHecSyn50Lib.dfm:26
+#: FIBMad/MADCtnHecSyn50Lib.dfm:78
+#: FIBMad/MADCtnHecSyn50Lib.dfm:284
+#: FIBMad/MADCtnHecSyn50Lib.dfm:299
+#: FIBMad/MADCtnHecSyn50Lib.dfm:381
+#: FIBMad/MADCtnHecSyn50Lib.dfm:487
+msgid "Hector_Base"
+msgstr ""
+
+#. MADCloture..QTYS......Name
+#. MADCloture..QSYN......Name
+#. MADCloture..QMOY......Name
+#. MADClotureEssai..QTYS......Name
+#. MADClotureEssai..QSYN......Name
+#. MADClotureEssai..QMOY......Name
+#. MADCloture..QTYS......Name
+#. MADCloture..QSYN......Name
+#. MADCloture..QMOY......Name
+#: MADCtnHecSyn50Lib.dfm:20
+#: MADCtnHecSyn50Lib.dfm:35
+#: MADCtnHecSyn50Lib.dfm:87
+#: BDEMad/MADCtnHecSyn50Lib.dfm:20
+#: BDEMad/MADCtnHecSyn50Lib.dfm:35
+#: BDEMad/MADCtnHecSyn50Lib.dfm:87
+#: FIBMad/MADCtnHecSyn50Lib.dfm:20
+#: FIBMad/MADCtnHecSyn50Lib.dfm:35
+#: FIBMad/MADCtnHecSyn50Lib.dfm:87
+msgid "identobj"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNIDENTOBJ..Origin
+#. MADClotureEssai..QSYN..QSYNIDENTOBJ..Origin
+#. MADCloture..QSYN..QSYNIDENTOBJ..Origin
+#: MADCtnHecSyn50Lib.dfm:40
+#: BDEMad/MADCtnHecSyn50Lib.dfm:40
+#: FIBMad/MADCtnHecSyn50Lib.dfm:40
+msgid "HECSYN50.IDENTOBJ"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNIDOBJLISTE..Origin
+#. MADClotureEssai..QSYN..QSYNIDOBJLISTE..Origin
+#. MADCloture..QSYN..QSYNIDOBJLISTE..Origin
+#: MADCtnHecSyn50Lib.dfm:45
+#: BDEMad/MADCtnHecSyn50Lib.dfm:45
+#: FIBMad/MADCtnHecSyn50Lib.dfm:45
+msgid "HECSYN50.IDOBJLISTE"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNIDOBJFACTEUR..Origin
+#. MADClotureEssai..QSYN..QSYNIDOBJFACTEUR..Origin
+#. MADCloture..QSYN..QSYNIDOBJFACTEUR..Origin
+#: MADCtnHecSyn50Lib.dfm:49
+#: BDEMad/MADCtnHecSyn50Lib.dfm:49
+#: FIBMad/MADCtnHecSyn50Lib.dfm:49
+msgid "HECSYN50.IDOBJFACTEUR"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNIDRECORD..FieldName
+#. MADCloture..QMOY..QMOYIDRECORD..FieldName
+#. MADClotureEssai..QSYN..QSYNIDRECORD..FieldName
+#. MADClotureEssai..QMOY..QMOYIDRECORD..FieldName
+#. MADCloture..QSYN..QSYNIDRECORD..FieldName
+#. MADCloture..QMOY..QMOYIDRECORD..FieldName
+#: MADCtnHecSyn50Lib.dfm:52
+#: MADCtnHecSyn50Lib.dfm:108
+#: BDEMad/MADCtnHecSyn50Lib.dfm:52
+#: BDEMad/MADCtnHecSyn50Lib.dfm:108
+#: FIBMad/MADCtnHecSyn50Lib.dfm:52
+#: FIBMad/MADCtnHecSyn50Lib.dfm:108
+msgid "IDRECORD"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNIDRECORD..Origin
+#. MADClotureEssai..QSYN..QSYNIDRECORD..Origin
+#. MADCloture..QSYN..QSYNIDRECORD..Origin
+#: MADCtnHecSyn50Lib.dfm:53
+#: BDEMad/MADCtnHecSyn50Lib.dfm:53
+#: FIBMad/MADCtnHecSyn50Lib.dfm:53
+msgid "HECSYN50.IDRECORD"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNMOYTEMOIN..Origin
+#. MADClotureEssai..QSYN..QSYNMOYTEMOIN..Origin
+#. MADCloture..QSYN..QSYNMOYTEMOIN..Origin
+#: MADCtnHecSyn50Lib.dfm:57
+#: BDEMad/MADCtnHecSyn50Lib.dfm:57
+#: FIBMad/MADCtnHecSyn50Lib.dfm:57
+msgid "HECSYN50.MOYTEMOIN"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNECARTTYPE..FieldName
+#. MADClotureEssai..QSYN..QSYNECARTTYPE..FieldName
+#. MADCloture..QSYN..QSYNECARTTYPE..FieldName
+#: MADCtnHecSyn50Lib.dfm:61
+#: BDEMad/MADCtnHecSyn50Lib.dfm:61
+#: FIBMad/MADCtnHecSyn50Lib.dfm:61
+msgid "ECARTTYPE"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNECARTTYPE..Origin
+#. MADClotureEssai..QSYN..QSYNECARTTYPE..Origin
+#. MADCloture..QSYN..QSYNECARTTYPE..Origin
+#: MADCtnHecSyn50Lib.dfm:62
+#: BDEMad/MADCtnHecSyn50Lib.dfm:62
+#: FIBMad/MADCtnHecSyn50Lib.dfm:62
+msgid "HECSYN50.ECARTTYPE"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNMOYGENERALE..FieldName
+#. MADClotureEssai..QSYN..QSYNMOYGENERALE..FieldName
+#. MADCloture..QSYN..QSYNMOYGENERALE..FieldName
+#: MADCtnHecSyn50Lib.dfm:66
+#: BDEMad/MADCtnHecSyn50Lib.dfm:66
+#: FIBMad/MADCtnHecSyn50Lib.dfm:66
+msgid "MOYGENERALE"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNMOYGENERALE..Origin
+#. MADClotureEssai..QSYN..QSYNMOYGENERALE..Origin
+#. MADCloture..QSYN..QSYNMOYGENERALE..Origin
+#: MADCtnHecSyn50Lib.dfm:67
+#: BDEMad/MADCtnHecSyn50Lib.dfm:67
+#: FIBMad/MADCtnHecSyn50Lib.dfm:67
+msgid "HECSYN50.MOYGENERALE"
+msgstr ""
+
+#. MADCloture..QSYN..QSYNRISQUE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYRISQUE..Origin
+#. MADClotureEssai..QSYN..QSYNRISQUE..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYRISQUE..Origin
+#. MADCloture..QSYN..QSYNRISQUE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYRISQUE..Origin
+#: MADCtnHecSyn50Lib.dfm:72
+#: MADCtnHecSyn50Lib.dfm:552
+#: BDEMad/MADCtnHecSyn50Lib.dfm:72
+#: BDEMad/MADCtnHecSyn50Lib.dfm:554
+#: FIBMad/MADCtnHecSyn50Lib.dfm:72
+#: FIBMad/MADCtnHecSyn50Lib.dfm:554
+msgid "HECSYN50.RISQUE"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYIDENTOBJ..Origin
+#. MADClotureEssai..QMOY..QMOYIDENTOBJ..Origin
+#. MADCloture..QMOY..QMOYIDENTOBJ..Origin
+#: MADCtnHecSyn50Lib.dfm:92
+#: BDEMad/MADCtnHecSyn50Lib.dfm:92
+#: FIBMad/MADCtnHecSyn50Lib.dfm:92
+msgid "HECMOY50.IDENTOBJ"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYIDOBJLISTE..Origin
+#. MADClotureEssai..QMOY..QMOYIDOBJLISTE..Origin
+#. MADCloture..QMOY..QMOYIDOBJLISTE..Origin
+#: MADCtnHecSyn50Lib.dfm:97
+#: BDEMad/MADCtnHecSyn50Lib.dfm:97
+#: FIBMad/MADCtnHecSyn50Lib.dfm:97
+msgid "HECMOY50.IDOBJLISTE"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYIDOBJFACTEUR..Origin
+#. MADClotureEssai..QMOY..QMOYIDOBJFACTEUR..Origin
+#. MADCloture..QMOY..QMOYIDOBJFACTEUR..Origin
+#: MADCtnHecSyn50Lib.dfm:101
+#: BDEMad/MADCtnHecSyn50Lib.dfm:101
+#: FIBMad/MADCtnHecSyn50Lib.dfm:101
+msgid "HECMOY50.IDOBJFACTEUR"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYIDOBJNIVEAU..Origin
+#. MADClotureEssai..QMOY..QMOYIDOBJNIVEAU..Origin
+#. MADCloture..QMOY..QMOYIDOBJNIVEAU..Origin
+#: MADCtnHecSyn50Lib.dfm:105
+#: BDEMad/MADCtnHecSyn50Lib.dfm:105
+#: FIBMad/MADCtnHecSyn50Lib.dfm:105
+msgid "HECMOY50.IDOBJNIVEAU"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYIDRECORD..Origin
+#. MADClotureEssai..QMOY..QMOYIDRECORD..Origin
+#. MADCloture..QMOY..QMOYIDRECORD..Origin
+#: MADCtnHecSyn50Lib.dfm:109
+#: BDEMad/MADCtnHecSyn50Lib.dfm:109
+#: FIBMad/MADCtnHecSyn50Lib.dfm:109
+msgid "HECMOY50.IDRECORD"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYVALEUR..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEUR..Origin
+#. MADClotureEssai..QMOY..QMOYVALEUR..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEUR..Origin
+#. MADCloture..QMOY..QMOYVALEUR..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEUR..Origin
+#: MADCtnHecSyn50Lib.dfm:113
+#: MADCtnHecSyn50Lib.dfm:556
+#: BDEMad/MADCtnHecSyn50Lib.dfm:113
+#: BDEMad/MADCtnHecSyn50Lib.dfm:558
+#: FIBMad/MADCtnHecSyn50Lib.dfm:113
+#: FIBMad/MADCtnHecSyn50Lib.dfm:558
+msgid "HECMOY50.VALEUR"
+msgstr ""
+
+#. MADCloture..QMOY..QMOYVALEURTEMOIN..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEURTEMOIN..Origin
+#. MADClotureEssai..QMOY..QMOYVALEURTEMOIN..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYVALEURTEMOIN..Origin
+#. MADCloture..QMOY..QMOYVALEURTEMOIN..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYVALEURTEMOIN..Origin
+#: MADCtnHecSyn50Lib.dfm:118
+#: MADCtnHecSyn50Lib.dfm:560
+#: BDEMad/MADCtnHecSyn50Lib.dfm:118
+#: BDEMad/MADCtnHecSyn50Lib.dfm:562
+#: FIBMad/MADCtnHecSyn50Lib.dfm:118
+#: FIBMad/MADCtnHecSyn50Lib.dfm:562
+msgid "HECMOY50.VALEURTEMOIN"
+msgstr ""
+
+#. MADCloture..UTYS....ModifySQL.Strings
+#. MADClotureEssai..UTYS....ModifySQL.Strings
+#. MADCloture..UTYS....ModifySQL.Strings
+#: MADCtnHecSyn50Lib.dfm:162
+#: BDEMad/MADCtnHecSyn50Lib.dfm:162
+#: FIBMad/MADCtnHecSyn50Lib.dfm:162
+msgid "  IDTYPECALCULMESURE = :IDTYPECALCULMESURE"
+msgstr ""
+
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: MADCtnHecSyn50Lib.dfm:182
+#: BDEMad/MADCtnHecSyn50Lib.dfm:182
+#: FIBMad/MADCtnHecSyn50Lib.dfm:182
+msgid "   IDTYPEMESURE, IDTYPECALCULMESURE)"
+msgstr ""
+
+#. MADCloture..UTYS....InsertSQL.Strings
+#. MADClotureEssai..UTYS....InsertSQL.Strings
+#. MADCloture..UTYS....InsertSQL.Strings
+#: MADCtnHecSyn50Lib.dfm:201
+#: BDEMad/MADCtnHecSyn50Lib.dfm:201
+#: FIBMad/MADCtnHecSyn50Lib.dfm:201
+msgid "   :IDUNITECALCUL, :IDTYPEMESURE, :IDTYPECALCULMESURE)"
+msgstr ""
+
+#. MADCloture..Query1......SQL.Strings
+#. MADClotureEssai..Query1......SQL.Strings
+#. MADCloture..Query1......SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:290
+#: BDEMad/MADCtnHecSyn50Lib.dfm:290
+#: FIBMad/MADCtnHecSyn50Lib.dfm:290
+msgid "SELECT Test.CODENFACTEUR, Test.LIEUESSAI, Test.DATESEMIS, Test.DATERECOLTE, Test.ANNEE, Test.CODEPROTOCOLE, Test.CODEIMPLANTATION, Test.CODEREGION, Test2.DATEREALISATION, Test2.NOM, Test2.UNITE, Test2.MOYTEMOIN, Test2.VALEUR, Test2.VALEURTEMOIN"
+msgstr ""
+
+#. MADCloture..Query1....SQL.Strings
+#. MADClotureEssai..Query1....SQL.Strings
+#. MADCloture..Query1....SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:291
+#: BDEMad/MADCtnHecSyn50Lib.dfm:291
+#: FIBMad/MADCtnHecSyn50Lib.dfm:291
+msgid "FROM TEST Test"
+msgstr ""
+
+#. MADCloture..Query1....SQL.Strings
+#. MADClotureEssai..Query1....SQL.Strings
+#. MADCloture..Query1....SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:292
+#: BDEMad/MADCtnHecSyn50Lib.dfm:292
+#: FIBMad/MADCtnHecSyn50Lib.dfm:292
+msgid "   INNER JOIN TEST2 Test2"
+msgstr ""
+
+#. MADCloture..Query1....SQL.Strings
+#. MADClotureEssai..Query1....SQL.Strings
+#. MADCloture..Query1....SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:293
+#: BDEMad/MADCtnHecSyn50Lib.dfm:293
+#: FIBMad/MADCtnHecSyn50Lib.dfm:293
+msgid "   ON  (Test.CODENFACTEUR = Test2.IDENTOBJ)  "
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVANNEE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYANNEE..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVANNEE..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYANNEE..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVANNEE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYANNEE..Origin
+#: MADCtnHecSyn50Lib.dfm:327
+#: MADCtnHecSyn50Lib.dfm:586
+#: BDEMad/MADCtnHecSyn50Lib.dfm:328
+#: BDEMad/MADCtnHecSyn50Lib.dfm:588
+#: FIBMad/MADCtnHecSyn50Lib.dfm:328
+#: FIBMad/MADCtnHecSyn50Lib.dfm:588
+msgid "HECBIB50.ANNEE"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVLIEUESSAI..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYLIEUESSAI..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVLIEUESSAI..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYLIEUESSAI..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVLIEUESSAI..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYLIEUESSAI..Origin
+#: MADCtnHecSyn50Lib.dfm:332
+#: MADCtnHecSyn50Lib.dfm:599
+#: BDEMad/MADCtnHecSyn50Lib.dfm:333
+#: BDEMad/MADCtnHecSyn50Lib.dfm:601
+#: FIBMad/MADCtnHecSyn50Lib.dfm:333
+#: FIBMad/MADCtnHecSyn50Lib.dfm:601
+msgid "HECBIB50.LIEUESSAI"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVDATESEMIS..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDATESEMIS..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATESEMIS..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATESEMIS..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVDATESEMIS..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDATESEMIS..Origin
+#: MADCtnHecSyn50Lib.dfm:337
+#: MADCtnHecSyn50Lib.dfm:591
+#: BDEMad/MADCtnHecSyn50Lib.dfm:338
+#: BDEMad/MADCtnHecSyn50Lib.dfm:593
+#: FIBMad/MADCtnHecSyn50Lib.dfm:338
+#: FIBMad/MADCtnHecSyn50Lib.dfm:593
+msgid "HECBIB50.DATESEMIS"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVDATERECOLTE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDATERECOLTE..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVDATERECOLTE..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATERECOLTE..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVDATERECOLTE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDATERECOLTE..Origin
+#: MADCtnHecSyn50Lib.dfm:341
+#: MADCtnHecSyn50Lib.dfm:595
+#: BDEMad/MADCtnHecSyn50Lib.dfm:342
+#: BDEMad/MADCtnHecSyn50Lib.dfm:597
+#: FIBMad/MADCtnHecSyn50Lib.dfm:342
+#: FIBMad/MADCtnHecSyn50Lib.dfm:597
+msgid "HECBIB50.DATERECOLTE"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVIDENTOBJ..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDENTOBJ..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDENTOBJ..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDENTOBJ..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVIDENTOBJ..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDENTOBJ..Origin
+#: MADCtnHecSyn50Lib.dfm:345
+#: MADCtnHecSyn50Lib.dfm:527
+#: BDEMad/MADCtnHecSyn50Lib.dfm:346
+#: BDEMad/MADCtnHecSyn50Lib.dfm:529
+#: FIBMad/MADCtnHecSyn50Lib.dfm:346
+#: FIBMad/MADCtnHecSyn50Lib.dfm:529
+msgid "HECNIV50.IDENTOBJ"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEIMPLANTATION..Origin
+#: MADCtnHecSyn50Lib.dfm:351
+#: BDEMad/MADCtnHecSyn50Lib.dfm:352
+#: FIBMad/MADCtnHecSyn50Lib.dfm:352
+msgid "HECBIB50.CODEIMPLANTATION"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEREGION..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVCODEREGION..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVCODEREGION..Origin
+#: MADCtnHecSyn50Lib.dfm:357
+#: BDEMad/MADCtnHecSyn50Lib.dfm:358
+#: FIBMad/MADCtnHecSyn50Lib.dfm:358
+msgid "HECBIB50.CODEREGION"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJFACTEUR..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJFACTEUR..Origin
+#: MADCtnHecSyn50Lib.dfm:363
+#: MADCtnHecSyn50Lib.dfm:533
+#: BDEMad/MADCtnHecSyn50Lib.dfm:364
+#: BDEMad/MADCtnHecSyn50Lib.dfm:535
+#: FIBMad/MADCtnHecSyn50Lib.dfm:364
+#: FIBMad/MADCtnHecSyn50Lib.dfm:535
+msgid "HECNIV50.IDOBJFACTEUR"
+msgstr ""
+
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..Origin
+#. MADClotureEssai..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..Origin
+#. MADCloture..QBIB_NIV..QBIB_NIVIDOBJNIVEAU..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYIDOBJNIVEAU..Origin
+#: MADCtnHecSyn50Lib.dfm:368
+#: MADCtnHecSyn50Lib.dfm:538
+#: BDEMad/MADCtnHecSyn50Lib.dfm:369
+#: BDEMad/MADCtnHecSyn50Lib.dfm:540
+#: FIBMad/MADCtnHecSyn50Lib.dfm:369
+#: FIBMad/MADCtnHecSyn50Lib.dfm:540
+msgid "HECNIV50.IDOBJNIVEAU"
+msgstr ""
+
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QBIB_SYN_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QBIB_SYN_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:404
+#: MADCtnHecSyn50Lib.dfm:405
+#: MADCtnHecSyn50Lib.dfm:509
+#: MADCtnHecSyn50Lib.dfm:510
+#: BDEMad/MADCtnHecSyn50Lib.dfm:405
+#: BDEMad/MADCtnHecSyn50Lib.dfm:406
+#: BDEMad/MADCtnHecSyn50Lib.dfm:511
+#: BDEMad/MADCtnHecSyn50Lib.dfm:512
+#: FIBMad/MADCtnHecSyn50Lib.dfm:405
+#: FIBMad/MADCtnHecSyn50Lib.dfm:406
+#: FIBMad/MADCtnHecSyn50Lib.dfm:511
+#: FIBMad/MADCtnHecSyn50Lib.dfm:512
+msgid " "
+msgstr ""
+
+#. MADCloture..QNIV_MOY....SQL.Strings
+#. MADClotureEssai..QNIV_MOY....SQL.Strings
+#. MADCloture..QNIV_MOY....SQL.Strings
+#: MADCtnHecSyn50Lib.dfm:507
+#: BDEMad/MADCtnHecSyn50Lib.dfm:509
+#: FIBMad/MADCtnHecSyn50Lib.dfm:509
+msgid " AND (tys.IDTYPEDONNEE = :IDTYPEDONNEE)"
+msgstr ""
+
+#. MADCloture..QNIV_MOY......Name
+#. MADClotureEssai..QNIV_MOY......Name
+#. MADCloture..QNIV_MOY......Name
+#: MADCtnHecSyn50Lib.dfm:521
+#: BDEMad/MADCtnHecSyn50Lib.dfm:523
+#: FIBMad/MADCtnHecSyn50Lib.dfm:523
+msgid "IDTYPEDONNEE"
+msgstr ""
+
+#. MADCloture..QNIV_MOY..QNIV_MOYDATEREALISATION..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDATEREALISATION..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDATEREALISATION..Origin
+#: MADCtnHecSyn50Lib.dfm:543
+#: BDEMad/MADCtnHecSyn50Lib.dfm:545
+#: FIBMad/MADCtnHecSyn50Lib.dfm:545
+msgid "HECTYS50.DATEREALISATION"
+msgstr ""
+
+#. MADCloture..QNIV_MOY..QNIV_MOYNOM..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYNOM..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYNOM..Origin
+#: MADCtnHecSyn50Lib.dfm:547
+#: BDEMad/MADCtnHecSyn50Lib.dfm:549
+#: FIBMad/MADCtnHecSyn50Lib.dfm:549
+msgid "HECTYS50.NOM"
+msgstr ""
+
+#. MADCloture..QNIV_MOY..QNIV_MOYDECIMALE..Origin
+#. MADClotureEssai..QNIV_MOY..QNIV_MOYDECIMALE..Origin
+#. MADCloture..QNIV_MOY..QNIV_MOYDECIMALE..Origin
+#: MADCtnHecSyn50Lib.dfm:582
+#: BDEMad/MADCtnHecSyn50Lib.dfm:584
+#: FIBMad/MADCtnHecSyn50Lib.dfm:584
+msgid "HECTYS50.DECIMALE"
+msgstr ""
+
+#. FormHYD..Caption
+#: UFormHYD.dfm:6
+msgid "FormHYD"
+msgstr ""
+
+#. FormHYD..Panel1..Caption
+#: UFormHYD.dfm:33
+msgid "Panel1"
+msgstr ""
+
+#. FormHYD..Panel1..Label1..Caption
+#: UFormHYD.dfm:41
+msgid " PROFIL HYDRIQUE"
+msgstr ""
+
+#. FormHYD..Panel1..DBText1..DataField
+#: UFormHYD.dfm:58
+msgid "IdentObj"
+msgstr ""
+
+#. FormHYD..Panel1..ToolBar1..Caption
+#: UFormHYD.dfm:76
+msgid "ToolBar1"
+msgstr ""
+
+#. FormHYD..Panel1..ToolBar1..OK..Caption
+#: UFormHYD.dfm:84
+msgid "OK"
+msgstr ""
+
+#. FormHYD..Panel1..ToolBar1..NO..Caption
+#: UFormHYD.dfm:92
+msgid "NO"
+msgstr ""
+
+#. FormHYD..Panel2..Caption
+#: UFormHYD.dfm:155
+msgid "Panel2"
+msgstr ""
+
+#. FormHYD..Panel2..Label2..Caption
+#: UFormHYD.dfm:164
+msgid "Détail des mesures"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..Caption
+#: UFormHYD.dfm:184
+msgid "ToolBar2"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton9..Caption
+#: UFormHYD.dfm:194
+msgid "ToolButton9"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton1..Caption
+#: UFormHYD.dfm:201
+msgid "ToolButton1"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton2..Caption
+#: UFormHYD.dfm:207
+msgid "ToolButton2"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton4..Caption
+#: UFormHYD.dfm:213
+msgid "ToolButton4"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton8..Caption
+#: UFormHYD.dfm:220
+msgid "ToolButton8"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton3..Caption
+#: UFormHYD.dfm:227
+msgid "ToolButton3"
+msgstr ""
+
+#. FormHYD..Panel2..ToolBar2..ToolButton5..Caption
+#: UFormHYD.dfm:233
+msgid "ToolButton5"
+msgstr ""
+
+#. FormHYD..HYD..CtnMasterFields
+#: UFormHYD.dfm:270
+msgid "IdentObj;IdObjLoc"
+msgstr ""
+
+#. Programmer's name for it: sdlDateCreation
+#: CtnHecPho50Lib.pas:663
+#: CtnHecPho50Lib.pas:1210
+msgid "Date de création"
+msgstr ""
+
+#. Programmer's name for it: sdlDateModification
+#: CtnHecPho50Lib.pas:664
+#: CtnHecPho50Lib.pas:1223
+msgid "Date de modification"
+msgstr ""
+
+#. Programmer's name for it: sdlTitre
+#: CtnHecPho50Lib.pas:665
+#: CtnHecPho50Lib.pas:1236
+msgid "Titre"
+msgstr ""
+
+#. Programmer's name for it: sdlCoteClassement
+#: CtnHecPho50Lib.pas:666
+#: CtnHecPho50Lib.pas:1249
+msgid "Cote de classement"
+msgstr ""
+
+#. Programmer's name for it: sdlFiltreEchantillonage
+#: CtnHecPho50Lib.pas:667
+#: CtnHecPho50Lib.pas:1262
+msgid "Filtre de réechantillonage"
+msgstr ""
+
+#. Programmer's name for it: sdlCouleurFond
+#: CtnHecPho50Lib.pas:668
+#: CtnHecPho50Lib.pas:1274
+msgid "Couleur de fond de la vignette"
+msgstr ""
+
+#. Programmer's name for it: sdlAuteur
+#: CtnHecPho50Lib.pas:669
+#: CtnHecPho50Lib.pas:1286
+msgid "Auteur"
+msgstr ""
+
+#. Programmer's name for it: sdlIdentifiantAuteur
+#: CtnHecPho50Lib.pas:670
+#: CtnHecPho50Lib.pas:1299
+msgid "Identifiant Auteur"
+msgstr ""
+
+#. Programmer's name for it: sdlDescription
+#. Dictionary := diDicVide;
+#: CtnHecPho50Lib.pas:671
+#: CtnHecPho50Lib.pas:1312
+#: CtnHecPho50Lib.pas:2088
+msgid "Description"
+msgstr ""
+
+#. Programmer's name for it: sdlHauteurImage
+#: CtnHecPho50Lib.pas:672
+#: CtnHecPho50Lib.pas:1332
+#: CtnHecPho50Lib.pas:2100
+msgid "Hauteur image (pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlLargeurImage
+#: CtnHecPho50Lib.pas:673
+#: CtnHecPho50Lib.pas:1344
+#: CtnHecPho50Lib.pas:2112
+msgid "Largeur image (pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlTailleImage
+#: CtnHecPho50Lib.pas:674
+#: CtnHecPho50Lib.pas:1356
+msgid "Taille de l'image (octets)"
+msgstr ""
+
+#. Programmer's name for it: sdlZoomImage
+#: CtnHecPho50Lib.pas:675
+#: CtnHecPho50Lib.pas:1368
+msgid "Zoom image"
+msgstr ""
+
+#. Programmer's name for it: sdlImagePublique
+#: CtnHecPho50Lib.pas:676
+#: CtnHecPho50Lib.pas:1380
+msgid "Image publiée dans la photothèque"
+msgstr ""
+
+#. Programmer's name for it: sdlNecessiteAutorisation
+#: CtnHecPho50Lib.pas:677
+#: CtnHecPho50Lib.pas:1392
+msgid "Nécessite une autorisation"
+msgstr ""
+
+#. Programmer's name for it: sdlFormatImage
+#: CtnHecPho50Lib.pas:678
+#: CtnHecPho50Lib.pas:1404
+msgid "Format de l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlSignatureImage
+#: CtnHecPho50Lib.pas:679
+#: CtnHecPho50Lib.pas:1418
+msgid "Signature de l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlIndexerZonePublique
+#: CtnHecPho50Lib.pas:680
+#: CtnHecPho50Lib.pas:1431
+msgid "Indexer la zone publique"
+msgstr ""
+
+#. Programmer's name for it: sdlIndexerKeywords
+#: CtnHecPho50Lib.pas:681
+#: CtnHecPho50Lib.pas:1443
+msgid "Indexer la balise keywords"
+msgstr ""
+
+#. Programmer's name for it: sdlIndexerTitre
+#: CtnHecPho50Lib.pas:682
+#: CtnHecPho50Lib.pas:1455
+msgid "Indexer le titre"
+msgstr ""
+
+#. Programmer's name for it: sdlIndexerAuteur
+#: CtnHecPho50Lib.pas:683
+#: CtnHecPho50Lib.pas:1467
+msgid "Indexer l'auteur"
+msgstr ""
+
+#. Programmer's name for it: sdlIndexerNomDossier
+#: CtnHecPho50Lib.pas:684
+#: CtnHecPho50Lib.pas:1479
+msgid "Indexer les noms des dossiers"
+msgstr ""
+
+#. Programmer's name for it: sdlNomFichierSource
+#: CtnHecPho50Lib.pas:685
+#: CtnHecPho50Lib.pas:1501
+msgid "Nom du fichier source"
+msgstr ""
+
+#. Programmer's name for it: sdlHauteurImageZoom
+#: CtnHecPho50Lib.pas:686
+#: CtnHecPho50Lib.pas:2124
+msgid "Hauteur image zoomée (pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlLargeurImageZoom
+#: CtnHecPho50Lib.pas:687
+#: CtnHecPho50Lib.pas:2136
+msgid "Largeur image zoomée(pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlPossibiliteZoomer
+#: CtnHecPho50Lib.pas:688
+msgid "Possibilité de zoomer l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlPossibiliteTelecharger
+#: CtnHecPho50Lib.pas:689
+msgid "Possibilité de télécharger l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlHauteurImageExporte
+#: CtnHecPho50Lib.pas:690
+msgid "Hauteur image exportée (pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlLargeurImageExporte
+#: CtnHecPho50Lib.pas:691
+msgid "Largeur image exportée(pixels)"
+msgstr ""
+
+#. Programmer's name for it: sdlQualiteJpegExporte
+#: CtnHecPho50Lib.pas:692
+msgid "Qualité Jpeg exportation"
+msgstr ""
+
+#. Programmer's name for it: sdlSigneImageExporte
+#: CtnHecPho50Lib.pas:693
+msgid "Signe l'image exportée"
+msgstr ""
+
+#. Programmer's name for it: sdlCommandeImage
+#: CtnHecPho50Lib.pas:694
+msgid "Possibilité de commander l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlQualiteJpegZoom
+#: CtnHecPho50Lib.pas:695
+msgid "Qualité Jpeg zoom"
+msgstr ""
+
+#. Programmer's name for it: sdlNomParam
+#: CtnHecPho50Lib.pas:696
+msgid "Nom Paramètre"
+msgstr ""
+
+#. Programmer's name for it: sdlValeurParam
+#: CtnHecPho50Lib.pas:697
+msgid "Valeur Paramètre"
+msgstr ""
+
+#. Programmer's name for it: sdlQualiteJpeg
+#: CtnHecPho50Lib.pas:698
+msgid "Qualité Jpeg"
+msgstr "Jpeg Quality"
+
+#. Programmer's name for it: sdlAlignementImage
+#: CtnHecPho50Lib.pas:699
+msgid "Alignement de l'image"
+msgstr ""
+
+#. Programmer's name for it: sdlOrdreApparitionImage
+#: CtnHecPho50Lib.pas:700
+msgid "Ordre d'apparition des images"
+msgstr ""
+
+#. Programmer's name for it: sdlCleDossierDetail
+#: CtnHecPho50Lib.pas:701
+msgid "Clé du dossier détail"
+msgstr ""
+

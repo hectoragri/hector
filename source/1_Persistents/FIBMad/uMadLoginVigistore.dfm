@@ -1,0 +1,2 @@
+inherited MADLoginVigistore: TMADLoginVigistore
+end

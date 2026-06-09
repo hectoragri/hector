@@ -1,0 +1,292 @@
+unit UAbrForm;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Classes, Graphics, Controls, Forms, Dialogs,
+  ComCtrls, ToolWin, StdCtrls,inifiles,umad,UMessagesDialogs,
+  Wizard, ExtCtrls,Umessages,UMAP,DB,PageControlEx,
+  Grids, DBGrids, dbGridPlus, IniManager,
+  UAForm, RXDBCtrl;
+
+type
+  TAbrForm = class(TAForm)
+    PageControl1: TPageControlEx;
+    TabSheet1: TTabSheet;
+    Bord: TPanel;
+    Wizard: TWizard;
+    Indic: TLabel;
+    Commandes: TToolBar;
+    Plus: TToolButton;
+    FindNext: TToolButton;
+    Moins: TToolButton;
+    Query: TToolButton;
+    Find: TToolButton;
+    IniManager: TIniManager;
+    BrGrid: TDBControlGrid;
+    Print: TToolButton;
+    procedure PlusClick(Sender: TObject);
+    procedure QueryClick(Sender: TObject);
+    procedure FindClick(Sender: TObject);
+    procedure BrGridKeyPress(Sender: TObject; var Key: Char);
+    procedure FormShow(Sender: TObject);
+    procedure BrGridKeyDown(Sender: TObject; var Key: Word;
+      Shift: TShiftState);
+    procedure PrintClick(Sender: TObject);
+    procedure FindNextClick(Sender: TObject);
+    procedure FormDestroy(Sender: TObject);
+  protected
+    { Déclarations privées}
+    StrFilter:String;
+    InitialisationFaite: boolean;
+    FindStr : string;
+    FindKeyFields : string;
+    procedure InterpreteMessage (WParam,Lparam:Longint); virtual;
+    procedure CapteMessage (var msg:TMessage); message  WM_TOBRFORM;
+    procedure WmDemarre (var msg:TMessage); message WM_DEMARRE;
+    procedure WmDisableToolBar(Var Msg : TMessage); message WM_DISABLETOOLBAR;
+    //Lparam=0=>DISABLE Lparam:=1:ENABLE
+    procedure Acces(Value:Boolean); virtual;
+    function Question(st: string):Boolean; virtual;
+    procedure EnableBtns; virtual;
+    procedure DisableBtns; virtual;
+    function FindBrowseRecord: boolean; virtual;
+  public
+    { Déclarations publiques}
+  private
+  end;
+
+  TOpenQueryThread = class(TThread)
+  private
+    FDataset: TDataset;
+  protected
+    procedure DoOpenQuery;
+    procedure Execute; override;
+  public
+    constructor Create(ADataset : TDataset);
+  end;
+
+implementation
+
+{$R *.DFM}
+
+uses
+  ObjetsStatutLib;
+
+constructor TOpenQueryThread.Create(ADataset: TDataset);
+begin
+  FDataset := ADataset;
+  FreeOnTerminate := True;
+  inherited Create(False);
+end;
+
+procedure TOpenQueryThread.DoOpenQuery;
+begin
+  try
+    FDataSet.Open;
+  except
+  end;
+end;
+
+procedure TOpenQueryThread.Execute;
+begin
+  Synchronize(DoOpenQuery);
+end;
+
+procedure TAbrFORM.InterpreteMessage(Wparam,LParam:Longint);
+begin
+  {ici trt différent personnalisé selon fenêtre}
+end;
+
+function TAbrForm.FindBrowseRecord: boolean;
+var
+  s :string;
+
+begin
+  if FindKeyFields = '' then exit;
+  with BrGrid.Datasource.Dataset do
+  while not EOF do
+  begin
+    try
+      S := AnsiUpperCase(FieldByName(FindKeyFields).AsString);
+    except
+      S := '';
+      exit;
+    end;
+    if Pos (Trim (FindStr),Trim (S)) <> 0 Then
+       begin
+         EnableControls;
+         AfterScroll(BrGrid.Datasource.Dataset);
+         Result := true;
+         exit;
+       end;
+    Next;
+  end;
+  MessageTravail ('Enregistrement non trouvé.');
+  Result := false;
+end;
+
+
+procedure TAbrForm.CapteMessage(Var msg:TMessage);
+begin
+  InterpreteMessage(Msg.Wparam,msg.LParam);
+end;
+
+procedure TAbrForm.PlusClick(Sender: TObject);
+begin
+  SendMessage(Application.MainForm.Handle,WM_SHOWEXPERT,0,0);
+end;
+
+procedure TAbrForm.QueryClick(Sender: TObject);
+begin
+  SendMessage(Application.MainForm.Handle,WM_SHOWQUERYDLG,0,0);
+end;
+
+procedure TAbrForm.FindClick(Sender: TObject);
+begin
+  SendMessage(Application.MainForm.Handle,WM_SHOWSEEKDLG,0,0);
+end;
+
+{Accessoires}
+function TAbrForm.Question (St : string): boolean;
+begin
+  St:=LoadResString(@SSuppressRecord)+St+' ?';
+  if MessageDlg(St, mtConfirmation, [mbYes, mbNo], 0) = mrYes then
+     Result := true
+   else
+     Result := false;
+end;
+
+procedure TAbrForm.BrGridKeyPress(Sender: TObject; var Key: Char);
+begin
+  key:=UpCase(Key);
+  if Ord(Key) <> 13 then
+     StrFilter := StrFilter+Key
+   else
+     StrFilter:='';
+end;
+
+procedure TAbrForm.WmDemarre(var msg: TMessage);
+begin
+  if BRGrid.DataSource = nil then Exit;
+  if BRGrid.DataSource.DataSet = nil then exit;
+  try
+    if not BRGrid.DataSource.DataSet.Active then
+       BRGrid.DataSource.DataSet.Open;
+    BRGrid.DataSource.Dataset.AfterScroll (BRGrid.DataSource.Dataset);
+  except
+  end;
+  Msg.result:=0;
+end;
+
+procedure TAbrForm.FormShow(Sender: TObject);
+begin
+  IniManager.Open;
+  Indic.Caption := ' ' + Caption;
+  StrFilter := '';
+  InitialisationFaite := false;
+  Align := alNone;
+  Width := Width+1;
+  Align := alClient;
+  Update;
+  if Assigned (BRGrid.DataSource) then
+     if not BRGrid.DataSource.DataSet.Active then
+        with TOpenQueryThread.Create(BRGrid.DataSource.DataSet) do ;
+//     if not BRGrid.DataSource.DataSet.Active then
+//        BRGrid.DataSource.DataSet.Open;
+end;
+
+procedure TAbrForm.FormDestroy(Sender: TObject);
+begin
+  inherited;
+  IniManager.Close;
+end;
+
+ //*************
+procedure TAbrForm.DisableBtns;
+var
+ i:Integer;
+
+begin
+  for i:=0 To Commandes.Buttoncount-1 Do
+    Commandes.Buttons[i].Enabled := false;
+end;
+
+procedure TAbrForm.EnableBtns;
+var
+  i:integer;
+
+begin
+  for i:=0 To Commandes.Buttoncount-1 Do
+    Commandes.Buttons[i].Enabled:=True;
+end;
+
+procedure TAbrForm.WmDisableToolBar(var Msg: TMessage);
+begin
+  case Msg.Lparam of
+   0 : EnableBtns;
+   1 : DisableBtns;
+  end;
+  Msg.result:=0;
+end;
+
+procedure TAbrForm.Acces(Value:Boolean);
+begin
+  if not Value then
+     begin
+       Plus.visible := false;
+       Moins.visible := false;
+     end;
+end;
+
+procedure TAbrForm.BrGridKeyDown(Sender: TObject; var Key: Word; Shift: TShiftState);
+begin
+   //Passe en mode Modifications...
+  if key = VK_F9 then
+     SendMessage(Application.MainForm.Handle,WM_DECOLLE,WpReadWrite,0);
+end;
+
+procedure TAbrForm.PrintClick(Sender: TObject);
+var
+  Mark:TbookMark;
+
+begin
+  inherited;
+  with BrGrid.DataSource.DataSet do
+  begin
+    Mark := GetBookMark;
+    DisableControls;
+    SendMessage (Application.mainForm.Handle,WM_SHOWQUICKREPORT,0,0);
+    GotoBookmark (Mark);
+    FreeBookmark (Mark);
+    EnableControls;
+  end;
+end;
+
+procedure TAbrForm.FindNextClick(Sender: TObject);
+var
+  Mark : TbookMark;
+
+begin
+  inherited;
+  if Assigned (BRGrid.DataSource) then
+     if not Assigned (BRGrid.DataSource.DataSet) then
+        exit;
+
+  with BrGrid.Datasource.Dataset do
+  begin
+    DisableControls;
+    Mark := GetBookMark;
+    Next;
+    if not FindBrowseRecord then
+       begin
+         GotoBookmark (Mark);
+         FreeBookmark (Mark);
+         EnableControls;
+       end;
+  end;
+end;
+
+
+
+end.

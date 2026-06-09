@@ -1,0 +1,98 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{81064ff6-2379-4192-8cea-2086b9b73548}</ProjectGuid>
+    </PropertyGroup>
+    <ItemGroup>
+        <Projects Include="..\Cpl\cplHector.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="Hector.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\Validation\Validation.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\utilitaire_ip\IBReplIpAdress.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\ibreplicatormonitor\ibReplicatorMonitor.dproj">
+            <Dependencies/>
+        </Projects>
+        <Projects Include="..\Cpl\cplSynchro.dproj">
+            <Dependencies/>
+        </Projects>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Default.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <BorlandProject>
+                <Default.Personality/>
+            </BorlandProject>
+        </BorlandProject>
+    </ProjectExtensions>
+    <Target Name="cplHector">
+        <MSBuild Projects="..\Cpl\cplHector.dproj"/>
+    </Target>
+    <Target Name="cplHector:Clean">
+        <MSBuild Projects="..\Cpl\cplHector.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="cplHector:Make">
+        <MSBuild Projects="..\Cpl\cplHector.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Hector">
+        <MSBuild Projects="Hector.dproj"/>
+    </Target>
+    <Target Name="Hector:Clean">
+        <MSBuild Projects="Hector.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Hector:Make">
+        <MSBuild Projects="Hector.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Validation">
+        <MSBuild Projects="..\Validation\Validation.dproj"/>
+    </Target>
+    <Target Name="Validation:Clean">
+        <MSBuild Projects="..\Validation\Validation.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="Validation:Make">
+        <MSBuild Projects="..\Validation\Validation.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="IBReplIpAdress">
+        <MSBuild Projects="..\utilitaire_ip\IBReplIpAdress.dproj"/>
+    </Target>
+    <Target Name="IBReplIpAdress:Clean">
+        <MSBuild Projects="..\utilitaire_ip\IBReplIpAdress.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="IBReplIpAdress:Make">
+        <MSBuild Projects="..\utilitaire_ip\IBReplIpAdress.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="ibReplicatorMonitor">
+        <MSBuild Projects="..\ibreplicatormonitor\ibReplicatorMonitor.dproj"/>
+    </Target>
+    <Target Name="ibReplicatorMonitor:Clean">
+        <MSBuild Projects="..\ibreplicatormonitor\ibReplicatorMonitor.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="ibReplicatorMonitor:Make">
+        <MSBuild Projects="..\ibreplicatormonitor\ibReplicatorMonitor.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="cplSynchro">
+        <MSBuild Projects="..\Cpl\cplSynchro.dproj"/>
+    </Target>
+    <Target Name="cplSynchro:Clean">
+        <MSBuild Projects="..\Cpl\cplSynchro.dproj" Targets="Clean"/>
+    </Target>
+    <Target Name="cplSynchro:Make">
+        <MSBuild Projects="..\Cpl\cplSynchro.dproj" Targets="Make"/>
+    </Target>
+    <Target Name="Build">
+        <CallTarget Targets="cplHector;Hector;Validation;IBReplIpAdress;ibReplicatorMonitor;cplSynchro"/>
+    </Target>
+    <Target Name="Clean">
+        <CallTarget Targets="cplHector:Clean;Hector:Clean;Validation:Clean;IBReplIpAdress:Clean;ibReplicatorMonitor:Clean;cplSynchro:Clean"/>
+    </Target>
+    <Target Name="Make">
+        <CallTarget Targets="cplHector:Make;Hector:Make;Validation:Make;IBReplIpAdress:Make;ibReplicatorMonitor:Make;cplSynchro:Make"/>
+    </Target>
+    <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')"/>
+</Project>

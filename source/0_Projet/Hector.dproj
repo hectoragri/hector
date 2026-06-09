@@ -1,0 +1,1328 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{32b412e7-3d15-4df2-ad92-f4e0454aba28}</ProjectGuid>
+        <MainSource>Hector.dpr</MainSource>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <DCC_DCCCompiler>DCC32</DCC_DCCCompiler>
+        <DCC_DependencyCheckOutputName>..\..\resultats\Hector.exe</DCC_DependencyCheckOutputName>
+        <FrameworkType>VCL</FrameworkType>
+        <ProjectVersion>18.2</ProjectVersion>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>3</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win32)'!=''">
+        <Cfg_2_Win32>true</Cfg_2_Win32>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Cfg_2)'=='true') or '$(Cfg_2_Win64)'!=''">
+        <Cfg_2_Win64>true</Cfg_2_Win64>
+        <CfgParent>Cfg_2</CfgParent>
+        <Cfg_2>true</Cfg_2>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_Define>licence;vcl;$(DCC_Define)</DCC_Define>
+        <Manifest_File>None</Manifest_File>
+        <Icon_MainIcon>Hector_Icon2.ico</Icon_MainIcon>
+        <VerInfo_MinorVer>7</VerInfo_MinorVer>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <DCC_Namespace>Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;System;Xml;Data;Datasnap;Web;Soap;Winapi;System.Win;VCLTee;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_MajorVer>6</VerInfo_MajorVer>
+        <VerInfo_Locale>1036</VerInfo_Locale>
+        <VerInfo_Release>5</VerInfo_Release>
+        <VerInfo_Build>1160</VerInfo_Build>
+        <VerInfo_Keys>CompanyName=ITB;FileDescription=;FileVersion=6.7.5.1160;InternalName=Hector;LegalCopyright=ITB - HE;LegalTrademarks=;OriginalFilename=;ProductName=Hector Windows;ProductVersion=6.7.5.1160;Comments=;Last Compile=2015-11-13 00:12</VerInfo_Keys>
+        <SanitizedProjectName>Hector</SanitizedProjectName>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <DCC_DcuOutput>$(sortie)\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_UnitSearchPath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\9_ravereport;$(project)\Asp;$(project)\itbphotos;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_Namespace>Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <VerInfo_Keys>CompanyName=;FileVersion=6.7.5.1160;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductVersion=6.7.5.1160;Comments=;Last Compile=2015-11-13 00:12;ProgramID=com.embarcadero.$(MSBuildProjectName);FileDescription=$(MSBuildProjectName);ProductName=$(MSBuildProjectName)</VerInfo_Keys>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <VerInfo_Keys>CompanyName=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductVersion=1.0.0.0;Comments=;Last Compile=2015-11-13 00:12;ProgramID=com.embarcadero.$(MSBuildProjectName);FileDescription=$(MSBuildProjectName);ProductName=$(MSBuildProjectName)</VerInfo_Keys>
+        <DCC_Namespace>Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;$(DCC_Namespace)</DCC_Namespace>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <Icon_MainIcon>Hector_Icon2.ico</Icon_MainIcon>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+        <UWP_DelphiLogo44>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_44.png</UWP_DelphiLogo44>
+        <UWP_DelphiLogo150>$(BDS)\bin\Artwork\Windows\UWP\delphi_UwpDefault_150.png</UWP_DelphiLogo150>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <Version>7.0</Version>
+        <DCC_AssertionsAtRuntime>False</DCC_AssertionsAtRuntime>
+        <DCC_DebugInformation>0</DCC_DebugInformation>
+        <DCC_WriteableConstants>True</DCC_WriteableConstants>
+        <DCC_LocalDebugSymbols>False</DCC_LocalDebugSymbols>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_Hints>False</DCC_Hints>
+        <DCC_Warnings>False</DCC_Warnings>
+        <DCC_ExeOutput>$(DEV)\resultats</DCC_ExeOutput>
+        <DCC_DcuOutput>$(DEV)\resultats</DCC_DcuOutput>
+        <DCC_ObjOutput>$(DEV)\resultats</DCC_ObjOutput>
+        <DCC_HppOutput>$(DEV)\resultats</DCC_HppOutput>
+        <DCC_UnitSearchPath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\9_ravereport;$(project)\Asp;$(project)\itbphotos;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_ResourcePath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_ResourcePath)</DCC_ResourcePath>
+        <DCC_ObjPath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_ObjPath)</DCC_ObjPath>
+        <DCC_IncludePath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_IncludePath)</DCC_IncludePath>
+        <DCC_Define>ShowSplash;usesoaponly0;AppliHector;usewptools;useTMS;usefibfibplus;usefibplus;paidvers;RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_UNSAFE_TYPE>True</DCC_UNSAFE_TYPE>
+        <DCC_UNSAFE_CODE>True</DCC_UNSAFE_CODE>
+        <DCC_UNSAFE_CAST>True</DCC_UNSAFE_CAST>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_DcuOutput>$(sortie)\$(Platform)\$(Config)</DCC_DcuOutput>
+        <VerInfo_Keys>CompanyName=;FileVersion=6.7.5.1160;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductVersion=6.7.5.1160;Comments=;Last Compile=2015-11-13 00:12;ProgramID=com.embarcadero.$(MSBuildProjectName);FileDescription=$(MSBuildProjectName);ProductName=$(MSBuildProjectName)</VerInfo_Keys>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <Version>7.0</Version>
+        <DCC_AssertionsAtRuntime>False</DCC_AssertionsAtRuntime>
+        <DCC_WriteableConstants>True</DCC_WriteableConstants>
+        <DCC_Hints>False</DCC_Hints>
+        <DCC_Warnings>False</DCC_Warnings>
+        <DCC_ExeOutput>$(DEV)\resultats</DCC_ExeOutput>
+        <DCC_DcuOutput>$(DEV)\resultats</DCC_DcuOutput>
+        <DCC_ObjOutput>$(DEV)\resultats</DCC_ObjOutput>
+        <DCC_HppOutput>$(DEV)\resultats</DCC_HppOutput>
+        <DCC_UnitSearchPath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_UnitSearchPath)</DCC_UnitSearchPath>
+        <DCC_ResourcePath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_ResourcePath)</DCC_ResourcePath>
+        <DCC_ObjPath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_ObjPath)</DCC_ObjPath>
+        <DCC_IncludePath>$(project)\1_persistents;$(project)\2_browseforms;$(project)\3_detailforms;$(project)\4_dialogs;$(project)\5_experts;$(project)\6_infoforms;$(project)\7_recepforms;$(project)\8_simpleunits;$(project)\9_quickreport;$(project)\Asp;$(project)\itbphotos;$(DCC_IncludePath)</DCC_IncludePath>
+        <DCC_Define>oShowSplash;usesoaponly0;AppliHector;usewptools;useTMS;usefibfibplus;usefibplus;paidvers;debug;$(DCC_Define)</DCC_Define>
+        <DCC_UNSAFE_TYPE>True</DCC_UNSAFE_TYPE>
+        <DCC_UNSAFE_CODE>True</DCC_UNSAFE_CODE>
+        <DCC_UNSAFE_CAST>True</DCC_UNSAFE_CAST>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win32)'!=''">
+        <DCC_DcuOutput>$(sortie)\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <DCC_RemoteDebug>true</DCC_RemoteDebug>
+        <DCC_DebugInfoInTds>true</DCC_DebugInfoInTds>
+        <VerInfo_Keys>CompanyName=;FileVersion=6.7.5.1160;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductVersion=6.7.5.1160;Comments=;Last Compile=2015-11-13 00:12;ProgramID=com.embarcadero.$(MSBuildProjectName);FileDescription=$(MSBuildProjectName);ProductName=$(MSBuildProjectName)</VerInfo_Keys>
+        <Manifest_File>C:\DEVELO~1\projets\0_Projet\hector.exe.manifest</Manifest_File>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <BT_BuildType>Debug</BT_BuildType>
+        <AppEnableRuntimeThemes>true</AppEnableRuntimeThemes>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2_Win64)'!=''">
+        <BT_BuildType>Debug</BT_BuildType>
+    </PropertyGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType>VCLApplication</Borland.ProjectType>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Parameters>
+                    <Parameters Name="UseLauncher">False</Parameters>
+                    <Parameters Name="LoadAllSymbols">True</Parameters>
+                    <Parameters Name="LoadUnspecifiedSymbols">False</Parameters>
+                </Parameters>
+                <Language>
+                    <Language Name="ProjectLang">$0000040C</Language>
+                </Language>
+                <VersionInfo>
+                    <VersionInfo Name="IncludeVerInfo">True</VersionInfo>
+                    <VersionInfo Name="AutoIncBuild">True</VersionInfo>
+                    <VersionInfo Name="MajorVer">6</VersionInfo>
+                    <VersionInfo Name="MinorVer">7</VersionInfo>
+                    <VersionInfo Name="Release">5</VersionInfo>
+                    <VersionInfo Name="Build">1646</VersionInfo>
+                    <VersionInfo Name="Debug">False</VersionInfo>
+                    <VersionInfo Name="PreRelease">False</VersionInfo>
+                    <VersionInfo Name="Special">False</VersionInfo>
+                    <VersionInfo Name="Private">False</VersionInfo>
+                    <VersionInfo Name="DLL">False</VersionInfo>
+                    <VersionInfo Name="Locale">1036</VersionInfo>
+                    <VersionInfo Name="CodePage">1252</VersionInfo>
+                </VersionInfo>
+                <VersionInfoKeys>
+                    <VersionInfoKeys Name="CompanyName">ITB</VersionInfoKeys>
+                    <VersionInfoKeys Name="FileDescription"/>
+                    <VersionInfoKeys Name="FileVersion">6.7.5.1646</VersionInfoKeys>
+                    <VersionInfoKeys Name="InternalName">Hector</VersionInfoKeys>
+                    <VersionInfoKeys Name="LegalCopyright">ITB - HE</VersionInfoKeys>
+                    <VersionInfoKeys Name="LegalTrademarks"/>
+                    <VersionInfoKeys Name="OriginalFilename"/>
+                    <VersionInfoKeys Name="ProductName">Hector Windows</VersionInfoKeys>
+                    <VersionInfoKeys Name="ProductVersion">6.75</VersionInfoKeys>
+                    <VersionInfoKeys Name="Comments"/>
+                </VersionInfoKeys>
+                <Source>
+                    <Source Name="MainSource">Hector.dpr</Source>
+                </Source>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k250.bpl">Composants Microsoft Office 2000 Sample Automation Server Wrapper</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp250.bpl">Composants Microsoft Office XP Sample Automation Server Wrapper</Excluded_Packages>
+                </Excluded_Packages>
+            </Delphi.Personality>
+            <ModelSupport>True</ModelSupport>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">True</Platform>
+            </Platforms>
+            <Deployment Version="3">
+                <DeployFile LocalName="..\..\resultats\Hector.rsm" Configuration="Debug" Class="DebugSymbols"/>
+                <DeployFile LocalName="..\..\resultats\Hector.exe" Configuration="Debug" Class="ProjectOutput"/>
+                <DeployClass Name="AdditionalDebugSymbols">
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <RemoteDir>Contents\MacOS</RemoteDir>
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidClassesDexFile">
+                    <Platform Name="Android">
+                        <RemoteDir>classes</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidGDBServer">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidLibnativeArmeabiFile">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidLibnativeMipsFile">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\mips</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidServiceOutput">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashImageDef">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="AndroidSplashStyles">
+                    <Platform Name="Android">
+                        <RemoteDir>res\values</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_DefaultAppIcon">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon144">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xxhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon36">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-ldpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon48">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-mdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon72">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-hdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_LauncherIcon96">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xhdpi</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage426">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-small</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage470">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-normal</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage640">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-large</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="Android_SplashImage960">
+                    <Platform Name="Android">
+                        <RemoteDir>res\drawable-xlarge</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DebugSymbols">
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyFramework">
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                        <Extensions>.framework</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="DependencyModule">
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.dll;.bpl</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Required="true" Name="DependencyPackage">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                        <Extensions>.dylib</Extensions>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                        <Extensions>.bpl</Extensions>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="File">
+                    <Platform Name="Android">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <Operation>0</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch1024">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch1536">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch2048">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPad_Launch768">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch320">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch640">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="iPhone_Launch640x1136">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectAndroidManifest">
+                    <Platform Name="Android">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSDeviceDebug">
+                    <Platform Name="iOSDevice32">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <RemoteDir>..\$(PROJECTNAME).app.dSYM\Contents\Resources\DWARF</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectiOSDeviceResourceRules"/>
+                <DeployClass Name="ProjectiOSEntitlements"/>
+                <DeployClass Name="ProjectiOSInfoPList"/>
+                <DeployClass Name="ProjectiOSResource">
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectOSXEntitlements"/>
+                <DeployClass Name="ProjectOSXInfoPList"/>
+                <DeployClass Name="ProjectOSXResource">
+                    <Platform Name="OSX32">
+                        <RemoteDir>Contents\Resources</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Required="true" Name="ProjectOutput">
+                    <Platform Name="Android">
+                        <RemoteDir>library\lib\armeabi-v7a</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSDevice64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="iOSSimulator">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Linux64">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="OSX32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win32">
+                        <Operation>0</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="ProjectUWPManifest">
+                    <Platform Name="Win32">
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="UWP_DelphiLogo150">
+                    <Platform Name="Win32">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <DeployClass Name="UWP_DelphiLogo44">
+                    <Platform Name="Win32">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                    <Platform Name="Win64">
+                        <RemoteDir>Assets</RemoteDir>
+                        <Operation>1</Operation>
+                    </Platform>
+                </DeployClass>
+                <ProjectRoot Platform="Win64" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="iOSDevice64" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="iOSDevice32" Name="$(PROJECTNAME).app"/>
+                <ProjectRoot Platform="Win32" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="Linux64" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="OSX32" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="Android" Name="$(PROJECTNAME)"/>
+                <ProjectRoot Platform="iOSSimulator" Name="$(PROJECTNAME).app"/>
+            </Deployment>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets"/>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="..\..\REFERENTIEL\DM\DataModule.pas">
+            <Form>RemoteDM</Form>
+            <DesignClass>TRemoteDataModule</DesignClass>
+            <CoClasses>RemoteDM</CoClasses>
+        </DCCReference>
+        <DCCReference Include="..\0_communs\Usplash.pas">
+            <Form>SplashForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\0_communs\autoris_registres.pas">
+            <Form>Fautoris</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\UMAP.pas">
+            <Form>MAP</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_persistents\fibmad\UMAD.pas">
+            <Form>MAD</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADTemp.pas">
+            <Form>MADTemp</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADINIT.pas">
+            <Form>MADINIT</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibCtn\FIBMADCtnHecSyn50Lib.pas">
+            <Form>MADClotureEssai</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADLookup.pas">
+            <Form>MADLookup</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UAMAIN.pas">
+            <Form>AMain</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\UHMMAIN.pas">
+            <Form>Main</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UABRFORM.pas">
+            <Form>AbrForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrBIB.pas">
+            <Form>BrBIB</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrTOC.pas">
+            <Form>BrTOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrEXP.pas">
+            <Form>BrEXP</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrTOB.pas">
+            <Form>BrTOB</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrREG.pas">
+            <Form>BrREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrADR.pas">
+            <Form>BrADR</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UADETFORM.pas">
+            <Form>ADetSimple</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetBIB.pas">
+            <Form>DetBIB</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetADR.pas">
+            <Form>DetADR</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetEXP.pas">
+            <Form>DetEXP</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetLOC.pas">
+            <Form>DetLOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetREG.pas">
+            <Form>DetREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetTOB.pas">
+            <Form>DetTOB</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertADR.pas">
+            <Form>ExpertADR</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertLOC.pas">
+            <Form>ExpertLOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_experts\UExpertTOB.pas">
+            <Form>ExpertTOB</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertCAR.pas">
+            <Form>ExpertCAR</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UseekDLG.pas">
+            <Form>SeekDLG</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UQueryBIBdlg.pas">
+            <Form>QueryBIBDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UQueryTOBDLG.pas">
+            <Form>QueryTOBDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertRAP.pas">
+            <Form>ExpertRAP</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UcumulDLG.pas">
+            <Form>CumulDLG</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormAME.pas">
+            <Form>FormAME</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormANA.pas">
+            <Form>FormANA</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormSOL.pas">
+            <Form>FormSOL</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UformSMI.pas">
+            <Form>FormSMI</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormSEM.pas">
+            <Form>FormSEM</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UformREN.pas">
+            <Form>FormREN</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UformREL.pas">
+            <Form>FormREL</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormRAC.pas">
+            <Form>FormRAC</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormPRE.pas">
+            <Form>FormPRE</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormIRR.pas">
+            <Form>FormIRR</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormINT.pas">
+            <Form>FormINT</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormIND.pas">
+            <Form>FormIND</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormIMG.pas">
+            <Form>FormIMG</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UformHYD.pas">
+            <Form>FormHYD</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormERL.pas">
+            <Form>FormERL</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormENN.pas">
+            <Form>FormENN</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormDRL.pas">
+            <Form>FormDRL</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UformAzote.pas">
+            <Form>FormAzote</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdescCalcDLG.pas">
+            <Form>DescCalcDLG</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UsaisieForm.pas">
+            <Form>SaisieForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetPAR.pas">
+            <Form>DetPAR</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UexpertPAR.pas">
+            <Form>ExpertPAR</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UcreeLIS.pas">
+            <Form>CreeLIS</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertIPR.pas">
+            <Form>ExpertIPR</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertREG.pas">
+            <Form>ExpertREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertEXP.pas">
+            <Form>ExpertEXP</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_detailforms\UdetTOC.pas">
+            <Form>DetTOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UregDlg.pas">
+            <Form>RegDLG</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UCreeDON.pas">
+            <Form>CreeDON</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\ucreeniv.pas">
+            <Form>CreeNIV</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\UcodarbitrDLG.pas">
+            <Form>CodeArbitrDLG</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\PRange.pas">
+            <Form>PrintRangeForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibHector\UStatutDlg.pas">
+            <Form>StatutDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertDON.pas">
+            <Form>ExpertDon</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_recepforms\urecepDon.pas">
+            <Form>RecepDON</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertETI.pas">
+            <Form>ExpertETI</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UModalEditeur.pas">
+            <Form>EditeurModal</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UEditeur.pas">
+            <Form>Editeur</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertBIB.pas">
+            <Form>ExpertBIB</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UADLGFORM.pas">
+            <Form>ADlgForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UAEXPERT.pas">
+            <Form>Aexpert</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UDBException.pas">
+            <Form>DBException</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\Modeles\UADETINFO.pas">
+            <Form>ADetInfo</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormTRA.pas">
+            <Form>FormTRA</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UInfoModalEditeur.pas">
+            <Form>InfoEditeurModal</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormSTA.pas">
+            <Form>FormSTA</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\Modeles\UAForm.pas">
+            <Form>AForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertAnalyseREG.pas">
+            <Form>ExpertAnalyseReg</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertFormTRA.pas">
+            <Form>ExpertFormTra</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertTEO.pas">
+            <Form>ExpertTEO</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrTEO.pas">
+            <Form>BrTEO</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetTEO.pas">
+            <Form>DetTEO</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrSTM.pas">
+            <Form>BrSTM</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetSTM.pas">
+            <Form>DetSTM</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertSTM.pas">
+            <Form>ExpertSTM</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormTUR.pas">
+            <Form>FormTUR</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormELE.pas">
+            <Form>FormELE</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UQueryEXPDlg.pas">
+            <Form>QueryEXPDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertANA.pas">
+            <Form>ExpertANA</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\ModuleSemoir\USaisieHist.pas">
+            <Form>SaisieHist</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetOIR.pas">
+            <Form>DetOIR</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UrecepOIR.pas">
+            <Form>RecepOir</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_recepforms\UsaisieObsForm.pas">
+            <Form>SaisieObsForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpTOBChoixDON.pas">
+            <Form>ExpTobChoixDON</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\ubrLOTS.pas">
+            <Form>brLOTS</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetLOTS.pas">
+            <Form>detLOTS</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertLOTS.pas">
+            <Form>ExpertLOTS</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UNomTraitement.pas">
+            <Form>NomTraitementDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrTPR.pas">
+            <Form>brTPR</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetTPR.pas">
+            <Form>detTPR</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_experts\UExpertTPR.pas">
+            <Form>ExpertTPR</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMadTOB.pas">
+            <Form>MADTOB</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UCreeEchantillons.pas">
+            <Form>CreeEchantillons</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\USupprTraitDlg.pas">
+            <Form>SupprTraitDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrENG.pas">
+            <Form>brENG</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetENG.pas">
+            <Form>detENG</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertENR.pas">
+            <Form>ExpertENR</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormPHOTOS.pas">
+            <Form>formPHOTOS</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrMAT.pas">
+            <Form>BrMAT</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetMAT.pas">
+            <Form>detMAT</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertMAT.pas">
+            <Form>ExpertMAT</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADLoginHector.pas">
+            <Form>MADLoginHector</Form>
+            <DesignClass>TMADLoginHector</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADTPR.pas">
+            <Form>MADTPR</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADENR.pas">
+            <Form>MADENR</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADTEO.pas">
+            <Form>MADTEO</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADREG.pas">
+            <Form>MadREG</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibHE\CtnPropTools.pas"/>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADADR.pas">
+            <Form>MADAdr</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADExp.pas">
+            <Form>MADExp</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADLoc.pas">
+            <Form>MADLoc</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\URecepPublication.pas">
+            <Form>RecepPublication</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertPublication.pas">
+            <Form>ExpertPublication</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrTOB_PUB.pas">
+            <Form>brTOB_PUB</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetTOB_PUB.pas">
+            <Form>detTOB_PUB</Form>
+        </DCCReference>
+        <DCCReference Include="..\7_RecepForms\UDescSpaceForm.pas">
+            <Form>DescSpaceDlg</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\Modeles\UMADLOGIN.pas">
+            <Form>MADLogin</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdlgGrapheXY.pas">
+            <Form>dlgGrapheXY</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdlgNouvelleRubrique.pas">
+            <Form>dlgNouvelleRubrique</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADPHO.pas">
+            <Form>MadPHO</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADDesh.pas">
+            <Form>MADDesh</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrDesh.pas">
+            <Form>brDesh</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UDetDesh.pas">
+            <Form>detDesh</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertDesherbage.pas">
+            <Form>ExpertDESH</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdlgExporteMeteo.pas">
+            <Form>dlgExporteMeteo</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetDeshTribu.pas">
+            <Form>DetDeshTribu</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrDeshTribu.pas">
+            <Form>brDeshTribu</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibHe\LibTools.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHe\ctndbtools.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHE\CtnSysTools.pas"/>
+        <DCCReference Include="..\..\referentiel\libhector\ObjetsBlocDefEssai.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHector\Constantes.pas"/>
+        <DCCReference Include="..\2_BrowseForms\uBrNouveautes.pas">
+            <Form>brNEW</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\UdetNouveautes.pas">
+            <Form>detNEW</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\uMADNouveautes.pas">
+            <Form>MadNouveautes</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibCtn\CtnIrrigation_KcLib.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHector\ObjetsStatutLib.pas"/>
+        <DCCReference Include="..\validation\uMadValidation.pas">
+            <Form>MadValidation</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\libctn\CtnHecGeo50Lib.pas"/>
+        <DCCReference Include="..\6_infoforms\uFormGeo.pas">
+            <Form>formGEO</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrMel.pas">
+            <Form>brMel</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetMel.pas">
+            <Form>detMel</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\uExpertMelange.pas">
+            <Form>ExpertMelange</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UDlgCreePhoto.pas">
+            <Form>dlgCreePhoto</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrSyntheseREG.pas">
+            <Form>brSyntheseREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\udetSyntheseREG.pas">
+            <Form>detSyntheseREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\uExpertREGSYN.pas">
+            <Form>expertREGSYN</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormDocushare.pas">
+            <Form>formDocushare</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibCtn\CtnHecDocushareLib.pas"/>
+        <DCCReference Include="..\5_Experts\UExpertEtiquette.pas">
+            <Form>ExpertEtiquette</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\ubrDictionnaires.pas">
+            <Form>brDictionnaires</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\udetDictionnaires.pas">
+            <Form>detDictionnaires</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_persistents\fibmad\uMADDic.pas">
+            <Form>MADDic</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibStat\FittedModels.pas"/>
+        <DCCReference Include="..\4_dialogs\udlgStrucInter.pas">
+            <Form>dlgStrucInter</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\libhe\MeteoToolsClient.pas"/>
+        <DCCReference Include="..\3_detailforms\UdetPlanParcelle.pas">
+            <Form>detPlanParcelle</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\REFERENTIEL\MODELES\UAAssistant.pas">
+            <Form>Assistant</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UAssistantAnalyseReg.pas">
+            <Form>AssistantAnalyseREG</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UAssistantStat.pas">
+            <Form>AssistantStat</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\uMADGis.pas">
+            <Form>MADGis</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\LabelStyleFrame.pas">
+            <Form>FrameLabelStyles</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\BrushStylesFrame.pas">
+            <Form>FrameGraphicStyles</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\PointStylesFrame.pas">
+            <Form>FramePointStyles</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\GraphicStylesOnly.pas">
+            <Form>GraphicStylesOnlyForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\PointTypeOnly.pas">
+            <Form>PointTypeOnlyForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\SVO Delphi\Source\LineStylesOnly.pas">
+            <Form>LineStylesOnlyForm</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\udglShapeInfo.pas">
+            <Form>dlgShapeInfo</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\udlgGridUnit.pas">
+            <Form>formGrid</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\Modeles\uFrameChampSup.pas">
+            <Form>frameChampSup</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\udlgCtnObjectAttributes.pas">
+            <Form>dlgCtnObjectAttributes</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\Modeles\uFramSig.pas">
+            <Form>frameSig</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_dialogs\udlgFilterForm.pas">
+            <Form>FormFilter</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\libhector\ObjetsStat1Lib.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibCtn\CtnHecFiltreLib.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHector\ObjetsCalculDonnees.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHector\ObjetsDescriptionCalculDonnees.pas"/>
+        <DCCReference Include="..\..\Referentiel\LibHector\ObjetsEssaiLib.pas"/>
+        <DCCReference Include="..\6_InfoForms\UFormSuiviIPM.pas">
+            <Form>FormSuiviIPM</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibHector\uListeScriptR.pas">
+            <Form>DMScriptR</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\udlgBiplot.pas">
+            <Form>dlgBiplot</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\udlgAMMI.pas">
+            <Form>dlgAMMI</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_detailforms\uDetRapEssai.pas">
+            <Form>detRapEssai</Form>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\ufrmDrawEngine.pas">
+            <Form>frmDrawEngine</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\ufrmDrawEnginePropEdit.pas">
+            <Form>frmDrawEnginePropEdit</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibCtn\CtnHec_INFO_PHOTOLib.pas"/>
+        <DCCReference Include="..\ITBPhotos\UMADPhotos.pas">
+            <Form>MADPhotos</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\ITBPhotos\UPhotoTree.pas"/>
+        <DCCReference Include="..\5_Experts\UExpertTOC.pas">
+            <Form>ExpertTOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\Modeles\uFrrameGoogleMap.pas">
+            <Form>frameGoogleMap</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\itbphotos\uDetPhotos.pas">
+            <Form>detPhotos</Form>
+        </DCCReference>
+        <DCCReference Include="..\ITBPhotos\UChoixImageAlbum.pas">
+            <Form>ChoixImageAlbum</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertImagePho.pas">
+            <Form>ExpertImagePho</Form>
+        </DCCReference>
+        <DCCReference Include="..\ITBPhotos\UMapPhoto.pas">
+            <Form>MAPPhoto</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdlgComboChoixBase.pas">
+            <Form>dlgComboChoixBase</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_infoforms\uformFileView.pas">
+            <Form>formFileView</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormRecolte.pas">
+            <Form>formRecolte</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\Referentiel\LibCtn\CtnHecRecolteLib.pas"/>
+        <DCCReference Include="..\6_InfoForms\uFormGrille.pas">
+            <Form>formGrille</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UBrParcelles.pas">
+            <Form>BrPAR</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormTraitementSimple.pas">
+            <Form>FormTraitementSimple</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\uExpertDictionnaire.pas">
+            <Form>ExpertDictionnaire</Form>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertDIC.pas">
+            <Form>ExpertDIC</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetProprietes.pas">
+            <Form>detProprietes</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrProprietes.pas">
+            <Form>brProprietes</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_persistents\fibmad\UMADUtilisateur.pas">
+            <Form>MadUtilisateur</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\UMADFILTRE.pas">
+            <Form>MADFiltre</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertDeplacementLOC.pas">
+            <Form>ExpertDeplacementLOC</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\Modeles\QRform.pas">
+            <Form>QRform</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrCommunes.pas">
+            <Form>brCommunes</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetCommunes.pas">
+            <Form>detCommunes</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\uMadCommunes.pas">
+            <Form>madCommunes</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertCommune.pas">
+            <Form>ExpertCommune</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_persistents\fibmad\UMADOutils.pas">
+            <Form>MadOutils</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\Modeles\UFrameFileView.pas">
+            <Form>frameFileView</Form>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\uBrDept_references.pas">
+            <Form>brDept_references</Form>
+        </DCCReference>
+        <DCCReference Include="..\3_DetailForms\uDetDept_references.pas">
+            <Form>detDept_references</Form>
+        </DCCReference>
+        <DCCReference Include="..\1_Persistents\FIBMad\uMadDepartements.pas">
+            <Form>MadDepartements</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\6_infoforms\UFormMET.pas">
+            <Form>FormMET</Form>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormDEGAT.pas">
+            <Form>FormDEGAT</Form>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\LibHE\CtnFireDacDB.pas"/>
+        <DCCReference Include="..\..\referentiel\Modeles\UFrameRapport.pas">
+            <Form>FrameRapport</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UfrmFormSTA.pas">
+            <Form>frmStadesBetterave</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TFrame</DesignClass>
+        </DCCReference>
+        <DCCReference Include="..\..\referentiel\LibHECtn\HeCtnJSON.pas"/>
+        <DCCReference Include="..\4_Dialogs\UDlgTEO.pas">
+            <Form>dlgTEO</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="..\6_InfoForms\UFormOUT.pas">
+            <Form>formOutils</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="..\5_Experts\UExpertImportExportParcellaireGPS.pas">
+            <Form>ExpertImportExportParGPS</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="..\4_Dialogs\UdlgImportNASA.pas">
+            <Form>dlgImportNASA</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="..\3_detailforms\UdetUTI.pas">
+            <Form>DetUTI</Form>
+        </DCCReference>
+        <DCCReference Include="..\2_BrowseForms\UbrUTI.pas">
+            <Form>brUTI</Form>
+        </DCCReference>
+        <None Include="ModelSupport_Hector\default.txaPackage"/>
+        <None Include="ModelSupport_Hector\default.txvpck"/>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <Import Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')" Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj"/>
+    <Import Condition="Exists('$(MSBuildProjectName).deployproj')" Project="$(MSBuildProjectName).deployproj"/>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+</Project>

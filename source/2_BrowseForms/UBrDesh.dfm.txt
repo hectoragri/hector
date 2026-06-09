@@ -1,0 +1,54 @@
+inherited brDesh: TbrDesh
+  Left = 544
+  Top = 164
+  Caption = 'Base desherbage'
+  PixelsPerInch = 96
+  TextHeight = 13
+  inherited PageControl1: TPageControlEx
+    inherited TabSheet1: TTabSheet
+      inherited Bord: TPanel
+        inherited Commandes: TToolBar
+          inherited Moins: TToolButton
+            OnClick = MoinsClick
+          end
+        end
+      end
+      inherited BrGrid: TDBControlGrid
+        Columns = <
+          item
+            Expanded = False
+            FieldName = 'Tribu'
+            Title.Caption = 'Tribu adventice'
+            Width = 200
+            Visible = True
+          end
+          item
+            Expanded = False
+            FieldName = 'NiveauTraitement'
+            Visible = True
+          end
+          item
+            Expanded = False
+            FieldName = 'CODEREGION'
+            Title.Caption = 'Code région'
+            Visible = True
+          end>
+      end
+    end
+  end
+  inherited IniManager: TIniManager
+    NomSection = 'brdesh'
+    Panels = <
+      item
+        Control = BrGrid
+        SavePosition = False
+        SaveColumns = True
+        AutoReadOnly = False
+        AutoEnabled = False
+        AutoColor = True
+        AutoVisible = False
+        NegativeState = False
+        ActiveHistoryList = True
+      end>
+  end
+end

@@ -1,0 +1,976 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2003-11-02 11:27\n"
+"PO-Revision-Date: 2003-11-02 11:28+0100\n"
+"Last-Translator: ITB <itb@itbfr.org>\n"
+"Language-Team: he <>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. MessageErreur (LoadResString(@ids_10185));
+#. Programmer's name for it: sNon_Utilisateur
+#: UMessagesDialogs.pas:6
+msgid " %s : Vous n'êtes pas un utilisateur autorisé !"
+msgstr ""
+
+#. PopUp fenêtres
+#. Programmer's name for it: SVoirTexte
+#: UMessagesDialogs.pas:8
+msgid " Retour à la base Protocoles : Les changements dans les Implantations vont être enregistrés."
+msgstr ""
+
+#. fiche ancêtre ADetSimple
+#. Programmer's name for it: SBoutonNO
+#: UMessagesDialogs.pas:9
+msgid " Annuler toutes les modifications?"
+msgstr ""
+
+#. Programmer's name for it: SPermuteBtn
+#: UMessagesDialogs.pas:10
+msgid " ATTENTION : Opération impliquant un REMPLACEMENT IRREVERSIBLE du plan actuel. Effectuer?"
+msgstr ""
+
+#. Programmer's name for it: SEffacerImplantation
+#: UMessagesDialogs.pas:11
+msgid "Supprimer l'implantation pointée dans la liste?"
+msgstr ""
+
+#. Programmer's name for it: SPerteNiveaux
+#: UMessagesDialogs.pas:12
+msgid "ATTENTION : Destruction possible de niveaux! Continuer?"
+msgstr ""
+
+#. Programmer's name for it: SPerteDonnees
+#: UMessagesDialogs.pas:13
+msgid "ATTENTION : Destruction possible de données! Continuer?"
+msgstr ""
+
+#. Programmer's name for it: SIPRestVIDE
+#: UMessagesDialogs.pas:14
+msgid "Pas d'implantation prévue pour l'instant."
+msgstr ""
+
+#. Programmer's name for it: SNiveauxPasPrets
+#: UMessagesDialogs.pas:15
+msgid "Impossible : Définir d'abord des niveaux de facteur."
+msgstr ""
+
+#. Programmer's name for it: SReadOnlyfactInter
+#: UMessagesDialogs.pas:16
+msgid "Impossible : Ceci est un facteur d'intéraction, il ne peut être modifié directement."
+msgstr ""
+
+#. Programmer's name for it: SLocPasPret
+#: UMessagesDialogs.pas:17
+msgid "Le champ \"Localisation souhaitée\" doit être renseigné."
+msgstr ""
+
+#. Programmer's name for it: SDispCorrect
+#: UMessagesDialogs.pas:18
+msgid "OK : Après vérification, ce DISPOSITIF est CORRECT"
+msgstr ""
+
+#. Programmer's name for it: SDispPasCorrect
+#: UMessagesDialogs.pas:19
+msgid "ATTENTION : Après vérification, ce DISPOSITIF est INCORRECT"
+msgstr ""
+
+#. Programmer's name for it: SSuppressrecord
+#: UMessagesDialogs.pas:20
+msgid "Supprimer l'enregistrement courant "
+msgstr ""
+
+#. Programmer's name for it: StooManyPages
+#: UMessagesDialogs.pas:21
+msgid "ATTENTION : Trop de pages ouvertes."
+msgstr ""
+
+#. Programmer's name for it: SCancel
+#: UMessagesDialogs.pas:22
+msgid "Tout annuler et abandonner?"
+msgstr ""
+
+#. Programmer's name for it: SPasDeDonnees
+#: UMessagesDialogs.pas:23
+msgid "Action impossible : Pas de données."
+msgstr ""
+
+#. Programmer's name for it: SOterrMesure
+#: UMessagesDialogs.pas:24
+msgid "Retirer la mesure sélectionnée dans la liste?"
+msgstr ""
+
+#. Programmer's name for it: SSaveChanges
+#: UMessagesDialogs.pas:25
+msgid "Voulez-Vous sauvegarder les changements?"
+msgstr ""
+
+#. Programmer's name for it: SChangeNameNiv
+#: UMessagesDialogs.pas:26
+msgid "Modifier des noms des niveaux "
+msgstr ""
+
+#. Programmer's name for it: SCodeTOBdejaPris
+#: UMessagesDialogs.pas:27
+msgid "Veuillez choisir un autre code car celui-ci référence déjà une variété."
+msgstr ""
+
+#. Programmer's name for it: SNomTOBExisteDeja
+#: UMessagesDialogs.pas:28
+msgid "Erreur possible : Le NOM de votre variété existe déjà dans HECTOR. Affecter quand même? "
+msgstr ""
+
+#. Programmer's name for it: SBadChoiceExpertBIB
+#: UMessagesDialogs.pas:29
+msgid " est une fiche seule : Pas de dispositif. Copie impossible."
+msgstr ""
+
+#. Programmer's name for it: SMustUseProtocole
+#: UMessagesDialogs.pas:30
+msgid "Choix interdit : Le code %s est réservé aux essais COPIES DU PROTOCOLE : %s Retour au choix des Options?"
+msgstr ""
+
+#. Programmer's name for it: SFollowAction
+#: UMessagesDialogs.pas:31
+msgid " Continuer quand même?"
+msgstr ""
+
+#. Programmer's name for it: SGenereFicheSeule
+#: UMessagesDialogs.pas:32
+msgid "Le DISPOSITIF du protocole choisi n'est pas défini. Seule la fiche du nouvel essai est générée."
+msgstr ""
+
+#. Programmer's name for it: SDetruireEssaiexistant
+#: UMessagesDialogs.pas:33
+msgid " Continuer et détruire le dispositif existant?"
+msgstr ""
+
+#. Caption des InfoForms
+#. Programmer's name for it: SDescriptionMes
+#: UMessagesDialogs.pas:36
+msgid "Description des mesures"
+msgstr ""
+
+#. Programmer's name for it: SdescriptionObj
+#: UMessagesDialogs.pas:37
+msgid "Description des objets"
+msgstr ""
+
+#. Programmer's name for it: SObsgenerales
+#: UMessagesDialogs.pas:38
+msgid "Observations générales"
+msgstr ""
+
+#. Programmer's name for it: SInfosRecolte
+#: UMessagesDialogs.pas:39
+msgid "Informations récolte"
+msgstr ""
+
+#. Programmer's name for it: SAucuneInfo
+#: UMessagesDialogs.pas:40
+msgid "Pas d'information sélectionnée"
+msgstr ""
+
+#. Programmer's name for it: SValidez
+#: UMessagesDialogs.pas:41
+msgid "Valider d'abord les changements"
+msgstr ""
+
+#. caption du Modaleditor
+#. Programmer's name for it: SRedacToc
+#: UMessagesDialogs.pas:44
+msgid " Rédaction protocole "
+msgstr ""
+
+#. Programmer's name for it: SRedacTOB
+#: UMessagesDialogs.pas:45
+msgid " Commentaires sur la variété : "
+msgstr ""
+
+#. Labels RecepDON et annexes
+#. Programmer's name for it: SNoData
+#: UMessagesDialogs.pas:48
+msgid "AUCUNE DONNEE ACTUELLEMENT"
+msgstr ""
+
+#. Programmer's name for it: Scumul
+#: UMessagesDialogs.pas:49
+msgid " Cumul des parcelles ESSAI : "
+msgstr ""
+
+#. Programmer's name for it: SCumulDlg
+#: UMessagesDialogs.pas:50
+msgid "Calcul de la somme des parcelles"
+msgstr ""
+
+#. Programmer's name for it: SCumulMoyDLG
+#: UMessagesDialogs.pas:51
+msgid "Calcul de la moyenne des parcelles"
+msgstr ""
+
+#. Programmer's name for it: SunitSaisie
+#: UMessagesDialogs.pas:52
+msgid "Unité saisie : "
+msgstr ""
+
+#. labels DetTOC
+#. Programmer's name for it: SidentImpl
+#: UMessagesDialogs.pas:54
+msgid "Identification Implantation"
+msgstr ""
+
+#. Programmer's name for it: SImplantation
+#: UMessagesDialogs.pas:55
+msgid " Implantation "
+msgstr ""
+
+#. Programmer's name for it: SInvalidParcelle
+#: UMessagesDialogs.pas:56
+msgid " Parcelle invalidée non prise en compte"
+msgstr ""
+
+#. Programmer's name for it: STOCIndefine
+#: UMessagesDialogs.pas:57
+msgid " Protocole : NON DEFINI "
+msgstr ""
+
+#. Programmer's name for it: STOCDefine
+#: UMessagesDialogs.pas:58
+msgid " Protocole : DEFINI "
+msgstr ""
+
+#. Programmer's name for it: SDispIndefine
+#: UMessagesDialogs.pas:59
+msgid "  Dispositif : NON DEFINI"
+msgstr ""
+
+#. Programmer's name for it: STypeDispIndefine
+#: UMessagesDialogs.pas:60
+msgid "  Type dispositif : NON DEFINI"
+msgstr ""
+
+#. Programmer's name for it: SDispDefine
+#: UMessagesDialogs.pas:61
+msgid "  Dispositif : DEFINI"
+msgstr ""
+
+#. Programmer's name for it: SDispVoirprotocole
+#: UMessagesDialogs.pas:62
+msgid " Dispositif : Voir Protocole "
+msgstr ""
+
+#. label fen modale  annexe
+#. Programmer's name for it: SModifNiv
+#: UMessagesDialogs.pas:63
+msgid " Modifier Niveau : Nom Variété "
+msgstr ""
+
+#. Programmer's name for it: SCopieTOCImpossible
+#: UMessagesDialogs.pas:64
+msgid " Copie à partir du protocole Impossible : Pas de dispositif."
+msgstr ""
+
+#. Objets appartenant à DetTOC
+#. Programmer's name for it: SDefNameFact1
+#: UMessagesDialogs.pas:67
+msgid "FACTEUR_1"
+msgstr ""
+
+#. Programmer's name for it: SDefNameFact2
+#: UMessagesDialogs.pas:68
+msgid "FACTEUR_2"
+msgstr ""
+
+#. Programmer's name for it: SDefNameFac
+#: UMessagesDialogs.pas:69
+msgid "FACTEUR_"
+msgstr ""
+
+#. RecepDON
+#. Programmer's name for it: SDefinirDonnees
+#: UMessagesDialogs.pas:72
+msgid " Action impossible : Vous n'avez défini aucune donnée."
+msgstr ""
+
+#. Programmer's name for it: SSelectionnerDonnees
+#: UMessagesDialogs.pas:73
+msgid " Action impossible : Vous n'avez choisi aucune donnée."
+msgstr ""
+
+#. ExpertBIB
+#. Programmer's name for it: SCreeDisManu
+#: UMessagesDialogs.pas:75
+msgid "Paramètres généraux du dispositif : Entrée Manuelle."
+msgstr ""
+
+#. Programmer's name for it: SCreeDisDepuisAutreEssai
+#: UMessagesDialogs.pas:76
+msgid "Copie du dispositif complet : Choix de l'essai-source."
+msgstr ""
+
+#. Programmer's name for it: SFicheExisteDeja
+#: UMessagesDialogs.pas:77
+msgid "Remarque : Une fiche d'essai codée : %s existe déjà. Choisir un autre code ?"
+msgstr ""
+
+#. Programmer's name for it: SProtocoleSansCAR
+#: UMessagesDialogs.pas:78
+msgid "Remarque : Le protocole choisi : %s n'a pas de dispositif."
+msgstr ""
+
+#. BrBIB
+#. Programmer's name for it: SCloture
+#: UMessagesDialogs.pas:80
+msgid "ATTENTION! Clôture définitive de : %s  . %s Cette opération peut être longue et ne pourra %s être annulée que par un administrateur. %s Continuer ?"
+msgstr ""
+
+#. Programmer's name for it: SDecloture
+#: UMessagesDialogs.pas:81
+msgid "ATTENTION! Réversion de la clôture en principe définitive de : %s. %S Cette opération peut être longue. Continuer ?"
+msgstr ""
+
+#. Programmer's name for it: SErreurCloture
+#: UMessagesDialogs.pas:82
+msgid "ATTENTION! Impossible de clôturer l'essai : %s."
+msgstr ""
+
+#. Programmer's name for it: SRefusDecloture
+#: UMessagesDialogs.pas:83
+msgid "ATTENTION! Réversion de la clôture de : %s impossible .%S Cette opération n'est possible que pour un administrateur."
+msgstr ""
+
+#. Programmer's name for it: SSupprimerFicheEssai
+#: UMessagesDialogs.pas:84
+msgid " Le DISPOSITIF de %s est effacé. Détruire aussi sa FICHE dans la base ?"
+msgstr ""
+
+#. Programmer's name for it: SSuppressDispEssai
+#: UMessagesDialogs.pas:85
+msgid " Détruire le dispositif de : %s ?"
+msgstr ""
+
+#. Programmer's name for it: SSuppressFicheSeule
+#: UMessagesDialogs.pas:86
+msgid "Détruire la FICHE de : %s ?"
+msgstr ""
+
+#. Programmer's name for it: SEssaiIntrouvable
+#: UMessagesDialogs.pas:87
+msgid "Pas d'essai comportant \" %s \" dans la base de données."
+msgstr ""
+
+#. Programmer's name for it: SEssaiCloture
+#: UMessagesDialogs.pas:88
+msgid "Cet Essai est Clôturé : Toutes modifications désormais interdites."
+msgstr ""
+
+#. BrEXP
+#. Programmer's name for it: SExistenceEssais
+#: UMessagesDialogs.pas:90
+msgid "ATTENTION! Il y a ESSAIS référencés chez cet expérimentateur. Action refusée."
+msgstr ""
+
+#. BrTOC
+#. Programmer's name for it: SEssaisReference
+#: UMessagesDialogs.pas:92
+msgid "ATTENTION! Il y a des ESSAIS référencés avec ce protocole. Action refusée."
+msgstr ""
+
+#. ExpertTOC
+#. Programmer's name for it: STOCExisteDeja
+#: UMessagesDialogs.pas:94
+msgid "ATTENTION! : Un protocole : %s existe déjà. Veuillez choisir un autre code."
+msgstr ""
+
+#. DetREG
+#. Programmer's name for it: SEnleverItem
+#: UMessagesDialogs.pas:96
+msgid " Supprimer l'essai %s du regroupement?"
+msgstr ""
+
+#. Programmer's name for it: SAjoutrefuse
+#: UMessagesDialogs.pas:97
+msgid "Ajout impossible : %s est un essai déjà inclus dans ce regroupement."
+msgstr ""
+
+#. ExpertREG
+#. Programmer's name for it: Spasdessai
+#: UMessagesDialogs.pas:99
+msgid "Aucun Essai avec le protocole :%s pour l'année :%s dans la base..."
+msgstr ""
+
+#. Partie METEO
+#. Programmer's name for it: SCannotQuery
+#: UMessagesDialogs.pas:101
+msgid "Requête impossible : Remseignez les champs \"Année\", \"Mois\" et \"Station\""
+msgstr ""
+
+#. RecepDON
+#. Programmer's name for it: SH_BasculeOri
+#: UMessagesDialogs.pas:105
+msgid "Basculer l'orientation de la grille de %s vert %s"
+msgstr ""
+
+#. Programmer's name for it: SH_GD
+#: UMessagesDialogs.pas:106
+msgid "Gauhe à droite"
+msgstr ""
+
+#. Programmer's name for it: SH_BT
+#: UMessagesDialogs.pas:107
+msgid "Haut en bas"
+msgstr ""
+
+#. Programmer's name for it: ids_Title
+#: UMessagesDialogs.pas:109
+msgid "Hector Windows"
+msgstr ""
+
+#. Programmer's name for it: ids_Delegation
+#: UMessagesDialogs.pas:110
+msgid "Délégation "
+msgstr ""
+
+#. Programmer's name for it: ids_LowMemory
+#: UMessagesDialogs.pas:112
+msgid "Mémoire insuffisante pour le moment !"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrCalc
+#: UMessagesDialogs.pas:113
+msgid "Erreur de calcul dans "
+msgstr ""
+
+#. Programmer's name for it: ids_ErrTropDonManq
+#: UMessagesDialogs.pas:114
+msgid "Trop de données manquantes dans "
+msgstr ""
+
+#. Programmer's name for it: ids_ErrCalcDonManq
+#: UMessagesDialogs.pas:115
+msgid "Calcul de données manquantes impossible dans "
+msgstr ""
+
+#. Programmer's name for it: ids_ErrCalcVar
+#: UMessagesDialogs.pas:116
+msgid "Erreur de calcul de variance dans "
+msgstr ""
+
+#. Programmer's name for it: ids_ITB
+#: UMessagesDialogs.pas:117
+msgid "Institut technique de la betterave "
+msgstr ""
+
+#. Programmer's name for it: ids_NombreRepetition
+#: UMessagesDialogs.pas:118
+msgid "Il n'y a pas assez de répétition à dépouiller"
+msgstr ""
+
+#. Programmer's name for it: ids_NombreNiveau
+#: UMessagesDialogs.pas:119
+msgid "Il n'y a pas assez de niveau de facteur à dépouiller"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrTropDeDonnees
+#: UMessagesDialogs.pas:120
+msgid "Trop de données créées !"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrCalcVariance
+#: UMessagesDialogs.pas:121
+msgid "Impossible de calculer la variance résiduelle !"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrAjoutDonnee
+#: UMessagesDialogs.pas:122
+msgid "Impossible d'ajouter une donnée à la liste !"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrCorresRegroup
+#: UMessagesDialogs.pas:123
+msgid "La correspondance de regroupement des niveaux n'est pas valide. Vérifier les niveaux de facteurs."
+msgstr ""
+
+#. Programmer's name for it: ids_ChargeDonnees
+#: UMessagesDialogs.pas:124
+msgid "Chargement des données"
+msgstr ""
+
+#. Programmer's name for it: ids_CorrigeDonnees
+#: UMessagesDialogs.pas:125
+msgid "Corrections des données"
+msgstr ""
+
+#. Programmer's name for it: ids_TransformeDonnees
+#: UMessagesDialogs.pas:126
+msgid "Transformation des données"
+msgstr ""
+
+#. Programmer's name for it: ids_CalcDonManq
+#: UMessagesDialogs.pas:127
+msgid "Recherche et estimation des données manquantes"
+msgstr ""
+
+#. Programmer's name for it: ids_CalcAnova
+#: UMessagesDialogs.pas:128
+msgid "Analyse de variance et calcul des moyennes"
+msgstr ""
+
+#. Programmer's name for it: ids_CalcPuissance
+#: UMessagesDialogs.pas:129
+msgid "Calcul de la puissance des facteurs"
+msgstr ""
+
+#. Programmer's name for it: ids_EditionResultat
+#: UMessagesDialogs.pas:130
+msgid "Edition des résultats"
+msgstr ""
+
+#. Programmer's name for it: ids_ErrChargeEssai
+#: UMessagesDialogs.pas:132
+msgid "Impossible de charger l'essai en cours !"
+msgstr ""
+
+#. Programmer's name for it: ids_ImportePhoto
+#: UMessagesDialogs.pas:134
+msgid "Vous n'avez pas créer de description !"
+msgstr ""
+
+#. Programmer's name for it: ids_ExportePhoto
+#: UMessagesDialogs.pas:135
+msgid "Il n'y a pas d'image à exporter !"
+msgstr ""
+
+#. Programmer's name for it: ids_SansCalcul
+#: UMessagesDialogs.pas:147
+msgid "Pas de calcul au chargement."
+msgstr ""
+
+#. Programmer's name for it: ids_SansCorrection
+#: UMessagesDialogs.pas:148
+msgid "Pas de calcul de correction"
+msgstr ""
+
+#. Programmer's name for it: ids_CorrectionSurface
+#: UMessagesDialogs.pas:149
+msgid "Calcul de correction tenant compte de la surface de la parcelle."
+msgstr ""
+
+#. Programmer's name for it: ids_CorrectionLongueur
+#: UMessagesDialogs.pas:150
+msgid "Calcul de correction tenant compte de la longueur de la parcelle et du nombre de rangs."
+msgstr ""
+
+#. Programmer's name for it: ids_CorrectionGraine
+#: UMessagesDialogs.pas:151
+msgid "Calcul de correction tenant compte du nombre thèorique de graines semées dans la parcelle."
+msgstr ""
+
+#. Programmer's name for it: ids_Ha
+#: UMessagesDialogs.pas:152
+msgid "Résultat exprimé par ha."
+msgstr ""
+
+#. Programmer's name for it: ids_Dam
+#: UMessagesDialogs.pas:153
+msgid "Résultat exprimé par dam."
+msgstr ""
+
+#. Programmer's name for it: ids_Pc
+#: UMessagesDialogs.pas:154
+msgid "Résultat exprimé en %."
+msgstr ""
+
+#. Programmer's name for it: ids_Formule
+#: UMessagesDialogs.pas:155
+msgid "-----      Formule de calcul      -----"
+msgstr ""
+
+#. Programmer's name for it: ids_10010
+#: UMessagesDialogs.pas:156
+msgid "((Var1 * Coefficient Calcul) - (Var2 - Var3)) * (Var4 / 100)"
+msgstr ""
+
+#. Programmer's name for it: ids_10011
+#: UMessagesDialogs.pas:157
+msgid "(Var1 * Coefficient Calcul) * (Var2 / 100)"
+msgstr ""
+
+#. Programmer's name for it: ids_10012
+#: UMessagesDialogs.pas:158
+msgid "((Var1 * Coefficient Calcul) - (Var2 - Var3)) * (RichessPaiement (Var4))"
+msgstr ""
+
+#. Programmer's name for it: ids_10013
+#: UMessagesDialogs.pas:159
+msgid "(Var1 * Coefficient Calcul) * (RichessePaiement (Var2))"
+msgstr ""
+
+#. Programmer's name for it: ids_10014
+#: UMessagesDialogs.pas:160
+msgid "Var1 - Var2 + Var3"
+msgstr ""
+
+#. Programmer's name for it: ids_10015
+#. Programmer's name for it: ids_10036
+#: UMessagesDialogs.pas:161
+#: UMessagesDialogs.pas:182
+msgid "Var1 - Var2"
+msgstr ""
+
+#. Programmer's name for it: ids_10016
+#: UMessagesDialogs.pas:162
+msgid "(100 * (Var1 - Var2)) / (Var2 + Var3)"
+msgstr ""
+
+#. Programmer's name for it: ids_10017
+#: UMessagesDialogs.pas:163
+msgid "(100 * (Var1 - Var2)) / Var3"
+msgstr ""
+
+#. Programmer's name for it: ids_10018
+#: UMessagesDialogs.pas:164
+msgid "(100 * (Var1 - Var2)) / Var2"
+msgstr ""
+
+#. Programmer's name for it: ids_10019
+#: UMessagesDialogs.pas:165
+msgid "100 * (Var3 - Var1 + Var2) / (2 * Var3)"
+msgstr ""
+
+#. Programmer's name for it: ids_10020
+#. Programmer's name for it: ids_10021
+#: UMessagesDialogs.pas:166
+#: UMessagesDialogs.pas:167
+msgid "(Var1 - (Var2 - Var3)) * Coefficient Calcul"
+msgstr ""
+
+#. Programmer's name for it: ids_10022
+#: UMessagesDialogs.pas:168
+msgid "Var1 * Coeficient Calcul"
+msgstr ""
+
+#. Programmer's name for it: ids_10023
+#: UMessagesDialogs.pas:169
+msgid "Var1 * (Var2 / 100) * (Var3 / 100)"
+msgstr ""
+
+#. Programmer's name for it: ids_10024
+#: UMessagesDialogs.pas:170
+msgid "Var1 * (Var2 / 100) * Var3 * Var4"
+msgstr ""
+
+#. Programmer's name for it: ids_10025
+#: UMessagesDialogs.pas:171
+msgid "Var2 - Var3"
+msgstr ""
+
+#. Programmer's name for it: ids_10026
+#: UMessagesDialogs.pas:172
+msgid "(Var2 - Var3) / Var1"
+msgstr ""
+
+#. Programmer's name for it: ids_10027
+#: UMessagesDialogs.pas:173
+msgid "100 * (0.14*(Var2+Var3) + 0.25*Var4 + 3.3*Var5 + 0.30)/Var1"
+msgstr ""
+
+#. Programmer's name for it: ids_10028
+#: UMessagesDialogs.pas:174
+msgid "SmSurPol (Var1,Var2,Var3,Var4,Var5)"
+msgstr ""
+
+#. Programmer's name for it: ids_10029
+#: UMessagesDialogs.pas:175
+msgid "100 * (0.14*(Var2+Var3) + 0.25*Var4 + 0.50)/Var1"
+msgstr ""
+
+#. Programmer's name for it: ids_10030
+#: UMessagesDialogs.pas:176
+msgid "SmSurPol (Var1,Var2,Var3,Var4)"
+msgstr ""
+
+#. Programmer's name for it: ids_10031
+#: UMessagesDialogs.pas:177
+msgid "Var1"
+msgstr ""
+
+#. Programmer's name for it: ids_10032
+#: UMessagesDialogs.pas:178
+msgid "(100 * Var1) / Var2"
+msgstr ""
+
+#. Programmer's name for it: ids_10033
+#: UMessagesDialogs.pas:179
+msgid "(Var1 - (Var2 + Var3)) / (Var2 + Var3)"
+msgstr ""
+
+#. Programmer's name for it: ids_10034
+#: UMessagesDialogs.pas:180
+msgid "(Var1 - Var2) / Var2"
+msgstr ""
+
+#. Programmer's name for it: ids_10035
+#: UMessagesDialogs.pas:181
+msgid "Var1 - (Var2 + Var3)"
+msgstr ""
+
+#. Programmer's name for it: ids_10037
+#: UMessagesDialogs.pas:183
+msgid "Var1 * (10000 / Surface parcelle)"
+msgstr ""
+
+#. Programmer's name for it: ids_10038
+#: UMessagesDialogs.pas:184
+msgid "Si la surface de comptage des montées est diffèrente de celle de la population"
+msgstr ""
+
+#. Programmer's name for it: ids_10039
+#: UMessagesDialogs.pas:185
+msgid "la population est ramenée à la surface de comptage des montées."
+msgstr ""
+
+#. Programmer's name for it: ids_10048
+#: UMessagesDialogs.pas:187
+msgid "Pas de facteurs décrits !"
+msgstr ""
+
+#. Programmer's name for it: ids_10049
+#: UMessagesDialogs.pas:188
+msgid "Essai bloc : nombre de facteurs <> 1 !"
+msgstr ""
+
+#. Programmer's name for it: ids_10050
+#: UMessagesDialogs.pas:189
+msgid "Pas de niveau de facteur !"
+msgstr ""
+
+#. Programmer's name for it: ids_10085
+#: UMessagesDialogs.pas:190
+msgid "Pas de répétions utiles !"
+msgstr ""
+
+#. Programmer's name for it: ids_10051
+#: UMessagesDialogs.pas:191
+msgid "Essai bloc : erreur de disposition des niveaux %s dans la répétition %s"
+msgstr ""
+
+#. Programmer's name for it: ids_10052
+#: UMessagesDialogs.pas:192
+msgid "Carré latin : nombre de facteurs incompatible !"
+msgstr ""
+
+#. Programmer's name for it: ids_10053
+#: UMessagesDialogs.pas:193
+msgid "Carré latin : nombre de lignes <> nombre de colonnes !"
+msgstr ""
+
+#. Programmer's name for it: ids_10054
+#: UMessagesDialogs.pas:194
+msgid "Carré latin : nombre de répétitions <> nombre de niveaux !"
+msgstr ""
+
+#. Programmer's name for it: ids_10055
+#: UMessagesDialogs.pas:195
+msgid "Les répétitions doivent être horizontales !"
+msgstr ""
+
+#. Programmer's name for it: ids_10056
+#: UMessagesDialogs.pas:196
+msgid "Carré latin : erreur de disposition des niveaux dans la ligne"
+msgstr ""
+
+#. Programmer's name for it: ids_10057
+#: UMessagesDialogs.pas:197
+msgid "Carré latin : erreur de disposition des niveaux dans la colonne"
+msgstr ""
+
+#. Programmer's name for it: ids_10058
+#: UMessagesDialogs.pas:198
+msgid "Essai factoriel : un seul facteur décrit !"
+msgstr ""
+
+#. Programmer's name for it: ids_10059
+#. Programmer's name for it: ids_10062
+#: UMessagesDialogs.pas:199
+#: UMessagesDialogs.pas:202
+msgid "Essai factoriel : erreur de disposition des niveaux dans la répétition"
+msgstr ""
+
+#. Programmer's name for it: ids_10060
+#: UMessagesDialogs.pas:200
+msgid "Facteur interaction non valide !"
+msgstr ""
+
+#. Programmer's name for it: ids_10061
+#: UMessagesDialogs.pas:201
+msgid "Pas de niveau de facteur interaction !"
+msgstr ""
+
+#. Programmer's name for it: ids_10063
+#: UMessagesDialogs.pas:203
+msgid "Essai randomisation totale : nombre de facteurs <> 1 !"
+msgstr ""
+
+#. Programmer's name for it: ids_10064
+#: UMessagesDialogs.pas:204
+msgid "Essai randomisation totale : erreur de disposition des niveaux dans la répétition"
+msgstr ""
+
+#. Programmer's name for it: ids_10065
+#: UMessagesDialogs.pas:205
+msgid "Tirage de la disposition de l'essai"
+msgstr ""
+
+#. Programmer's name for it: ids_10066
+#: UMessagesDialogs.pas:206
+msgid "Attention le tirage détruit le dispositif existant !"
+msgstr ""
+
+#. Programmer's name for it: ids_10067
+#: UMessagesDialogs.pas:207
+msgid "Permuter le dispositif de l'essai"
+msgstr ""
+
+#. Programmer's name for it: ids_10068
+#: UMessagesDialogs.pas:208
+msgid "Attention la permutation détruit le dispositif existant !"
+msgstr ""
+
+#. Programmer's name for it: ids_10069
+#: UMessagesDialogs.pas:209
+msgid "Détruire le dispositif et les données de l'essai"
+msgstr ""
+
+#. Programmer's name for it: ids_10070
+#: UMessagesDialogs.pas:210
+msgid "Initialisation de la base de données"
+msgstr ""
+
+#. Programmer's name for it: ids_10071
+#: UMessagesDialogs.pas:211
+msgid "Chargement paramètres de lancement..."
+msgstr ""
+
+#. Programmer's name for it: ids_10072
+#: UMessagesDialogs.pas:212
+msgid "Chargement description base de donnée..."
+msgstr ""
+
+#. Programmer's name for it: ids_10073
+#: UMessagesDialogs.pas:213
+msgid "Impossible de lancer l'application !"
+msgstr ""
+
+#. Programmer's name for it: ids_10074
+#: UMessagesDialogs.pas:214
+msgid "Initialisation base de donnée échouée !"
+msgstr ""
+
+#. Programmer's name for it: ids_10075
+#: UMessagesDialogs.pas:215
+msgid "Identification utilisateur..."
+msgstr ""
+
+#. Programmer's name for it: ids_10076
+#: UMessagesDialogs.pas:216
+msgid "Initialisation terminée."
+msgstr ""
+
+#. Programmer's name for it: ids_10077
+#: UMessagesDialogs.pas:217
+msgid "Désolé, vous n'êtes pas un utilisateur enregistré !"
+msgstr ""
+
+#. Programmer's name for it: ids_10078
+#: UMessagesDialogs.pas:218
+msgid "Impossible d'utiliser l'application"
+msgstr ""
+
+#. Programmer's name for it: ids_10079
+#: UMessagesDialogs.pas:219
+msgid "Liste niveau différente essai"
+msgstr ""
+
+#. Programmer's name for it: ids_10080
+#: UMessagesDialogs.pas:220
+msgid "Liste Donnée différente essai"
+msgstr ""
+
+#. Programmer's name for it: ids_10081
+#: UMessagesDialogs.pas:221
+msgid "Liste code niveau  incomplète"
+msgstr ""
+
+#. Programmer's name for it: ids_10082
+#: UMessagesDialogs.pas:222
+msgid "Le dispositif n'est pas complètement décrit"
+msgstr ""
+
+#. Programmer's name for it: ids_10083
+#: UMessagesDialogs.pas:223
+msgid "Impossible d'analyser les données. "
+msgstr ""
+
+#. Programmer's name for it: ids_10084
+#: UMessagesDialogs.pas:224
+msgid "Le dispositif n'est pas complétement décrit."
+msgstr ""
+
+#. Programmer's name for it: ids_10185
+#: UMessagesDialogs.pas:226
+msgid "Paramètres essai source inexistants ! "
+msgstr ""
+
+#. Programmer's name for it: ids_10086
+#: UMessagesDialogs.pas:227
+msgid "Copie impossible : Paramètres essai source inexistants ! "
+msgstr ""
+
+#. Programmer's name for it: ids_10087
+#: UMessagesDialogs.pas:228
+msgid "Copie impossible : L'essai cible n'est pas décrit. Entrez d'abord ses paramètres !"
+msgstr ""
+
+#. Programmer's name for it: ids_10088
+#: UMessagesDialogs.pas:229
+msgid "Copie refusée : Nombre de facteurs incorrect ou différent d'un essai à l'autre !"
+msgstr ""
+
+#. Programmer's name for it: ids_10089
+#: UMessagesDialogs.pas:230
+msgid "Nombre de parcelles différent d'un essai à l'autre !"
+msgstr ""
+
+#. Programmer's name for it: ids_10090
+#: UMessagesDialogs.pas:231
+msgid "Nombre de répétitions différent d'un essai à l'autre !"
+msgstr ""
+
+#. Programmer's name for it: ids_10091
+#: UMessagesDialogs.pas:232
+msgid "Nombre de facteurs différent d'un essai à l'autre !"
+msgstr ""
+
+#. Programmer's name for it: ids_10092
+#: UMessagesDialogs.pas:233
+msgid "L'essai cible n'est pas décrit. Entrez d'abord les paramètres !"
+msgstr ""
+
+#. Programmer's name for it: ids_10093
+#: UMessagesDialogs.pas:234
+msgid "Nombre de niveaux de facteurs différent d'un essai à l'autre !"
+msgstr ""
+
+#. Programmer's name for it: ids_10094
+#: UMessagesDialogs.pas:236
+msgid "Impossible de générer un dispositif avec contraintes !"
+msgstr ""
+

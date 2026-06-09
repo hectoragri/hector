@@ -1,0 +1,517 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2003-11-02 11:30\n"
+"PO-Revision-Date: 2003-11-02 11:30+0100\n"
+"Last-Translator: ITB <itb@itbfr.org>\n"
+"Language-Team: he <>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. AbrForm..Caption
+#. AbrForm..IniManager..NomSection
+#: UABRFORM.dfm:5
+#: UABRFORM.dfm:213
+msgid "AbrForm"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Caption
+#: UABRFORM.dfm:24
+msgid "TabSheet1"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Caption
+#. ADlgForm..Bord..Caption
+#. ABrForm..Bord..Caption
+#. ABrForm..Bord..Caption
+#: UABRFORM.dfm:33
+#: UADLGFORM.dfm:27
+#: GenericForms/HECFORM.dfm:24
+#: GenericForms/UAncestor.dfm:24
+msgid "Bord"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Indic..Caption
+#: UABRFORM.dfm:72
+msgid " BASE"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Indic..Font.Name
+#. AbrForm..PageControl1..TabSheet1..BrGrid..Font.Name
+#. AbrForm..PageControl1..TabSheet1..BrGrid..TitleFont.Name
+#. ADetSimple..Font.Name
+#. ADetSimple..Bord..Indic..Font.Name
+#. ADetSimple..Bord..DBText1..Font.Name
+#. ADlgForm..Font.Name
+#. Aexpert..Font.Name
+#. Aexpert..Panel3..Wizard1..Font.Name
+#. AForm..Font.Name
+#. AinfoForm..Gr..TitleFont.Name
+#. AMain..Font.Name
+#. ABrForm..Font.Name
+#. ABrForm..Bord..Label1..Font.Name
+#. ABrForm..Font.Name
+#. ABrForm..Bord..Label1..Font.Name
+#: UABRFORM.dfm:77
+#: UABRFORM.dfm:188
+#: UABRFORM.dfm:197
+#: UADETFORM.dfm:11
+#: UADETFORM.dfm:65
+#: UADETFORM.dfm:81
+#: UADLGFORM.dfm:13
+#: UAEXPERT.dfm:12
+#: UAEXPERT.dfm:43
+#: UAForm.dfm:13
+#: UAInfoSimple.dfm:33
+#: UAMAIN.dfm:11
+#: GenericForms/HECFORM.dfm:11
+#: GenericForms/HECFORM.dfm:65
+#: GenericForms/UAncestor.dfm:11
+#: GenericForms/UAncestor.dfm:65
+msgid "MS Sans Serif"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Caption
+#. ADetSimple..Bord..Commandes..Caption
+#. ADlgForm..Bord..Commandes..Caption
+#: UABRFORM.dfm:93
+#: UADETFORM.dfm:95
+#: UADLGFORM.dfm:78
+msgid "Commandes"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Plus..Hint
+#: UABRFORM.dfm:105
+msgid "Ajouter un nouvel ?"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Plus..Caption
+#: UABRFORM.dfm:106
+msgid "Plus"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Moins..Hint
+#: UABRFORM.dfm:115
+msgid "Retirer un ?"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Moins..Caption
+#: UABRFORM.dfm:116
+msgid "Moins"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..BtnRefresh..Hint
+#: UABRFORM.dfm:124
+msgid "Rafraichir la base"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..BtnRefresh..Caption
+#: UABRFORM.dfm:125
+msgid "BtnRefresh"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Query..Hint
+#: UABRFORM.dfm:134
+msgid "Définir une Requête complexe"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Query..Caption
+#: UABRFORM.dfm:135
+msgid "DefinitRequete"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Find..Hint
+#: UABRFORM.dfm:144
+msgid "Chercher"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Find..Caption
+#: UABRFORM.dfm:145
+msgid "ChercheValeur"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..FindNext..Hint
+#: UABRFORM.dfm:154
+msgid "Chercher suivant"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..FindNext..Caption
+#: UABRFORM.dfm:155
+msgid "ChercheSuivant"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Print..Hint
+#: UABRFORM.dfm:165
+msgid "Imprimer un état de la base"
+msgstr ""
+
+#. AbrForm..PageControl1..TabSheet1..Bord..Commandes..Print..Caption
+#: UABRFORM.dfm:166
+msgid "Print"
+msgstr ""
+
+#. ADetSimple..Caption
+#: UADETFORM.dfm:6
+msgid "AdetSimple"
+msgstr ""
+
+#. ADetSimple..Bord..Indic..Caption
+#: UADETFORM.dfm:61
+msgid "Vide"
+msgstr ""
+
+#. ADetSimple..Bord..DBText1..DataField
+#: UADETFORM.dfm:77
+msgid "IdentObj"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..OK..Hint
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_ok..Caption
+#: UADETFORM.dfm:103
+#: UAEXPERT.dfm:238
+msgid "Valider"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..OK..Caption
+#. ADlgForm..Bord..Commandes..OK..Caption
+#: UADETFORM.dfm:104
+#: UADLGFORM.dfm:86
+msgid "OK"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..NO..Hint
+#: UADETFORM.dfm:114
+msgid "Annuler"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..Skriv..Hint
+#: UADETFORM.dfm:124
+msgid "Modifier"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..Skriv..Caption
+#: UADETFORM.dfm:125
+msgid "Skriv"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..VoirTexte..Caption
+#: UADETFORM.dfm:134
+msgid "VoirTexte"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..Toolbutton1..Hint
+#: UADETFORM.dfm:142
+msgid "Couper"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..Toolbutton1..Caption
+#: UADETFORM.dfm:143
+msgid "Toolbutton1"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..ToolButton2..Hint
+#: UADETFORM.dfm:152
+msgid "Copier"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..ToolButton2..Caption
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..ToolButton2..Caption
+#: UADETFORM.dfm:153
+#: UAEXPERT.dfm:294
+msgid "ToolButton2"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..ToolButton3..Hint
+#: UADETFORM.dfm:162
+msgid "Coller"
+msgstr ""
+
+#. ADetSimple..Bord..Commandes..ToolButton3..Caption
+#: UADETFORM.dfm:163
+msgid "ToolButton3"
+msgstr ""
+
+#. ADetSimple..IniManager..NomSection
+#: UADETFORM.dfm:172
+msgid "ADetSimple"
+msgstr ""
+
+#. ADetInfo..Caption
+#: UADETINFO.dfm:7
+msgid "ADetInfo"
+msgstr ""
+
+#. ADlgForm..Caption
+#: UADLGFORM.dfm:6
+msgid "Dialogue"
+msgstr ""
+
+#. ADlgForm..Bord..Indic..Caption
+#: UADLGFORM.dfm:65
+msgid "Indic"
+msgstr ""
+
+#. ADlgForm..Bord..Commandes..NO..Caption
+#: UADLGFORM.dfm:93
+msgid "NO"
+msgstr ""
+
+#. ADlgForm..IniDlg..NomSection
+#: UADLGFORM.dfm:944
+msgid "ADlgForm"
+msgstr ""
+
+#. Aexpert..Caption
+#. Aexpert..IniManager..NomSection
+#: UAEXPERT.dfm:5
+#: UAEXPERT.dfm:303
+msgid "Aexpert"
+msgstr ""
+
+#. Aexpert..Panel3..Caption
+#: UAEXPERT.dfm:29
+msgid "Panel3"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Caption
+#: UAEXPERT.dfm:73
+msgid "Panel1"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..PC..TabSheet1..Caption
+#: UAEXPERT.dfm:86
+msgid "Paramètres"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..Caption
+#: UAEXPERT.dfm:118
+msgid "ToolBar1"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_avbtyt..Hint
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_forrige..Hint
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_neste..Hint
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_ok..Hint
+#: UAEXPERT.dfm:127
+#: UAEXPERT.dfm:197
+#: UAEXPERT.dfm:217
+#: UAEXPERT.dfm:237
+msgid "Neste pakke"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_avbtyt..Caption
+#: UAEXPERT.dfm:128
+msgid "Abandon"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..ToolButton1..Caption
+#: UAEXPERT.dfm:189
+msgid "ToolButton1"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_forrige..Caption
+#: UAEXPERT.dfm:198
+msgid "Retour"
+msgstr ""
+
+#. Aexpert..Panel3..Panel1..Bas..ToolBar1..btn_neste..Caption
+#: UAEXPERT.dfm:218
+msgid "Suite"
+msgstr ""
+
+#. AForm..Caption
+#: UAForm.dfm:6
+msgid "AForm"
+msgstr ""
+
+#. AinfoForm..Caption
+#: UAInfoSimple.dfm:6
+msgid "AinfoForm"
+msgstr ""
+
+#. AMain..Caption
+#: UAMAIN.dfm:6
+msgid "MainForm"
+msgstr ""
+
+#. AMain..PC..BROWSE..Caption
+#: UAMAIN.dfm:29
+msgid "Hector"
+msgstr ""
+
+#. AMain..PC..BROWSE..RECEPTACLE..PanelGroupeBrTV..Caption
+#: UAMAIN.dfm:59
+msgid "PanelGroupeBrTV"
+msgstr ""
+
+#. AMain..Action......Text
+#. frmPrincipale..Action......Text
+#: UAMAIN.dfm:115
+#: Applications/frmMain.dfm:39
+msgid " CAPS "
+msgstr ""
+
+#. AMain..Action......Text
+#. frmPrincipale..Action......Text
+#: UAMAIN.dfm:122
+#: Applications/frmMain.dfm:47
+msgid " NUM "
+msgstr ""
+
+#. MADLogin..Param.._01_Appli
+#: UMADLOGIN.dfm:15
+msgid "HECTOR"
+msgstr ""
+
+#. MADLogin..Param..CtnMasterFields
+#: UMADLOGIN.dfm:22
+msgid "Utilisateur;Appli;"
+msgstr ""
+
+#. MADLogin..Param..AliasDatabase
+#: UMADLOGIN.dfm:23
+msgid "Hector_base"
+msgstr ""
+
+#. MADLogin..EventLog..AppName
+#: UMADLOGIN.dfm:28
+msgid "<DelphiApp>"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.Author
+#: UMADLOGIN.dfm:33
+msgid "Author"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.Email
+#: UMADLOGIN.dfm:34
+msgid "email"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.ClientFileName
+#: UMADLOGIN.dfm:35
+msgid "ClientSideName"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.Download
+#: UMADLOGIN.dfm:36
+msgid "Download"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.ProductName
+#: UMADLOGIN.dfm:37
+msgid "Product"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.Redirection
+#: UMADLOGIN.dfm:38
+msgid "Redirection"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.RunParameters
+#: UMADLOGIN.dfm:39
+msgid "RunParameters"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.Version
+#: UMADLOGIN.dfm:40
+msgid "Version"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.SQLVersion
+#: UMADLOGIN.dfm:41
+msgid "SQLVersion"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..TagInfo.SQLScript
+#: UMADLOGIN.dfm:42
+msgid "SQLScript"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..ProductInfo.URL
+#: UMADLOGIN.dfm:43
+msgid "http://www.itbfr.org/webupdate/webupdates.asp"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..ProductInfo.Version
+#: UMADLOGIN.dfm:44
+msgid "1.0"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..InfoCaption.OkButton
+#: UMADLOGIN.dfm:46
+msgid "&OK"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..InfoCaption.CancelButton
+#: UMADLOGIN.dfm:47
+msgid "&Annuler"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..InfoCaption.CheckForUpdate
+#: UMADLOGIN.dfm:48
+msgid "&Vérifie les prochaines mises à jours"
+msgstr ""
+
+#. MADLogin..mxWebUpdate..Version
+#: UMADLOGIN.dfm:50
+msgid "1.1"
+msgstr ""
+
+#. frmBr..Caption
+#: Applications/br.dfm:4
+msgid "frmBr"
+msgstr ""
+
+#. frmDet..Caption
+#: Applications/det.dfm:6
+msgid "frmDet"
+msgstr ""
+
+#. frmDet..IniManager..NomSection
+#: Applications/det.dfm:17
+msgid "detBilan"
+msgstr ""
+
+#. frmPrincipale..Caption
+#. frmPrincipale..IniManager..NomSection
+#: Applications/frmMain.dfm:2
+#: Applications/frmMain.dfm:82
+msgid "frmPrincipale"
+msgstr ""
+
+#. MAP..ChargerImage..Title
+#: Applications/UMap.dfm:6217
+msgid "Importer une image"
+msgstr ""
+
+#. MAP..ExporterImage..DefaultExt
+#: Applications/UMap.dfm:6222
+msgid "jpg"
+msgstr ""
+
+#. MAP..ExporterImage..Title
+#: Applications/UMap.dfm:6225
+msgid "Enregistrer une image sous"
+msgstr ""
+
+#. ABrForm..Caption
+#. ABrForm..Caption
+#: GenericForms/HECFORM.dfm:6
+#: GenericForms/UAncestor.dfm:6
+msgid "ABrForm"
+msgstr ""
+
+#. ABrForm..Bord..Label1..Caption
+#. ABrForm..Bord..Label1..Caption
+#: GenericForms/HECFORM.dfm:61
+#: GenericForms/UAncestor.dfm:61
+msgid " TITRE"
+msgstr ""
+

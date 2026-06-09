@@ -1,0 +1,1144 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Dialogs\n"
+"POT-Creation-Date: 2003-11-02 21:11\n"
+"PO-Revision-Date: 2003-11-02 21:12+0100\n"
+"Last-Translator: ITB <itb@itbfr.org>\n"
+"Language-Team: ITB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=iso-8859-1\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Form1..Caption
+#: ShowTabStat.dfm:6
+msgid "Form1"
+msgstr ""
+
+#. Form1..Font.Name
+#. CreeLIS..Bord..Label1..Font.Name
+#. CreeLIS..Bord..DBText2..Font.Name
+#. DBException..Font.Name
+#. DBException..Wizard1..Font.Name
+#. DescCalcDLG..Font.Name
+#. DescCalcDLG..Panel1..Label1..Font.Name
+#. DescCalcDLG..Panel1..DBText1..Font.Name
+#. dlgChampSup..DBControlGridVert1..Font.Name
+#. dlgChampSup..DBControlGridVert1..TitleFont.Name
+#. dlgCreePhoto..Font.Name
+#. dlgCreePhoto..Panel1..GR..TitleFont.Name
+#. dlgCreePhoto..Panel2..ScrollBox1..ImageEnDBVect1..PreviewFont.Name
+#. dlgDictios..Panel1..Identifiant..Font.Name
+#. dlgDictios..Panel1..lbLibelle..Font.Name
+#. dlgDictios..Panel1..lbLibelleReduit..Font.Name
+#. dlgDictios..Panel1..lbSousDictio..Font.Name
+#. dlgDictios..Panel1..CheckBox1..Font.Name
+#. dlgGrapheXY..btnColor..Font.Name
+#. dlgGrapheXY..btnColorMarge..Font.Name
+#. dlgImage..Font.Name
+#. dialogLogin..TexteAppli..HotTrackFont.Name
+#. dlgTreeView..Font.Name
+#. dlgTreeView..TVDossier..Header.Font.Name
+#. QueryBIBDlg..Label2..Font.Name
+#. QueryBIBDlg..Label4..Font.Name
+#. QueryBIBDlg..QueryActive..Font.Name
+#. QueryEXPDlg..QueryActive..Font.Name
+#. QueryTOBDlg..QueryActive..Font.Name
+#: ShowTabStat.dfm:11
+#: UcreeLIS.dfm:27
+#: UcreeLIS.dfm:42
+#: UDBException.dfm:13
+#: UDBException.dfm:33
+#: UdescCalcDLG.dfm:12
+#: UdescCalcDLG.dfm:51
+#: UdescCalcDLG.dfm:66
+#: UdlgChampSup.dfm:31
+#: UdlgChampSup.dfm:39
+#: UDlgCreePhoto.dfm:11
+#: UDlgCreePhoto.dfm:83
+#: UDlgCreePhoto.dfm:160
+#: UdlgDictios.dfm:79
+#: UdlgDictios.dfm:93
+#: UdlgDictios.dfm:107
+#: UdlgDictios.dfm:121
+#: UdlgDictios.dfm:261
+#: UdlgGrapheXY.dfm:170
+#: UdlgGrapheXY.dfm:185
+#: UdlgImage.dfm:11
+#: UdlgLogin.dfm:56
+#: UdlgTreeView.dfm:12
+#: UdlgTreeView.dfm:35
+#: UQueryBIBdlg.dfm:20
+#: UQueryBIBdlg.dfm:33
+#: UQueryBIBdlg.dfm:115
+#: UQueryEXPDlg.dfm:30
+#: UQueryTOBDLG.dfm:76
+msgid "MS Sans Serif"
+msgstr ""
+
+#. Form1..CtnStringGrid1..NegStr
+#: ShowTabStat.dfm:27
+msgid "FAUX"
+msgstr ""
+
+#. Form1..CtnStringGrid1..posStr
+#: ShowTabStat.dfm:28
+msgid "VRAI"
+msgstr ""
+
+#. CreeLIS..Caption
+#: UcreeLIS.dfm:4
+msgid " Choix des données regroupées essai"
+msgstr ""
+
+#. CreeLIS..Bord..Indic..Caption
+#: UcreeLIS.dfm:11
+msgid " Reg"
+msgstr ""
+
+#. CreeLIS..Bord..Label1..Caption
+#: UcreeLIS.dfm:23
+msgid "Ess"
+msgstr ""
+
+#. CreeLIS..Bord..DBText2..DataField
+#. RegDLG..look..DataField
+#: UcreeLIS.dfm:37
+#: UregDlg.dfm:33
+msgid "IdObjEssai"
+msgstr ""
+
+#. CumulDLG..Caption
+#: UcumulDLG.dfm:4
+msgid "CumulDLG"
+msgstr ""
+
+#. CumulDLG..Bord..Indic..Caption
+#. DescCalcDLG..ListeDonnees......Caption
+#: UcumulDLG.dfm:17
+#: UdescCalcDLG.dfm:108
+msgid " "
+msgstr ""
+
+#. CumulParcelles..Caption
+#: UCumulParcellesDLG.dfm:4
+msgid "CumulParcelles"
+msgstr ""
+
+#. DBException..Caption
+#: UDBException.dfm:6
+msgid "Database Exception"
+msgstr ""
+
+#. DBException..Wizard1..Caption
+#: UDBException.dfm:27
+msgid "L'application ne va pas se terminer"
+msgstr ""
+
+#. DescCalcDLG..Caption
+#: UdescCalcDLG.dfm:5
+msgid "Description des calculs"
+msgstr ""
+
+#. DescCalcDLG..Panel1..Label1..Caption
+#: UdescCalcDLG.dfm:47
+msgid " Description des calculs"
+msgstr ""
+
+#. DescCalcDLG..Panel1..DBText1..DataField
+#. QueryBIBDlg..Bord..DBText1..DataField
+#: UdescCalcDLG.dfm:61
+#: UQueryBIBdlg.dfm:73
+msgid "IdentObj"
+msgstr ""
+
+#. DescCalcDLG..Panel1..BarRequetes..Caption
+#: UdescCalcDLG.dfm:79
+msgid "BarRequetes"
+msgstr ""
+
+#. DescCalcDLG..Panel1..BarRequetes..ToolButton3..Hint
+#: UdescCalcDLG.dfm:91
+msgid "Annuler"
+msgstr ""
+
+#. DescCalcDLG..Panel1..BarRequetes..ToolButton3..Caption
+#: UdescCalcDLG.dfm:92
+msgid "ToolButton3"
+msgstr ""
+
+#. DescCalcDLG..ListeDonnees......Caption
+#: UdescCalcDLG.dfm:112
+msgid "Date"
+msgstr "Date"
+
+#. DescCalcDLG..ListeDonnees......Caption
+#. dlgAuteur..Label1..Caption
+#: UdescCalcDLG.dfm:116
+#: UdlgAuteur.dfm:15
+msgid "Nom"
+msgstr ""
+
+#. DescCalcDLG..IniManager..NomSection
+#: UdescCalcDLG.dfm:140
+msgid "DescrCalcDLG"
+msgstr ""
+
+#. DlgANA..Caption
+#: UDlgANA.dfm:4
+msgid "Choix Type Analyse"
+msgstr ""
+
+#. DlgANA..Bord..Indic..Caption
+#: UDlgANA.dfm:18
+msgid "  Nouvelle Analyse"
+msgstr ""
+
+#. DlgANA..CheckBox1..Caption
+#: UDlgANA.dfm:26
+msgid "Analyse Chimique"
+msgstr ""
+
+#. DlgANA..CheckBox2..Caption
+#: UDlgANA.dfm:34
+msgid "Analyse Physique"
+msgstr ""
+
+#. DlgANA..CheckBox3..Caption
+#: UDlgANA.dfm:42
+msgid "Analyse Nématodes"
+msgstr ""
+
+#. DlgANA..DicComboBox1..Text
+#: UDlgANA.dfm:50
+msgid "DicComboBox1"
+msgstr ""
+
+#. dlgAuteur..Caption
+#: UdlgAuteur.dfm:4
+msgid "Gestion auteur"
+msgstr ""
+
+#. dlgAuteur..Label2..Caption
+#. dialogLogin..password..Caption
+#. dlgProxy..Label3..Caption
+#: UdlgAuteur.dfm:22
+#: UdlgLogin.dfm:22
+#: UdlgProxy.dfm:18
+msgid "Mot de passe"
+msgstr ""
+
+#. dlgAuteur..Label3..Caption
+#: UdlgAuteur.dfm:29
+msgid "e-mail"
+msgstr ""
+
+#. dlgAuteur..Bord..Indic..Caption
+#: UdlgAuteur.dfm:38
+msgid " Gestion des auteur et des groupes"
+msgstr ""
+
+#. dlgAuteur..edtNomAuteur..HistoryId
+#: UdlgAuteur.dfm:49
+msgid "dlgauteurnom"
+msgstr ""
+
+#. dlgAuteur..edtEMAil..HistoryId
+#: UdlgAuteur.dfm:65
+msgid "dlgauteuremail"
+msgstr ""
+
+#. dlgAuteur..chkAdministrateur..Caption
+#: UdlgAuteur.dfm:72
+msgid "Administrateur"
+msgstr ""
+
+#. dlgAuteur..chkGroupe..Caption
+#: UdlgAuteur.dfm:80
+msgid "Groupe"
+msgstr ""
+
+#. dlgAuteur..UTI.._01_Appli
+#: UdlgAuteur.dfm:92
+msgid "INTERNET"
+msgstr ""
+
+#. dlgAuteur..UTI..AliasDatabase
+#: UdlgAuteur.dfm:99
+msgid "Hector_base"
+msgstr ""
+
+#. dlgChampSup..Caption
+#: UdlgChampSup.dfm:2
+msgid "Paramètres champs supplèmentaire"
+msgstr ""
+
+#. dlgChampSup..Bord..Indic..Caption
+#: UdlgChampSup.dfm:15
+msgid "Paramètres champ"
+msgstr ""
+
+#. dlgChangerAuteur..Caption
+#: UdlgChangeAuteur.dfm:4
+msgid "Changer l'auteur du dossier"
+msgstr ""
+
+#. dlgChangerAuteur..Label1..Caption
+#: UdlgChangeAuteur.dfm:14
+msgid "Nouvel auteur / groupe"
+msgstr ""
+
+#. dlgChangerAuteur..Bord..Indic..Caption
+#: UdlgChangeAuteur.dfm:23
+msgid " Changer l'auteur d'un dossier"
+msgstr ""
+
+#. dlgChangerAuteur..chkPropageDossier..Caption
+#: UdlgChangeAuteur.dfm:31
+msgid "Propager les changements aux dossiers enfants"
+msgstr ""
+
+#. dlgChangerAuteur..chkPropagePhotos..Caption
+#: UdlgChangeAuteur.dfm:39
+msgid "Propager les changements aux photos"
+msgstr ""
+
+#. dlgChoixDictio..Caption
+#: UdlgChoixDictio.dfm:4
+msgid "Choix dictionnaire"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Indic..Caption
+#: UdlgChoixDictio.dfm:19
+msgid " Choix dictionnaire"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnResetFiltre..Hint
+#: UdlgChoixDictio.dfm:26
+msgid "Reinitialiser le filtre"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnResetFiltre..Caption
+#: UdlgChoixDictio.dfm:27
+msgid "btnResetFiltre"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnImporter..Hint
+#: UdlgChoixDictio.dfm:36
+msgid "Importer un dictionnaire"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnImporter..Caption
+#: UdlgChoixDictio.dfm:37
+msgid "btnImporter"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnParent..Hint
+#: UdlgChoixDictio.dfm:46
+msgid "Remonter à la liste des dictionnaires"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnParent..Caption
+#. dlgDictios..Bord..Commandes..btnParent..Caption
+#: UdlgChoixDictio.dfm:47
+#: UdlgDictios.dfm:33
+msgid "btnParent"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnAjouter..Hint
+#. dlgDictios..Panel1..ToolBar1..btnAjouterItem..Hint
+#: UdlgChoixDictio.dfm:57
+#: UdlgDictios.dfm:157
+msgid "Ajouter un item"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnAjouter..Caption
+#: UdlgChoixDictio.dfm:58
+msgid "btnAjouter"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnSupprimer..Hint
+#. dlgDictios..Panel1..ToolBar1..btnSupprimerItem..Hint
+#: UdlgChoixDictio.dfm:67
+#: UdlgDictios.dfm:177
+msgid "Supprimer un item"
+msgstr ""
+
+#. dlgChoixDictio..Bord..Commandes..btnSupprimer..Caption
+#: UdlgChoixDictio.dfm:68
+msgid "btnSupprimer"
+msgstr ""
+
+#. dlgChoixDictio..Panel1..Caption
+#. dlgCreePhoto..Panel1..Caption
+#: UdlgChoixDictio.dfm:83
+#: UDlgCreePhoto.dfm:66
+msgid "Panel1"
+msgstr ""
+
+#. dlgChoixDictio..Panel2..Caption
+#. dlgCreePhoto..Panel2..Caption
+#. dlgDictios..Panel2..Caption
+#: UdlgChoixDictio.dfm:130
+#: UDlgCreePhoto.dfm:137
+#: UdlgDictios.dfm:274
+msgid "Panel2"
+msgstr ""
+
+#. dlgChoixDictio..Panel2..BtnRightOne..Caption
+#: UdlgChoixDictio.dfm:137
+msgid ">"
+msgstr ""
+
+#. dlgChoixDictio..Panel2..btnRightAll..Caption
+#: UdlgChoixDictio.dfm:145
+msgid ">>"
+msgstr ""
+
+#. dlgChoixDictio..Panel2..BtnLeftAll..Caption
+#: UdlgChoixDictio.dfm:153
+msgid "<<"
+msgstr ""
+
+#. dlgChoixDictio..Panel2..BtnLeftOne..Caption
+#: UdlgChoixDictio.dfm:161
+msgid "<"
+msgstr ""
+
+#. dlgCreePhoto..Caption
+#: UDlgCreePhoto.dfm:6
+msgid "Nouvelle photo"
+msgstr ""
+
+#. dlgCreePhoto..ToolBar1..Caption
+#. dlgDictios..Panel1..ToolBar1..Caption
+#: UDlgCreePhoto.dfm:38
+#: UdlgDictios.dfm:132
+msgid "ToolBar1"
+msgstr ""
+
+#. dlgCreePhoto..ToolBar1..btnOk..Caption
+#: UDlgCreePhoto.dfm:47
+msgid "btnOk"
+msgstr ""
+
+#. dlgCreePhoto..ToolBar1..btnCancel..Caption
+#: UDlgCreePhoto.dfm:54
+msgid "btnCancel"
+msgstr ""
+
+#. dlgCreePhoto..Panel1..GR......FieldName
+#: UDlgCreePhoto.dfm:90
+msgid "AUTEUR"
+msgstr ""
+
+#. dlgCreePhoto..Panel1..GR......FieldName
+#: UDlgCreePhoto.dfm:96
+msgid "Publication"
+msgstr ""
+
+#. dlgCreePhoto..Panel1..GR......FieldName
+#: UDlgCreePhoto.dfm:102
+msgid "Autorisation"
+msgstr ""
+
+#. dlgCreePhoto..Panel1..GR......FieldName
+#: UDlgCreePhoto.dfm:108
+msgid "DESCRIPTION"
+msgstr ""
+
+#. dlgCreePhoto..Panel1..GR......FieldName
+#: UDlgCreePhoto.dfm:114
+msgid "COMMENTAIRE"
+msgstr ""
+
+#. dlgCreePhoto..Panel2..ScrollBox1..ImageEnDBVect1..DataField
+#: UDlgCreePhoto.dfm:155
+msgid "IMAGE"
+msgstr ""
+
+#. dlgCreePhoto..IniManager..NomSection
+#: UDlgCreePhoto.dfm:166
+msgid "CreePhotoDlg"
+msgstr ""
+
+#. dlgDictios..Caption
+#: UdlgDictios.dfm:4
+msgid "Gestion des dictionnaires"
+msgstr ""
+
+#. dlgDictios..Bord..Indic..Caption
+#: UdlgDictios.dfm:19
+msgid " Gestion des dictionnaires"
+msgstr ""
+
+#. dlgDictios..Bord..Commandes..btnParent..Hint
+#: UdlgDictios.dfm:32
+msgid "Remonter au dictionnaire parent"
+msgstr ""
+
+#. dlgDictios..Bord..Commandes..btnAjouterDictio..Hint
+#: UdlgDictios.dfm:42
+msgid "Ajouter un dictionnaire"
+msgstr ""
+
+#. dlgDictios..Bord..Commandes..btnAjouterDictio..Caption
+#: UdlgDictios.dfm:43
+msgid "btnAjouterDictio"
+msgstr ""
+
+#. dlgDictios..Bord..Commandes..btnSupprimerDictio..Hint
+#: UdlgDictios.dfm:52
+msgid "Supprimer un dictionnaire"
+msgstr ""
+
+#. dlgDictios..Bord..Commandes..btnSupprimerDictio..Caption
+#: UdlgDictios.dfm:53
+msgid "btnSupprimerDictio"
+msgstr ""
+
+#. dlgDictios..Panel1..Identifiant..Caption
+#: UdlgDictios.dfm:74
+msgid "Identifiant :"
+msgstr ""
+
+#. dlgDictios..Panel1..lbLibelle..Caption
+#: UdlgDictios.dfm:88
+msgid "Libellé"
+msgstr ""
+
+#. dlgDictios..Panel1..lbLibelleReduit..Caption
+#: UdlgDictios.dfm:102
+msgid "Libellé réduit"
+msgstr ""
+
+#. dlgDictios..Panel1..lbSousDictio..Caption
+#: UdlgDictios.dfm:116
+msgid "Sous dictionnaire"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnValider..Caption
+#: UdlgDictios.dfm:141
+msgid "btnValider"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnAnnuler..Caption
+#: UdlgDictios.dfm:149
+msgid "btnAnnuler"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnAjouterItem..Caption
+#: UdlgDictios.dfm:158
+msgid "btnAjouterItem"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnModifierItem..Hint
+#: UdlgDictios.dfm:167
+msgid "Modifier un item"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnModifierItem..Caption
+#: UdlgDictios.dfm:168
+msgid "btnModifierItem"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnSupprimerItem..Caption
+#: UdlgDictios.dfm:178
+msgid "btnSupprimerItem"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnImporterItem..Hint
+#: UdlgDictios.dfm:187
+msgid "Importer le dictionnaire"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnImporterItem..Caption
+#: UdlgDictios.dfm:188
+msgid "btnImporterItem"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnViderItem..Hint
+#: UdlgDictios.dfm:197
+msgid "Effacer tous les items"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnViderItem..Caption
+#: UdlgDictios.dfm:198
+msgid "btnViderItem"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnSynonyme..Hint
+#: UdlgDictios.dfm:206
+msgid "Ajouter des synonymes"
+msgstr ""
+
+#. dlgDictios..Panel1..ToolBar1..btnSynonyme..Caption
+#: UdlgDictios.dfm:207
+msgid "btnSynonyme"
+msgstr ""
+
+#. dlgDictios..Panel1..edtLibelle..HistoryId
+#: UdlgDictios.dfm:222
+msgid "dgldictiolibelle"
+msgstr ""
+
+#. dlgDictios..Panel1..edtLibelleReduit..HistoryId
+#: UdlgDictios.dfm:233
+msgid "dgldictiolibellereduit"
+msgstr ""
+
+#. dlgDictios..Panel1..CheckBox1..Caption
+#: UdlgDictios.dfm:256
+msgid "Utiliser tous les dictionnaires"
+msgstr ""
+
+#. dlgDictios..OpenDialog..DefaultExt
+#. dlgExporteMeteo..SaveDialog..DefaultExt
+#: UdlgDictios.dfm:962
+#: UdlgExporteMeteo.dfm:210
+msgid "txt"
+msgstr ""
+
+#. dlgDictios..OpenDialog..Filter
+#. dlgExporteMeteo..SaveDialog..Filter
+#: UdlgDictios.dfm:963
+#: UdlgExporteMeteo.dfm:211
+msgid "Fichier texte|*.txt"
+msgstr ""
+
+#. dlgExporteMeteo..Caption
+#. dlgExporteMeteo..SaveDialog..Title
+#: UdlgExporteMeteo.dfm:4
+#: UdlgExporteMeteo.dfm:212
+msgid "Exportation données météo"
+msgstr ""
+
+#. dlgExporteMeteo..Label1..Caption
+#: UdlgExporteMeteo.dfm:16
+msgid "Date fin période"
+msgstr ""
+
+#. dlgExporteMeteo..Label2..Caption
+#: UdlgExporteMeteo.dfm:23
+msgid "Date début période"
+msgstr ""
+
+#. dlgExporteMeteo..Label3..Caption
+#: UdlgExporteMeteo.dfm:30
+msgid "Station"
+msgstr ""
+
+#. dlgExporteMeteo..Label4..Caption
+#: UdlgExporteMeteo.dfm:37
+msgid "Début cumul température"
+msgstr ""
+
+#. dlgExporteMeteo..Label5..Caption
+#: UdlgExporteMeteo.dfm:44
+msgid "Début cumul pluvio / etp"
+msgstr ""
+
+#. dlgExporteMeteo..Bord..Indic..Caption
+#: UdlgExporteMeteo.dfm:53
+msgid " Critères de séléction"
+msgstr ""
+
+#. dlgExporteMeteo..lbVariables..Caption
+#: UdlgExporteMeteo.dfm:95
+msgid "Choix des variables météo"
+msgstr ""
+
+#. dlgExporteMeteo..chkTitre..Caption
+#: UdlgExporteMeteo.dfm:128
+msgid "Affiche les titres des variables"
+msgstr ""
+
+#. dlgExporteMeteo..chkCopyClipboard..Caption
+#: UdlgExporteMeteo.dfm:136
+msgid "copie dans le presse papier"
+msgstr ""
+
+#. dlgExporteMeteo..TEO..CtnMasterFields
+#: UdlgExporteMeteo.dfm:194
+msgid "IDSTATION;ANNEE;MOIS;JOUR;"
+msgstr ""
+
+#. dlgGrapheXY..Caption
+#: UdlgGrapheXY.dfm:4
+msgid "Paramètre graphique XY"
+msgstr ""
+
+#. dlgGrapheXY..Label1..Caption
+#: UdlgGrapheXY.dfm:15
+msgid "Libellé graphique"
+msgstr ""
+
+#. dlgGrapheXY..Label2..Caption
+#: UdlgGrapheXY.dfm:22
+msgid "Groupe de rubriques"
+msgstr ""
+
+#. dlgGrapheXY..Label3..Caption
+#: UdlgGrapheXY.dfm:29
+msgid "Données axe des X"
+msgstr ""
+
+#. dlgGrapheXY..Label4..Caption
+#: UdlgGrapheXY.dfm:36
+msgid "Données axe des Y"
+msgstr ""
+
+#. dlgGrapheXY..Label5..Caption
+#: UdlgGrapheXY.dfm:43
+msgid "Min"
+msgstr ""
+
+#. dlgGrapheXY..Label6..Caption
+#: UdlgGrapheXY.dfm:50
+msgid "Max"
+msgstr ""
+
+#. dlgGrapheXY..Label7..Caption
+#: UdlgGrapheXY.dfm:57
+msgid "Titre graphique"
+msgstr ""
+
+#. dlgGrapheXY..Label8..Caption
+#: UdlgGrapheXY.dfm:64
+msgid "Libellé réduit graphique"
+msgstr ""
+
+#. dlgGrapheXY..Bord..Indic..Caption
+#: UdlgGrapheXY.dfm:73
+msgid " Paramètres graphique XY"
+msgstr ""
+
+#. dlgGrapheXY..ChkInverseX..Caption
+#. dlgGrapheXY..chkInverseY..Caption
+#: UdlgGrapheXY.dfm:115
+#: UdlgGrapheXY.dfm:123
+msgid "Axe inversé"
+msgstr ""
+
+#. dlgGrapheXY..btnColor..Caption
+#: UdlgGrapheXY.dfm:166
+msgid "Couleur fond"
+msgstr ""
+
+#. dlgGrapheXY..btnColorMarge..Caption
+#: UdlgGrapheXY.dfm:181
+msgid "Couleur marge"
+msgstr ""
+
+#. dlgGrapheXY..ChkPublic..Caption
+#: UdlgGrapheXY.dfm:217
+msgid "Graphique publié"
+msgstr ""
+
+#. dlgImage..Caption
+#: UdlgImage.dfm:6
+msgid "dlgImage"
+msgstr ""
+
+#. dlgInputInteger..Caption
+#: udlgInputInteger.dfm:2
+msgid "dlgInputInteger"
+msgstr ""
+
+#. dlgInputInteger..lblInputText..Caption
+#: udlgInputInteger.dfm:13
+msgid "lblInputText"
+msgstr ""
+
+#. dialogLogin..Caption
+#: UdlgLogin.dfm:3
+msgid "Identification"
+msgstr ""
+
+#. dialogLogin..UserName..Caption
+#: UdlgLogin.dfm:15
+msgid "Nom utilisateur"
+msgstr ""
+
+#. dialogLogin..lbAlias1..Caption
+#: UdlgLogin.dfm:29
+msgid "Alias base de données"
+msgstr ""
+
+#. dialogLogin..lbAlias2..Caption
+#: UdlgLogin.dfm:36
+msgid "Alias base photo"
+msgstr ""
+
+#. dialogLogin..TexteAppli..Font.Name
+#: UdlgLogin.dfm:49
+msgid "Impact"
+msgstr ""
+
+#. dialogLogin..Bord..Indic..Caption
+#: UdlgLogin.dfm:67
+msgid " Identification"
+msgstr ""
+
+#. dialogLogin..edtPassword..PasswordChar
+#. dlgProxy..edtProxyPassword..PasswordChar
+#: UdlgLogin.dfm:84
+#: UdlgProxy.dfm:52
+msgid "*"
+msgstr ""
+
+#. dialogLogin..IniDlg..NomSection
+#: UdlgLogin.dfm:110
+msgid "dlgLogin"
+msgstr ""
+
+#. dlgMagicWand..Caption
+#: udlgMagicWand.dfm:4
+msgid "Propriétés magiques"
+msgstr ""
+
+#. dlgMagicWand..Label2..Caption
+#: udlgMagicWand.dfm:15
+msgid "Tolérance des différences de couleur"
+msgstr ""
+
+#. dlgMagicWand..Bord..Indic..Caption
+#: udlgMagicWand.dfm:24
+msgid " Propriétés de la baguette magique"
+msgstr ""
+
+#. dlgMagicWand..chkMaxFilter..Caption
+#: udlgMagicWand.dfm:42
+msgid "Appliquer un filtre maximum"
+msgstr ""
+
+#. dlgNouvelleRubrique..Caption
+#: UdlgNouvelleRubrique.dfm:2
+msgid "Ajouter une nouvelle rubrique"
+msgstr ""
+
+#. dlgNouvelleRubrique..Bord..Indic..Caption
+#: UdlgNouvelleRubrique.dfm:15
+msgid " Nouvelle rubrique"
+msgstr ""
+
+#. dlgNouvelleRubrique..SourceRubrique..Caption
+#: UdlgNouvelleRubrique.dfm:23
+msgid "Choix des rubriques"
+msgstr ""
+
+#. dlgProxy..Caption
+#: UdlgProxy.dfm:2
+msgid "Identification proxy internet"
+msgstr ""
+
+#. dlgProxy..Label2..Caption
+#: UdlgProxy.dfm:11
+msgid "Utilisateur"
+msgstr ""
+
+#. dlgProxy..Bord..Indic..Caption
+#: UdlgProxy.dfm:27
+msgid " Identification proxy Internet"
+msgstr ""
+
+#. dlgProxy..chkBasicAuthentification..Caption
+#: UdlgProxy.dfm:35
+msgid "Basic authentification"
+msgstr ""
+
+#. dlgProxy..IniDlg..NomSection
+#: UdlgProxy.dfm:57
+msgid "dlgProxy"
+msgstr ""
+
+#. dlgTailleImage..Caption
+#. dlgTailleImage..Bord..Indic..Caption
+#: udlgTailleImage.dfm:2
+#: udlgTailleImage.dfm:15
+msgid "Taille de l'image"
+msgstr ""
+
+#. dlgTailleImage..GroupBox1..Label1..Caption
+#: udlgTailleImage.dfm:29
+msgid "Largeur (pixels)"
+msgstr ""
+
+#. dlgTailleImage..GroupBox1..Label2..Caption
+#: udlgTailleImage.dfm:36
+msgid "Hauteur (pixels)"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..Label3..Caption
+#: udlgTailleImage.dfm:68
+msgid "Filtre"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..chkRatio..Caption
+#: udlgTailleImage.dfm:76
+msgid "Aspect ratio"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:91
+msgid "None"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:92
+msgid "Triangle"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:93
+msgid "Hermite"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:94
+msgid "Bell"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:95
+msgid "BSpline"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:96
+msgid "Lanczos3"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:97
+msgid "Mitchell"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:98
+msgid "Nearest"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:99
+msgid "Linear"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:100
+msgid "FastLinear"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:101
+msgid "Bilinear"
+msgstr ""
+
+#. dlgTailleImage..GroupBox2..ComboBox1....Items.Strings
+#: udlgTailleImage.dfm:102
+msgid "Bicubic"
+msgstr ""
+
+#. dlgTreeView..Caption
+#: UdlgTreeView.dfm:7
+msgid "Choix"
+msgstr ""
+
+#. dlgTreeView..Bord..Caption
+#: UdlgTreeView.dfm:63
+msgid "Bord"
+msgstr ""
+
+#. dlgTreeView..Bord..Indic..Caption
+#: UdlgTreeView.dfm:101
+msgid " Choix d'un dossier "
+msgstr ""
+
+#. dlgTreeView..Bord..Commandes..Caption
+#: UdlgTreeView.dfm:114
+msgid "Commandes"
+msgstr ""
+
+#. dlgTreeView..Bord..Commandes..OK..Caption
+#: UdlgTreeView.dfm:122
+msgid "OK"
+msgstr ""
+
+#. dlgTreeView..Bord..Commandes..NO..Caption
+#: UdlgTreeView.dfm:129
+msgid "NO"
+msgstr ""
+
+#. dlgTreeView..InidlgTreeView..NomSection
+#: UdlgTreeView.dfm:136
+msgid "dlgTreeView"
+msgstr ""
+
+#. NavigPlanchePhoto..PlanchePhoto..Hint
+#: UfrmPlanchePhoto.dfm:28
+msgid "1 0"
+msgstr ""
+
+#. NomTraitementDlg..Caption
+#. NomTraitementDlg..Bord..Indic..Caption
+#: UNomTraitement.dfm:2
+#: UNomTraitement.dfm:9
+msgid "Nom du traitement"
+msgstr ""
+
+#. NomTraitementDlg..NomTraitement..HistoryId
+#: UNomTraitement.dfm:21
+msgid "NomTraitement"
+msgstr ""
+
+#. QueryBIBDlg..Caption
+#: UQueryBIBdlg.dfm:4
+msgid "Requête sur plusieurs champs"
+msgstr ""
+
+#. QueryBIBDlg..Label2..Caption
+#: UQueryBIBdlg.dfm:16
+msgid "Années"
+msgstr ""
+
+#. QueryBIBDlg..Label4..Caption
+#: UQueryBIBdlg.dfm:29
+msgid "Code Protocole"
+msgstr ""
+
+#. QueryBIBDlg..Label1..Caption
+#: UQueryBIBdlg.dfm:42
+msgid "Séparer les critères par un point virgule"
+msgstr ""
+
+#. QueryBIBDlg..Label3..Caption
+#: UQueryBIBdlg.dfm:49
+msgid "Pour trouver les protocoles commençant par : 5 écrire 5%"
+msgstr ""
+
+#. QueryBIBDlg..Bord..Label7..Caption
+#: UQueryBIBdlg.dfm:65
+msgid "Essai en cours"
+msgstr ""
+
+#. QueryBIBDlg..Bord..Commandes..OK..Hint
+#: UQueryBIBdlg.dfm:79
+msgid "Valider la requête et appliquer à la base"
+msgstr ""
+
+#. QueryBIBDlg..Bord..Commandes..NO..Hint
+#: UQueryBIBdlg.dfm:84
+msgid "ANNULER LA REQUETE ET RETOURNER A LA LISTE"
+msgstr ""
+
+#. QueryBIBDlg..Annees..HistoryId
+#: UQueryBIBdlg.dfm:95
+msgid "QueryBIBAnnee"
+msgstr ""
+
+#. QueryBIBDlg..CodeProtocole..HistoryId
+#: UQueryBIBdlg.dfm:104
+msgid "QueryBIBCodeProtocole"
+msgstr ""
+
+#. QueryBIBDlg..QueryActive..Caption
+#. QueryTOBDlg..QueryActive..Caption
+#: UQueryBIBdlg.dfm:111
+#: UQueryTOBDLG.dfm:72
+msgid "Requête active"
+msgstr ""
+
+#. QueryEXPDlg..Caption
+#: UQueryEXPDlg.dfm:4
+msgid "Sélection des expérimentateurs courants"
+msgstr ""
+
+#. QueryEXPDlg..Bord..Indic..Caption
+#: UQueryEXPDlg.dfm:18
+msgid "Synchronise la sélection avec la base essai"
+msgstr ""
+
+#. QueryEXPDlg..QueryActive..Caption
+#: UQueryEXPDlg.dfm:26
+msgid "Synchronisation active"
+msgstr ""
+
+#. QueryTOBDlg..Caption
+#: UQueryTOBDLG.dfm:4
+msgid "BASE VARIETES"
+msgstr ""
+
+#. QueryTOBDlg..Label13..Caption
+#: UQueryTOBDLG.dfm:16
+msgid "Obtenteur"
+msgstr ""
+
+#. QueryTOBDlg..Label15..Caption
+#: UQueryTOBDLG.dfm:23
+msgid "Distributeur"
+msgstr ""
+
+#. QueryTOBDlg..Bord..Indic..Caption
+#: UQueryTOBDLG.dfm:32
+msgid "  REQUÊTE SUR VARIETES"
+msgstr ""
+
+#. QueryTOBDlg..chkInscrite..Caption
+#: UQueryTOBDLG.dfm:86
+msgid "Variétés inscrites au catalogue"
+msgstr ""
+
+#. RegDLG..Caption
+#: UregDlg.dfm:4
+msgid "RegDLG"
+msgstr ""
+
+#. RegDLG..Bord..Indic..Caption
+#: UregDlg.dfm:19
+msgid " Ajouter un essai au regroupement"
+msgstr ""
+
+#. RegDLG..look..KeyField
+#: UregDlg.dfm:35
+msgid "IDENTOBJ"
+msgstr ""
+
+#. RegDLG..look..ListField
+#: UregDlg.dfm:36
+msgid "IdentObj;typeExperimentation;typeEssai;LieuEssai"
+msgstr ""
+
+#. SeekDLG..Caption
+#: UseekDLG.dfm:4
+msgid "Dialogue de recherche"
+msgstr ""
+
+#. SeekDLG..Label1..Caption
+#: UseekDLG.dfm:15
+msgid "Texte recherché"
+msgstr ""
+
+#. SeekDLG..Bord..Indic..Caption
+#: UseekDLG.dfm:19
+msgid " RECHERCHE ENREGISTREMENT"
+msgstr ""
+
+#. SeekDLG..CodeRecherche..HistoryId
+#: UseekDLG.dfm:32
+msgid "SEEKDLG"
+msgstr ""
+
+#. SupprTraitDlg..Caption
+#: USupprTraitDlg.dfm:2
+msgid "Suppression des traitements"
+msgstr ""
+
+#. SupprTraitDlg..Bord..Indic..Caption
+#: USupprTraitDlg.dfm:9
+msgid "Tirer les traitements à supprimer"
+msgstr ""
+

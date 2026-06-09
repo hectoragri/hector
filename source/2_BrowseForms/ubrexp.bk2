@@ -1,0 +1,325 @@
+{$include Directives.pas}
+unit UbrEXP;
+
+interface
+
+uses
+  Windows, Messages, SysUtils, Classes, Graphics, Controls, Forms, Dialogs,
+  HeCtn,UABRFORM, ComCtrls, ToolWin, StdCtrls, Wizard, ExtCtrls, Grids,Db, DBGrids,
+  dbGridPlus,UMAD,UMessages,UMessagesDialogs, CtnHecPar50lib, IniManager,
+  slstbox,IniFiles, RXDBCtrl, PageControlEx;
+
+type
+  TBrEXP = class(TAbrForm)
+    TSParcelles: TTabSheet;
+    Gpar: TDBControlGrid;
+    Panel2: TPanel;
+    ToolBar1: TToolBar;
+    ToolButton1: TToolButton;
+    ToolButton2: TToolButton;
+    ToolButton4: TToolButton;
+    Label1: TLabel;
+    procedure FormShow(Sender: TObject);
+    procedure DbControlGrid1KeyPress(Sender: TObject; var Key: Char);
+    procedure MoinsClick(Sender: TObject);
+    procedure ToolButton4Click(Sender: TObject);
+    procedure ToolButton1Click(Sender: TObject);
+    procedure PageControl1Change(Sender: TObject);
+    procedure GparCellClick(Column: TColumn);
+    procedure BrGridCellClick(Column: TColumn);
+    procedure QueryClick(Sender: TObject);
+    procedure FormCreate(Sender: TObject);
+    procedure PlusClick(Sender: TObject);
+    procedure FormDestroy(Sender: TObject);
+  private
+    { Déclarations privées}
+    FQueryActive : boolean;
+    FQueryChanged : boolean;
+    FSQLText : TStringList;
+  protected
+    procedure InterpreteMessage(Wparam,LParam:integer); override;
+  public
+    { Déclarations publiques}
+    procedure PrepareQuery;
+  end;
+
+
+
+implementation
+
+{$R *.DFM}
+
+uses{>>GpProfile U} GpProf, {GpProfile U>>} CtnSysTools,Umap,UQueryEXPDlg, UMADLookup;
+
+
+procedure TbrEXP.InterpreteMessage (WParam,LParam:Integer);
+var
+  St : string;
+  i : longint;
+  Mark : TbookMark;
+
+begin
+  if LParam <> 0 then
+     St := String(LParam)
+   else
+     St := '';
+
+  i := MAD.ExpBaseEXP.IdRecord;
+
+  if St='PARCELLES' Then
+     begin
+       PageControl1.Activepage := TSParcelles;
+       PageControl1change (pagecontrol1);
+     end
+   else
+     if St='EXPLOITANT' then
+        begin
+          PageControl1.Activepage:=tabSheet1;
+          Pagecontrol1Change(pageControl1);
+        end
+   else
+     if ((St <> 'PARCELLES') and (St <> 'EXPLOITANT')) then
+        begin
+          if Wparam <> WpChercheEnregistrement then exit;
+          if not (st[1] in ['0'..'9']) then
+             begin
+               FindStr := St;
+               FindKeyFields := 'experimentateur';
+               MAD.BExp.DisableControls;
+               Mark := MAD.BExp.GetBookMark;
+               MAD.BExp.First;
+               if not FindBrowseRecord then
+                  begin
+                    MAD.BExp.GotoBookmark (Mark);
+                    MAD.BExp.FreeBookmark (Mark);
+                    Mad.Bexp.EnableControls;
+                  end;
+             end
+           else
+             begin
+               Mad.Bexp.locate('IdentObj',St,[]);
+               MAD.Bexp.EnableControls;
+               Mad.BEXP.AfterScroll(Mad.Bexp);
+             end;
+        end;
+end;
+
+procedure TBrEXP.FormShow(Sender: TObject);
+begin{>>GpProfile} ProfilerEnterProc(1); try {GpProfile>>} //rappel : Droits d'accès région = read/write
+  inherited;
+  try
+    if (mad.BIB.IdentObjEx <> '') and
+       (mad.BIB.IdentObjEx <> Mad.ExpBaseExp.identobj) Then
+       begin
+         Mad.BExp.Active := true;
+         Mad.BExp.Locate('IDENTOBJ',Mad.Bib.IdentObjEx,[LoCaseInsensitive]);
+{$ifdef UseFIB}
+         Mad.BExpAfterScroll(Mad.BExp);
+{$endif}
+       end;
+  except
+  end;
+  PageControl1.ActivePage := PageControl1.Pages[0];
+{>>GpProfile} finally ProfilerExitProc(1); end; {GpProfile>>}end;
+
+{fltre rapide}
+procedure TBrEXP.DbControlGrid1KeyPress(Sender: TObject; var Key: Char);
+begin
+  inherited;
+  key:=UpCase(Key);
+end;
+
+procedure TBrEXP.MoinsClick(Sender: TObject);
+var
+  st:string;
+
+begin
+  inherited;
+  st := MAD.expBaseEXP.IdentObj;
+  if Question(st) then
+     begin
+       {? Code de vérification de possibilité de faire}
+       if Trim (MAD.expBaseEXP.Identobj) <> '' then
+{$ifdef UseBDE}
+       if MAD.BBib.Locate ('IdentobjEX',st,[LoCaseInsensitive]) then
+{$endif}
+{$ifdef UseFIB}
+       if MADLookup.GetBIBExistForIdentobjEX (st) then
+{$endif}
+          begin
+            ShowMessage(LoadResstring(@SExistenceEssais));
+            Exit;//Interdit de supprimer=>on sort
+          end;
+      //On a vérifié que c'est permis=>Suppression
+  st := MAD.ExpBaseEXP.Experimentateur;
+  if messageDlg (st,mtConfirmation,[mbYes,MbNo],0) = MrYes then
+     begin
+       Mad.SuppressLocal (Mad.EXPBaseExp,Mad.BExp);
+       mad.EXPBaseEXP.ClearContent;
+       MadLookup.Refresh (MADLookup.EXPLkp);
+     end;
+   end;
+end;
+
+procedure TBrEXP.ToolButton4Click(Sender: TObject);
+var
+  Par : TCustCtnHecPar50;
+
+begin
+  inherited;
+  if MAD.LParBaseEXP.Count = 0 then exit; //ne fait rien : Pas de parcelles au départ
+  Par := Mad.LPARBaseExp.ObjectItems[Mad.SetParBaseEXP.RecNo-1] as TCustCtnHecPar50;
+  if MadLookup.GetLOCExistforIdentobj (Par.IdentObjPar) then
+     ShowMessage ('Des informations sont liées à cette parcelle. Impossible de la détruire.')
+   else
+     begin
+       if Question(MAD.PARbaseEXP.NOM) then
+          begin
+            MAD.ParBaseEXP.Suppress(Par); //Supprime dans l'objet
+            MAD.LParbaseEXP.Store;
+//            MAD.PARBaseEXP.Refresh;
+          end;
+     end;
+end;
+
+procedure TBrEXP.ToolButton1Click(Sender: TObject);
+begin
+  inherited;
+  SendMessage(Application.MainForm.Handle,WM_SHOWEXPERT,0,ExpertPAR);
+end;
+
+procedure TBrEXP.PageControl1Change(Sender: TObject);
+begin //ouvre les Parcelles exploitant
+  if PageControl1.ActivePage = TabSheet1 then
+     begin
+       MAD.IdMasterLOC:='EXP';
+     end
+   else
+  if PageControl1.ActivePage = TSParcelles then
+     begin
+       MAD.IdMasterLOC := 'PAR';
+       MAD.ParLoc.IdentObjPar := '';
+       GParCellClick(nil);
+     end;
+  inherited;
+end;
+
+procedure TBrEXP.GParCellClick(Column: TColumn);
+var
+ Par : TCustCtnHecPAr50;
+
+begin
+  Par := MAD.setParBaseEXP.CtnObject.ObjectDetails [MAD.SetParBaseEXP.Recno-1] as TCustCtnHecPar50;
+  if not Assigned (Par) then exit;
+  if MAD.PARLoc.IdentObjPar = Par.IdentObjPar then exit;
+  MAD.PARLOC.CopyContentFrom (Par);
+  MAD.PARLOC.Load; //Charge LOC
+  //1° Message pour rafraîchir fenetre Det.
+  sendMessage (Application.MainForm.Handle,wm_TodetForm,wpActualisePar,0);
+ //2° Message pour le treeView
+  sendMessage(Application.MainForm.Handle,WM_UPDATETREEVIEW,WpUpdateNodePAR,Longint(Mad.ParLoc.Nom));
+end;
+
+procedure TBrEXP.BrGridCellClick(Column: TColumn);
+begin
+  inherited;
+  sendMessage(Application.MainForm.Handle,WM_UPDATETREEVIEW,WpUpdateNodeEXP,Longint(Mad.EXP.Experimentateur));
+end;
+
+procedure TBrEXP.QueryClick(Sender: TObject);
+var
+  QDlg : TQueryEXPDlg;
+
+begin
+//  inherited;
+  QDlg := TQueryEXPDlg.Create (self);
+  QDlg.QueryActive.Checked := FQueryActive;
+  if QDlg.ShowModal = mrOk then
+     begin
+       FQueryActive := QDlg.QueryActive.Checked;
+       PrepareQuery;
+       if FQueryChanged then
+          MAD.PrepareQueryEXP (FQueryActive,FSQLText);
+     end;
+  QDlg.Free;
+
+  with Query do
+    if FQueryActive then
+       ImageIndex := 25
+     else
+       ImageIndex := 24;
+end;
+
+procedure TBrEXP.FormDestroy(Sender: TObject);
+begin
+  inherited;
+  if Assigned (FSQLText) then
+     FSQLText.Free;
+end;
+
+procedure TBrEXP.FormCreate(Sender: TObject);
+var
+  Inisettings:TIniFile;
+
+begin{>>GpProfile} ProfilerEnterProc(2); try {GpProfile>>}
+  inherited;
+  FSQLText := TStringList.Create;
+  IniSettings := TIniFile.Create(IniFileName);
+  with IniSettings do
+  TRY  {Ecriture ds INI}
+    FQueryActive := ReadBool('QUERYEXP','QueryActive',FQueryActive);
+  except
+  end;
+  IniSettings.Free;
+  if MAD.FQueryEXPChanged then
+     if FQueryActive then
+        begin
+          PrepareQuery;
+//          if FQueryChanged then
+             MAD.PrepareQueryEXP (FQueryActive,FSQLText);
+        end;
+
+  MAD.FQueryEXPChanged := false;
+  BRGrid.DataSource := Mad.SBEXP;
+  with Query do
+    if FQueryActive then
+       ImageIndex := 25
+     else
+       ImageIndex := 24;
+{>>GpProfile} finally ProfilerExitProc(2); end; {GpProfile>>}end;
+
+procedure TBrEXP.PrepareQuery;
+var
+  IniSettings:TIniFile;
+
+begin
+  FSQLText.Clear;
+  IniSettings := TIniFile.Create(IniFileName);
+  with IniSettings do
+  TRY  {Ecriture ds INI}
+    FQueryActive := ReadBool('QUERYEXP','QueryActive',FQueryActive);
+    FQueryChanged := ReadBool('QUERYEXP','Changed',FQueryChanged);
+  except
+  end;
+  IniSettings.Free;
+  if FQueryActive then
+     begin
+       FSQLText.Add ('INNER JOIN HECBIB50 bib');
+       FSQLText.Add ('ON  (exp.IDENTOBJ = bib.IDENTOBJEX)');
+     end;
+  inherited;
+end;
+
+procedure TBrEXP.PlusClick(Sender: TObject);
+begin
+  if FQueryActive then
+     begin
+       ShowMessage ('La base expérimentateur est synchronisée. Tous les enregistrements ne sont pas visibles.');
+       exit;
+     end;
+  inherited;
+end;
+
+
+end.
+
